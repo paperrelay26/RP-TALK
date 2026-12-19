@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.36
+// @version      0.2.37
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -31,7 +31,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.36";
+const RPMBuildVersion="0.2.37";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2175,21 +2175,18 @@ const safariManager=handler=>['stay','userscripts'].includes(managerName(handler
 // authentication, timeout and abort contract; normalize only its text response.
 function adaptManagerRequest(request,scriptHandler){
  if(!safariManager(scriptHandler))return request;
- return options=>request({...options,responseType:'text',onload:r=>{
-  if(r?.finalUrl&&r?.responseURL&&r.finalUrl!==r.responseURL){options.onerror?.();return;}
-  options.onload?.({...r,finalUrl:r?.finalUrl||r?.responseURL});
+ return options=>request({...options,onload:r=>{
+  if(r?.finalUrl&&r?.responseURL){try{if(new URL(r.finalUrl).origin!==new URL(r.responseURL).origin){options.onerror?.();return;}}catch{options.onerror?.();return;}}
+  options.onload?.({...r,finalUrl:r?.responseURL||r?.finalUrl});
  }});
 }
 function openManagerAuth(openAuth,scriptHandler,url){
  return openAuth?.(url,managerName(scriptHandler)==='userscripts'?false:{active:true,insert:true,setParent:true});
 }
-function createCrackTransport({request,readCookie,version,scriptHandler,fetcher}){
- // Safari manager version numbers are not Tampermonkey build numbers. Use browser redirect:error for the existing first-party Crack API.
+function createCrackTransport({request,readCookie,scriptHandler,fetcher}){
+ // Keep the existing native first-party route for Safari managers. No manager build gate.
  const native=safariManager(scriptHandler);
  if(native&&typeof fetcher!=='function')throw Error('이 환경에서는 안전한 크랙 네트워크 요청을 지원하지 않습니다.');
- // Tampermonkey build 6180 introduced redirect:error. Older versions must not send bearer credentials.
- const parts=String(version||'').split('.').map(Number),build=parts.find(n=>n>=6000);
- if(!native&&(!parts[0]||parts[0]<5||(parts[0]===5&&(parts[1]||0)<3&&!build)||(build&&build<6180)))throw Error('리디렉션 차단을 지원하는 최신 Tampermonkey(빌드 6180 이상)가 필요합니다.');
  return async(url,options={})=>{
   const u=new URL(url);if(!['https://crack-api.wrtn.ai','https://contents-api.wrtn.ai'].includes(u.origin))throw Error('허용되지 않은 크랙 API 주소입니다.');
   const titleRead=(options.method||'GET')==='GET'&&u.origin==='https://crack-api.wrtn.ai'&&/^\/crack-gen\/v3\/chats\/[a-zA-Z0-9_-]+$/.test(u.pathname)&&!u.search;
@@ -2200,13 +2197,13 @@ function createCrackTransport({request,readCookie,version,scriptHandler,fetcher}
   if(!token||token.length>32768||/[\r\n\0]/.test(token))throw Error('크랙 세션 쿠키 형식 오류');
   const headers={...options.headers,Authorization:'Bearer '+token,'Content-Type':'application/json',Accept:'application/json, text/plain, */*',platform:'web','wrtn-locale':'ko-KR'};
   if(native){
-   // Native fetch enforces redirect rejection before the redirected request, not merely after a response.
+   // Use the browser's default redirect behavior. Validate the response origin after the request.
    // The credential is the current first-party page's own session; never route AI secrets here.
    const control=new AbortController(),timer=setTimeout(()=>control.abort(),45000);
    try{
-    const pending=fetcher(u.href,{method:options.method||'GET',headers,body:options.body,mode:'cors',credentials:'omit',redirect:'error',cache:'no-store',signal:control.signal});token=null;
+    const pending=fetcher(u.href,{method:options.method||'GET',headers,body:options.body,mode:'cors',credentials:'omit',cache:'no-store',signal:control.signal});token=null;
     const r=await pending;
-    if(r.redirected||!r.url||r.url!==u.href)throw Error('크랙 API 리디렉션을 거부했습니다.');
+    if(!r.url||new URL(r.url).origin!==u.origin)throw Error('크랙 API 응답 주소가 올바르지 않습니다.');
     const body=[204,205,304].includes(r.status)?null:await r.text();
     return new Response(body,{status:r.status,headers:r.headers});
    }catch(e){if(control.signal.aborted)throw Error('크랙 API 응답 시간이 초과되었습니다. 현재 데이터는 보존됩니다.');throw Error('크랙 API 연결이 거절되었거나 네트워크 오류가 발생했습니다. 인증 실패·접근 제한은 우회하지 않습니다.');}
@@ -2214,7 +2211,7 @@ function createCrackTransport({request,readCookie,version,scriptHandler,fetcher}
   }
   return new Promise((resolve,reject)=>{
    let handle,done=false;const finish=(fn,value)=>{if(done)return;done=true;clearTimeout(timer);fn(value)},timer=setTimeout(()=>{handle?.abort?.();finish(reject,Error('크랙 API 응답 시간이 초과되었습니다. 현재 데이터는 보존됩니다.'))},45000);
-   handle=request({method:options.method||'GET',url:u.href,headers,data:options.body,anonymous:true,redirect:'error',timeout:45000,
+   handle=request({method:options.method||'GET',url:u.href,headers,data:options.body,anonymous:true,timeout:45000,
     onload:r=>{try{if(r.finalUrl&&new URL(r.finalUrl).origin!==u.origin)throw Error('크랙 API 리디렉션을 거부했습니다.');const headers=new Headers();for(const line of (r.responseHeaders||'').split(/\r?\n/)){const pos=line.indexOf(':');if(pos>0)try{headers.append(line.slice(0,pos),line.slice(pos+1).trim())}catch{}}finish(resolve,new Response([204,205,304].includes(r.status)?null:r.responseText||null,{status:r.status,headers}))}catch(e){finish(reject,e)}},
     onerror:()=>finish(reject,Error('크랙 API 연결이 거절되었거나 네트워크 오류가 발생했습니다. 인증 실패·접근 제한은 우회하지 않습니다.')),
     ontimeout:()=>finish(reject,Error('크랙 API 응답 시간이 초과되었습니다. 데이터는 보존됩니다.')),
@@ -2363,7 +2360,7 @@ class CrackPlatform{
  assertWorld(worldId){const r=this.current();if(!r||r.worldId!==worldId)throw Error('현재 크랙 채팅방이 변경되었습니다.');return r}
  async request(url,options={}){
   if(!PATHS.some(p=>url.startsWith(p)))throw Error('허용되지 않은 크랙 경로');
-  const r=await this.fetcher(url,{method:options.method||'GET',credentials:'include',mode:'cors',redirect:'error',cache:'no-store',headers:{Accept:'application/json',...(options.body?{'Content-Type':'application/json'}:{}),...(options.headers||{})},body:options.body?JSON.stringify(options.body):undefined});
+  const r=await this.fetcher(url,{method:options.method||'GET',credentials:'include',mode:'cors',cache:'no-store',headers:{Accept:'application/json',...(options.body?{'Content-Type':'application/json'}:{}),...(options.headers||{})},body:options.body?JSON.stringify(options.body):undefined});
   if(!r.ok){const e=Error(r.status===401||r.status===403?'현재 브라우저 세션으로 접근할 수 없습니다. 크랙에 로그인한 상태인지 확인하세요. 인증 실패를 우회하지 않습니다.':`크랙 요청 실패 (HTTP ${r.status})`);e.status=r.status;throw e}
   const text=await r.text();let data;try{data=text?JSON.parse(text):{}}catch{throw Error('크랙 응답이 JSON 형식이 아닙니다.')}
   return{data,etag:r.headers.get('etag')||''};
@@ -4499,9 +4496,9 @@ function createDirectAI({get,set,request,lock=(key,fn,signal)=>navigator.locks.r
   if(signal?.aborted)throw fail('AI 요청을 취소했습니다.','abort');const timeout=stream||long?600000:45000;
   return new Promise((resolve,reject)=>{let done=false,handle,receivedData=false,receivedBytes=0;const finish=(fn,val)=>{if(done)return;done=true;clearTimeout(timer);signal?.removeEventListener('abort',cancel);fn(val)},cancel=()=>{finish(reject,fail('AI 요청을 취소했습니다.','abort'));try{handle?.abort?.()}catch{}},timer=setTimeout(()=>{finish(reject,fail('AI 응답 시간이 초과되었습니다. 인증 정보는 유지됩니다.','timeout'));try{handle?.abort?.()}catch{}},timeout);
    signal?.addEventListener('abort',cancel,{once:true});if(signal?.aborted){cancel();return;}const headers={Accept:stream?'text/event-stream':'application/json'};if(bearer)headers.Authorization='Bearer '+bearer;if(googleKey)headers['x-goog-api-key']=googleKey;if(form)headers['Content-Type']='application/x-www-form-urlencoded';if(json)headers['Content-Type']='application/json';
-   try{phase(onPhase,'sending');handle=request({method,url:u.href,headers,data:form?new URLSearchParams(form).toString():json?JSON.stringify(json):undefined,anonymous:true,redirect:'error',timeout,
+   try{phase(onPhase,'sending');handle=request({method,url:u.href,headers,data:form?new URLSearchParams(form).toString():json?JSON.stringify(json):undefined,anonymous:true,timeout,
     onprogress:r=>{const n=Number(r?.loaded);if(!done&&Number.isSafeInteger(n)&&n>receivedBytes){receivedData=true;receivedBytes=n;phase(onPhase,'receiving',{loaded:n,at:Date.now()})}},
-    onload:r=>{if(done)return;const n=typeof r?.responseText==='string'?r.responseText.length:0;phase(onPhase,'received',n>0?{at:Date.now()}:undefined);try{if(r.finalUrl&&new URL(r.finalUrl).href!==u.href)throw fail('AI 리디렉션 요청을 거부했습니다.');let j;const status=Number(r.status);if(status<200||status>=300){try{j=JSON.parse(r.responseText)}catch{}const code=safeCode(j?.error?.code)||safeCode(j?.error?.status)||safeCode(j?.error)||safeCode(j?.code);const keyReason=googleKey&&Array.isArray(j?.error?.details)?j.error.details.map(x=>x?.reason).find(x=>x==='API_KEY_INVALID'||x==='API_KEY_SERVICE_BLOCKED'):'';const detail=keyReason==='API_KEY_INVALID'?'Gemini API 키가 거절되었습니다. Google AI Studio에서 발급한 유효한 키를 확인해 주세요.':keyReason==='API_KEY_SERVICE_BLOCKED'?'Gemini API 키의 서비스 제한을 확인해 주세요.':status===401?'인증이 거절되었습니다. 연결 상태를 확인해 주세요.':status===403?'계정 또는 모델 권한이 거절되었습니다.':status===429?'AI 사용량 한도 또는 요청 제한에 도달했습니다.':status===413?'요청 크기 한도를 초과했습니다.':'AI 요청에 실패했습니다.';throw Object.assign(fail(`${detail} (HTTP ${status}${code?' · '+code:''})`,code,status),{event:'http.error',reason:safeCode(keyReason||j?.error?.type||j?.error?.status)})}if(stream){try{return finish(resolve,readSSE(r.responseText,true))}catch(e){if(!e.status)e.status=status;throw e}}if(status===204||!r.responseText)return finish(resolve,{});try{j=JSON.parse(r.responseText)}catch{throw fail('AI 서비스 응답 형식 오류');}finish(resolve,j)}catch(e){finish(reject,e)}},
+    onload:r=>{if(done)return;const n=typeof r?.responseText==='string'?r.responseText.length:0;phase(onPhase,'received',n>0?{at:Date.now()}:undefined);try{if(r.finalUrl&&new URL(r.finalUrl).origin!==u.origin)throw fail('AI 리디렉션 요청을 거부했습니다.');let j;const status=Number(r.status);if(status<200||status>=300){try{j=JSON.parse(r.responseText)}catch{}const code=safeCode(j?.error?.code)||safeCode(j?.error?.status)||safeCode(j?.error)||safeCode(j?.code);const keyReason=googleKey&&Array.isArray(j?.error?.details)?j.error.details.map(x=>x?.reason).find(x=>x==='API_KEY_INVALID'||x==='API_KEY_SERVICE_BLOCKED'):'';const detail=keyReason==='API_KEY_INVALID'?'Gemini API 키가 거절되었습니다. Google AI Studio에서 발급한 유효한 키를 확인해 주세요.':keyReason==='API_KEY_SERVICE_BLOCKED'?'Gemini API 키의 서비스 제한을 확인해 주세요.':status===401?'인증이 거절되었습니다. 연결 상태를 확인해 주세요.':status===403?'계정 또는 모델 권한이 거절되었습니다.':status===429?'AI 사용량 한도 또는 요청 제한에 도달했습니다.':status===413?'요청 크기 한도를 초과했습니다.':'AI 요청에 실패했습니다.';throw Object.assign(fail(`${detail} (HTTP ${status}${code?' · '+code:''})`,code,status),{event:'http.error',reason:safeCode(keyReason||j?.error?.type||j?.error?.status)})}if(stream){try{return finish(resolve,readSSE(r.responseText,true))}catch(e){if(!e.status)e.status=status;throw e}}if(status===204||!r.responseText)return finish(resolve,{});try{j=JSON.parse(r.responseText)}catch{throw fail('AI 서비스 응답 형식 오류');}finish(resolve,j)}catch(e){finish(reject,e)}},
     onerror:()=>finish(reject,fail('AI 네트워크 연결 실패. 인증 정보는 유지됩니다.','network')),
     ontimeout:()=>finish(reject,fail('AI 응답 시간이 초과되었습니다. 인증 정보는 유지됩니다.','timeout')),
     onabort:()=>finish(reject,fail('AI 요청이 중단되었습니다.','abort'))});handle?.catch?.(()=>finish(reject,fail('AI 네트워크 연결 실패. 인증 정보는 유지됩니다.','network')));if(!done&&!receivedData)phase(onPhase,'waiting-response')}catch{finish(reject,fail('AI 요청을 시작하지 못했습니다.','network'))}
@@ -6689,10 +6686,10 @@ const SETTINGS_STYLE=`
   if(!navigator.locks){errorCode='Web Locks 미지원';throw Error(errorCode)}
   errorCode='저장소 초기화';const storage=await new C.Storage({get,set}).open();
   // Read/AI transport errors must not prevent the panel from opening. The
-  // redirect/auth safety check is selected for the manager at the first actual API request.
+  // authentication transport is selected for the manager at the first actual API request.
   const checkedRequest=C.adaptManagerRequest(o=>{if(!request)throw Error('이 브라우저에서 GM 네트워크 요청을 지원하지 않습니다.');return request(o)},info?.scriptHandler);
   const ai=C.createDirectAI({get:(k,d)=>get(k,d),set:(k,v)=>set(k,v),request:checkedRequest,lock:(k,fn,signal)=>{if(!navigator.locks)throw Error('이 브라우저에서 안전한 인증 갱신 잠금을 사용할 수 없습니다.');return signal?navigator.locks.request(k,{signal},fn):navigator.locks.request(k,fn)},openAuth:url=>C.openManagerAuth(openAuth,info?.scriptHandler,url)});
-  let transport;const crackTransport=async(url,options)=>{transport||=C.createCrackTransport({request:checkedRequest,readCookie:()=>document.cookie,version:info?.version,scriptHandler:info?.scriptHandler,fetcher:typeof globalThis.fetch==='function'?globalThis.fetch.bind(globalThis):null});return transport(url,options)};
+  let transport;const crackTransport=async(url,options)=>{transport||=C.createCrackTransport({request:checkedRequest,readCookie:()=>document.cookie,scriptHandler:info?.scriptHandler,fetcher:typeof globalThis.fetch==='function'?globalThis.fetch.bind(globalThis):null});return transport(url,options)};
   const platform=new C.CrackPlatform({fetcher:crackTransport});generation?.setReader(id=>platform.generationMessages(id));container=ownHost('rpm-independent-host',2147483600);const root=container.attachShadow({mode:'closed'});
   const version=info?.script?.version||RPMBuildVersion;
   const checkRelease=C.createPublicReleaseCheck(RPMPublicGitHubRepository,version,checkedRequest);
