@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.54
+// @version      0.2.55
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.54";
+const RPMBuildVersion="0.2.55";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -3632,10 +3632,32 @@ function adoptConversation(w,next,{takeOwnership=false}={}){
  adoptFinal(w,adopted);
  for(const r of V.allRooms(w))if(old.has(r.id))Object.assign(r,old.get(r.id));
 }
-async function memorySignature(w,working,group,source,guide,input,b=false){
- return {version:b?2:1,worldId:w.id,...(b?{basisHash:await fingerprint(memoryBasis(w))}:{rev:w.rev}),sourceHash:w.sourceHash,sourceRevision:w.sourceRevision||0,editEpoch:w.memoryEditEpoch||0,
+// Only saved append responses ignore display names. In-flight writes still
+// compare the complete live overrides in appendBase and saveAppend.
+async function appendHashes(w,working,saved){
+ const overrides=Object.create(null);
+ for(const [id,entry] of Object.entries(w.actorOverrides||{})){
+  if(!entry||typeof entry!=='object'||Array.isArray(entry)){overrides[id]=entry;continue;}
+  const {name,...rest}=entry;
+  if(Object.keys(rest).length)overrides[id]=rest;
+ }
+ const meta=working.memoryMeta;
+ // A legacy preference migration mirrors the original settings in its marker.
+ // Normalize only a matching marker, never actual memory or a stored checkpoint.
+ const base=meta?.legacyMigration!==undefined&&meta.legacyMigration===JSON.stringify(C.Guard.canon(w.actorOverrides))
+  ?{...working,memoryMeta:{...meta,legacyMigration:JSON.stringify(C.Guard.canon(overrides))}}:working;
+ const basisHash=await fingerprint(memoryBasis({...w,actorOverrides:overrides})),baseHash=await fingerprint(base);
+ // Older requests hashed the full preferences. Accept only an exact pair.
+ if(saved?.version===2&&(saved.basisHash!==basisHash||saved.baseHash!==baseHash)&&
+    saved.basisHash===await fingerprint(memoryBasis(w))&&saved.baseHash===await fingerprint(working))
+  return {basisHash:saved.basisHash,baseHash:saved.baseHash};
+ return {basisHash,baseHash};
+}
+async function memorySignature(w,working,group,source,guide,input,b=false,saved=null){
+ const hashes=b?await appendHashes(w,working,saved):null;
+ return {version:b?2:1,worldId:w.id,...(b?{basisHash:hashes.basisHash}:{rev:w.rev}),sourceHash:w.sourceHash,sourceRevision:w.sourceRevision||0,editEpoch:w.memoryEditEpoch||0,
   guide:E.GUIDE_REV,contract:E.UPDATE_SCHEMA,from:group[0]?.n??null,through:source.through,digest:source.digest,
-  baseHash:await fingerprint(working),requestHash:await V.hash(guide+'\n'+input),provider:w.settings.provider,model:w.settings.model,effort:w.settings.memoryEffort||'medium'};
+  baseHash:b?hashes.baseHash:await fingerprint(working),requestHash:await V.hash(guide+'\n'+input),provider:w.settings.provider,model:w.settings.model,effort:w.settings.memoryEffort||'medium'};
 }
 // A settings save can advance the RP revision between receiving and rechecking a
 // first build. With no live memory, baseHash covers the entire working checkpoint.
@@ -3899,7 +3921,7 @@ class Service{
   if(!group.length)return null;
   const source=await V.source(w.turns.filter(t=>t.n<=group.at(-1).n),w.id);
   const input=JSON.stringify({source,previous,identityCatalog:[],log:group.map(V.memoryTurnText),format,reviewRefs,userProtection});
-  const signature=await memorySignature(w,working,group,source,guide,input,pending.signature.version===2);
+  const signature=await memorySignature(w,working,group,source,guide,input,pending.signature.version===2,pending.signature);
   if(!sameMemoryRequest(pending.signature,signature,w,mode)||pending.through!==source.through)return null;
   const recovery=E.itemRecovery(R.memoryJson(pending.raw).text,working,source,group,previous,repair,w.turns,reviewRefs,{routineCollection:mode!=='repair'});
   return recovery&&{...recovery,mode,guide,working,migratedOverrides,group,remaining,source,previous,reviewRefs,userProtection};
@@ -4502,7 +4524,7 @@ class Service{
     this.diagnostics?.step(w.id,'request-prepared',{from:group[0]?.n,to:group.at(-1)?.n,inputBytes,inputChars,requestLimitChars:planned.cap,selectedPast:planned.selectedPast,turnCount:group.length});if(stop())return await finishStop();failureMeta=this.requestMeta(w,guide,input,'memory');
     // Validate the stored request basis here. Recheck the full remote lineage at each save boundary.
     if(append)await this.appendBase(w,basis,guide);
-    const signature=await memorySignature(w,working,group,source,guide,input,append);let raw;const reusedRaw=!!pending;
+    const signature=await memorySignature(w,working,group,source,guide,input,append,pending?.signature);let raw;const reusedRaw=!!pending;
     if(pending){failureStage='pending-verify';if(!sameMemoryRequest(pending.signature,signature,w,mode)||typeof pending.raw!=='string'||pending.checksum!==await V.hash(pending.raw)||typeof pending.opId!=='string')throw localFailure('stale_pending','완료 응답의 원문/기억/요청 기준이 일치하지 않습니다.');raw=pending.raw;this.memoryUpdate(w.id,{recoveryAvailable:true,phase:'recovery'});}else{failureStage='provider';raw=await abortable(this.request(w,guide,input,ctrl.signal,'memory',[],'memory',{memoryBuild:true}),ctrl.signal);if(stop()&&!append)return await finishStop();failureStage='pending-write';this.memoryUpdate(w.id,{stage:'persist-response'});const record={signature,opId:crypto.randomUUID(),through:source.through,raw,checksum:await V.hash(raw),requestId:this.memoryState(w.id)?.requestId??null,at:Date.now()};if(stop()&&!append)return await finishStop();try{await this.storage.set(recoveryKey(w.id),record);pending=record;}catch{if(!receivedInbox.has(this))receivedInbox.set(this,new Map());receivedInbox.get(this).set(w.id,record);throw localFailure('pending_write','완료 응답 저장 실패');}this.memoryUpdate(w.id,{recoveryAvailable:true});}
     if(stop())return await finishStop();failureStage='verify';this.memoryUpdate(w.id,{stage:'verify'});if(append)await this.appendBase(w,basis,guide);else if(!this.storage.saveVerified)await this.valid(w,rev,sourceHash);if(stop())return await finishStop();
     failureMeta.outputBytes=C.bytes(raw);this.diagnostics?.step(w.id,'parse-validate',{outputBytes:failureMeta.outputBytes});const verify=body=>V.guardResetIdentity(w,E.mergeUpdate(body,working,source,group,prev,repair,w.turns,planned.reviewRefs,collectionOptions));
@@ -4887,11 +4909,23 @@ function apply(m,w,op){
  else throw Error('지원하지 않는 편집입니다.');
 }
 function read(m,t){if(t.collection==='world')return m.world;if(t.collection==='actors'){const a=m.actors.find(a=>a.id===t.id);if(!a)throw Error('인물 없음');if(t.field==='relations')return a.relations?.find(r=>r.targetId===t.targetId)||null;if(t.field==='form')return a.addressForms?.find(r=>eq(formKey(r),t.key))||null;if(t.field==='alias')return a.aliases.includes(t.key);if(t.field.startsWith('language.'))return a.language[t.field.slice(9)]??'';return a[t.field]??'';}if(t.collection==='quotes'){const q=m.quotes[Number(t.id.slice(2))];return t.field==='access'?q.knownBy.includes(t.key):q[t.field]??null;}const row=m[t.collection].find(e=>e.id===t.id);if(t.field==='access')return row.knowledge.find(k=>k.actorId===t.key)?.via??null;if(t.field==='related')return row.people.includes(t.key);return t.field==='row'?row:row[t.field];}
+function displayOverrides(w,overrides,actorId,displayName){
+ const actor=w.memory.actors.find(a=>a.id===actorId),name=displayName.trim();
+ if(!actor||!name)throw Error('표시 이름과 인물을 확인하세요.');
+ if(name===(w.actorOverrides[actorId]?.name||actor.name))return overrides;
+ return {...overrides,[actorId]:{...overrides[actorId],name}};
+}
 async function prepare(w,s,ops,{displayName,actorId}={}){
- assertCurrent(w,s);const next={...w,memory:clone(w.memory),history:w.history.slice(),checkpoints:w.checkpoints.slice(),actorOverrides:clone(w.actorOverrides)};
+ assertCurrent(w,s);
+ // Only a standalone display preference can skip the memory edit transaction.
+ if(displayName!==undefined&&ops.length===0){
+  const actorOverrides=displayOverrides(w,w.actorOverrides,actorId,displayName);
+  return actorOverrides===w.actorOverrides?null:{...w,actorOverrides};
+ }
+ const next={...w,memory:clone(w.memory),history:w.history.slice(),checkpoints:w.checkpoints.slice(),actorOverrides:clone(w.actorOverrides)};
  next.actorOverrides=G.legacyOverrides(next,next.memory);
  for(const op of ops)apply(next.memory,w,op);
- if(displayName!==undefined){if(!displayName.trim()||!w.memory.actors.some(a=>a.id===actorId))throw Error('표시 이름과 인물을 확인하세요.');if(displayName.trim()!==(w.actorOverrides[actorId]?.name||w.memory.actors.find(a=>a.id===actorId).name))next.actorOverrides[actorId]={...(next.actorOverrides[actorId]||{}),name:displayName.trim()};}
+ if(displayName!==undefined)next.actorOverrides=displayOverrides(w,next.actorOverrides,actorId,displayName);
  try{G.validateManual(next.memory,w.turns);if(next.memory.source.through!==null)V.validateMemory(next.memory,w.turns,await V.source(w.turns.filter(t=>t.n<=next.memory.source.through),w.id));V.retention(w.memory,next.memory);}catch(e){if(e.code==='protected_edit_conflict')e.message+=' 기존 잠금·정정의 근거와 충돌해 저장하지 않았습니다. 본문과 인지 보호를 확인하거나 취소하세요.';throw e;}
  assertCurrent(w,s);if(eq(next.memory,w.memory)&&eq(next.actorOverrides,w.actorOverrides))return null;
  next.history.push({memory:clone(w.memory),reason:'수동 인물·기억 수정',sourceHash:w.sourceHash,editEpoch:w.memoryEditEpoch||0});next.memoryEditEpoch=(w.memoryEditEpoch||0)+1;next.scopeEpoch=(w.scopeEpoch||0)+1;V.rememberCheckpoint(next,next.memory);return next;
@@ -6022,7 +6056,13 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  function actorFieldText(a,f){return f==='language'?languageDescription(a.language):f==='aliases'?a.aliases.join(', '):a[f]||'';}
  function basicDetail(f){const a=V.canonicalActor(w.memory.actors.find(a=>a.id===hubId),w.actorOverrides[hubId]||{},w.memory);if(!Object.hasOwn(actorFieldLabels,f)||f==='display')throw Error('기본 정보 항목을 확인하세요.');showSheet(actorFieldLabels[f],`<div class="stack">${para(actorFieldLabels[f],actorFieldText(a,f))}</div>`,button('수정하기','edit-actor-field',f,'primary',busy()||readBusy),'actor-basic-detail');}
- function editActorField(f){const id=hubId,a=w.memory.actors.find(x=>x.id===id),m=V.clone(w.memory);if(!a||!Object.hasOwn(actorFieldLabels,f))throw Error('편집할 인물을 확인하세요.');C.Guard.legacyOverrides(w,m);const effective=m.actors.find(a=>a.id===id);beginEdit('actor-field',{id,field:f,language:effective.language,itemKey:editorItem(f,id)});let content=f==='display'?`<label>메신저용 애칭${field('actor-name',w.actorOverrides[id]?.name||a.name)}</label><p class="muted">정식 인물명과 RP에서 부르는 호칭은 변경하지 않습니다.</p>`:f==='language'?languageInputs(effective):f==='aliases'?`<label>식별용 별칭 (쉼표로 구분)${field('actor-aliases',effective.aliases.join(', '))}</label>`:`<label>${actorFieldLabels[f]}${area('actor-'+f,effective[f]||'')}</label>${lockInput('actor-lock-'+f,ME.locked(m,{collection:'actors',id,field:f}))}`;showPage(actorFieldLabels[f],`<div class="stack editor-fields">${content}</div>`,editFooter('save-actor-field',id),'actor-field');}
+ function editActorField(f){
+  const id=hubId,a=w.memory.actors.find(x=>x.id===id);
+  if(!a||!Object.hasOwn(actorFieldLabels,f))throw Error('편집할 인물을 확인하세요.');
+  const m=f==='display'?w.memory:V.clone(w.memory);
+  if(f!=='display')C.Guard.legacyOverrides(w,m);
+  const effective=m.actors.find(a=>a.id===id);
+  beginEdit('actor-field',{id,field:f,language:effective.language,itemKey:editorItem(f,id)});let content=f==='display'?`<label>메신저용 애칭${field('actor-name',w.actorOverrides[id]?.name||a.name)}</label><p class="muted">정식 인물명과 RP에서 부르는 호칭은 변경하지 않습니다.</p>`:f==='language'?languageInputs(effective):f==='aliases'?`<label>식별용 별칭 (쉼표로 구분)${field('actor-aliases',effective.aliases.join(', '))}</label>`:`<label>${actorFieldLabels[f]}${area('actor-'+f,effective[f]||'')}</label>${lockInput('actor-lock-'+f,ME.locked(m,{collection:'actors',id,field:f}))}`;showPage(actorFieldLabels[f],`<div class="stack editor-fields">${content}</div>`,editFooter('save-actor-field',id),'actor-field');}
  async function saveActorField(id){const d=editDraft;if(d?.kind!=='actor-field'||d.id!==id)throw Error('인물 편집을 다시 열어 주세요.');const f=d.field,op={kind:'actor',id};if(f==='display'){await commitEditor([],{actorId:id,displayName:$('#actor-name').value});return;}if(f==='language')op.language=readLanguage();else if(f==='aliases')op.aliases=$('#actor-aliases').value.split(',').map(x=>x.trim()).filter(Boolean);else{op[f]=$('#actor-'+f).value;op.locks={[f]:$('#actor-lock-'+f).checked};}await commitEditor([op]);}
  function actorsSheet(){
   showPage('인물과 프로필',`<div class="stack"><label class="searchbox">${svg('search')}${field('hub-actor-search',actorSearches.get(w.id)||'','이름 · 애칭 · 식별용 별칭 검색')}</label>
