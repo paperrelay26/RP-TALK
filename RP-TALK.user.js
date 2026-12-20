@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.44
+// @version      0.2.45
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.44";
+const RPMBuildVersion="0.2.45";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -459,7 +459,8 @@ const autoReady=w=>!!w?.settings?.autoConsent&&w.settings.autoWhen==="rp"&&Numbe
 function controlledActor(w,r){if(r.mode!=="participate")return null;const id=r.controlledId||w.memory.actors.find(a=>a.role==='PC'&&r.members.includes(a.id))?.id;return r.members.includes(id)?historicalActor(w,r,id):null;}
 function fixedPov(w,r){return r.mode==="participate"?controlledActor(w,r)?.id||r.members[0]:r.members.includes(r.pov)?r.pov:r.members[0]}
 const pendingIds=r=>{const waiting=r.pendingIds||[];if(!waiting.length)return new Set();if(waiting.length===1)return new Set(r.messages.some(m=>m.id===waiting[0])?waiting:[]);const ids=new Set(r.messages.map(m=>m.id));return new Set(waiting.filter(id=>ids.has(id)));};
-const pendingReplyAvailable=(r,count)=>!r.failed||(r.failed.kind==='reply'&&r.mode==='participate'&&medium(r.medium)==='modern'&&(count??pendingIds(r).size)>0);
+// A committed outgoing message supersedes a failed reroll, including on journal replay.
+const pendingReplyAvailable=(r,count)=>!r.failed||((r.failed.kind==='reply'||r.failed.kind==='reroll')&&r.mode==='participate'&&medium(r.medium)==='modern'&&(count??pendingIds(r).size)>0);
 const photoText=(description,caption="")=>`[사진 전송${description?" — "+description:" — 설명 미확인"}]${caption?"\n"+caption:""}`;
 const imageURI=s=>typeof s==="string"&&s.length<=300000&&/^data:image\/(jpeg|webp|png);base64,[A-Za-z0-9+/=]+$/.test(s);
 function setPhotoDescription(m,text){m.photoDescription=String(text).trim();m.original=photoText(m.photoDescription,m.caption||"");}
@@ -3547,6 +3548,14 @@ async function memorySignature(w,working,group,source,guide,input,b=false){
   guide:E.GUIDE_REV,contract:E.UPDATE_SCHEMA,from:group[0]?.n??null,through:source.through,digest:source.digest,
   baseHash:await fingerprint(working),requestHash:await V.hash(guide+'\n'+input),provider:w.settings.provider,model:w.settings.model,effort:w.settings.memoryEffort||'medium'};
 }
+// A settings save can advance the RP revision between receiving and rechecking a
+// first build. With no live memory, baseHash covers the entire working checkpoint.
+// Legacy exclusive jobs with live memory still need rev. Keep all write fences.
+function sameMemoryRequest(saved,now,w,mode){
+ if(eq(saved,now))return true;
+ return saved?.version===1&&mode==='initial'&&Number.isSafeInteger(saved.rev)&&saved.rev>=0&&saved.rev<now.rev&&
+  eq(w.memory,V.emptyMemory())&&eq({...saved,rev:now.rev},now);
+}
 async function finalMemoryWorld(w,working,migratedOverrides,runId){
  V.normalizeRoomReferences(w);
  if(V.allRooms(w).some(r=>!r.identityArchive&&r.members.some(id=>!working.actors.some(a=>a.id===id))))throw Error('기존 대화방 인물 ID가 누락되었습니다. 체크포인트를 보존했습니다.');
@@ -3783,7 +3792,7 @@ class Service{
  // Rebuild the failed request locally, including settings and the latest compatible checkpoint.
  async itemRecoveryPlan(w,pending,job){
   if(typeof pending?.raw!=='string'||typeof pending.opId!=='string'||pending.signature?.worldId!==w.id||
-     (pending.signature.version!==2&&pending.signature.rev!==w.rev)||pending.signature.sourceHash!==w.sourceHash||pending.checksum!==await V.hash(pending.raw)||V.sourceBuildBlocked(w))return null;
+     pending.signature.sourceHash!==w.sourceHash||pending.checksum!==await V.hash(pending.raw)||V.sourceBuildBlocked(w))return null;
   const {working,remaining,repair}=await V.buildPlan(w);
   if(repair||!remaining.length)return null;
   const migratedOverrides=C.Guard.legacyOverrides(w,working);
@@ -3796,7 +3805,7 @@ class Service{
   const source=await V.source(w.turns.filter(t=>t.n<=group.at(-1).n),w.id);
   const input=JSON.stringify({source,previous,identityCatalog:[],log:group.map(V.memoryTurnText),format,reviewRefs,userProtection});
   const signature=await memorySignature(w,working,group,source,guide,input,pending.signature.version===2);
-  if(!C.Guard.eq(pending.signature,signature)||pending.through!==source.through)return null;
+  if(!sameMemoryRequest(pending.signature,signature,w,mode)||pending.through!==source.through)return null;
   const recovery=E.itemRecovery(pending.raw,working,source,group,previous,repair,w.turns,reviewRefs,{routineCollection:mode!=='repair'});
   return recovery&&{...recovery,mode,guide,working,migratedOverrides,group,remaining,source,previous,reviewRefs,userProtection};
  }
@@ -4371,7 +4380,7 @@ class Service{
     // Validate the stored request basis here. Recheck the full remote lineage at each save boundary.
     if(append)await this.appendBase(w,basis,guide);
     const signature=await memorySignature(w,working,group,source,guide,input,append);let raw;const reusedRaw=!!pending;
-    if(pending){failureStage='pending-verify';if(!C.Guard.eq(pending.signature,signature)||typeof pending.raw!=='string'||pending.checksum!==await V.hash(pending.raw)||typeof pending.opId!=='string')throw localFailure('stale_pending','완료 응답의 원문/기억/요청 기준이 일치하지 않습니다.');raw=pending.raw;this.memoryUpdate(w.id,{recoveryAvailable:true,phase:'recovery'});}else{failureStage='provider';raw=await abortable(this.request(w,guide,input,ctrl.signal,'memory',[],'memory',{memoryBuild:true}),ctrl.signal);if(stop()&&!append)return await finishStop();failureStage='pending-write';this.memoryUpdate(w.id,{stage:'persist-response'});const record={signature,opId:crypto.randomUUID(),through:source.through,raw,checksum:await V.hash(raw),requestId:this.memoryState(w.id)?.requestId??null,at:Date.now()};if(stop()&&!append)return await finishStop();try{await this.storage.set(recoveryKey(w.id),record);pending=record;}catch{if(!receivedInbox.has(this))receivedInbox.set(this,new Map());receivedInbox.get(this).set(w.id,record);throw localFailure('pending_write','완료 응답 저장 실패');}this.memoryUpdate(w.id,{recoveryAvailable:true});}
+    if(pending){failureStage='pending-verify';if(!sameMemoryRequest(pending.signature,signature,w,mode)||typeof pending.raw!=='string'||pending.checksum!==await V.hash(pending.raw)||typeof pending.opId!=='string')throw localFailure('stale_pending','완료 응답의 원문/기억/요청 기준이 일치하지 않습니다.');raw=pending.raw;this.memoryUpdate(w.id,{recoveryAvailable:true,phase:'recovery'});}else{failureStage='provider';raw=await abortable(this.request(w,guide,input,ctrl.signal,'memory',[],'memory',{memoryBuild:true}),ctrl.signal);if(stop()&&!append)return await finishStop();failureStage='pending-write';this.memoryUpdate(w.id,{stage:'persist-response'});const record={signature,opId:crypto.randomUUID(),through:source.through,raw,checksum:await V.hash(raw),requestId:this.memoryState(w.id)?.requestId??null,at:Date.now()};if(stop()&&!append)return await finishStop();try{await this.storage.set(recoveryKey(w.id),record);pending=record;}catch{if(!receivedInbox.has(this))receivedInbox.set(this,new Map());receivedInbox.get(this).set(w.id,record);throw localFailure('pending_write','완료 응답 저장 실패');}this.memoryUpdate(w.id,{recoveryAvailable:true});}
     if(stop())return await finishStop();failureStage='verify';this.memoryUpdate(w.id,{stage:'verify'});if(append)await this.appendBase(w,basis,guide);else if(!this.storage.saveVerified)await this.valid(w,rev,sourceHash);if(stop())return await finishStop();
     this.diagnostics?.step(w.id,'parse-validate',{outputBytes:C.bytes(raw)});const verify=body=>V.guardResetIdentity(w,E.mergeUpdate(body,working,source,group,prev,repair,w.turns,planned.reviewRefs,collectionOptions));
     let result;
@@ -4995,6 +5004,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(ownBusy)return `<span><i class="spinner"></i> ${escape(progress||'응답 생성 중')}</span>${service.busy.get(w.id)==='memory'?'':button('요청 취소','pause')}`;
   if(activeReveal())return `<span class="muted">답장이 도착하고 있어요.</span>${button('모두 보기','reveal-all')}`;
   if(blocked)return '<span class="muted">다른 대화방에서 답장을 생성하고 있어요.</span>';
+  if(r.failed?.kind==='reroll'&&V.pendingReplyAvailable(r))return '';
   return r.failed?`<div class="failure-banner"><span class="error">${escape(r.failed.message)}</span><div class="failure-actions">${button('오류 상세','error-details',r.id,'secondary')}${r.failed.kind==='reroll'?button('다시 생성',r.failed.rerollMode==='single'?'reroll-single':'reroll','','secondary'):''}</div></div>`:'';
  }
  function updateReplyStatus(r){
@@ -6229,6 +6239,21 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  function appearanceSheet(){const colors=[['블루','#356be7'],['라벤더','#7b5bcc'],['로즈','#c44870'],['청록','#087f82'],['슬레이트','#516176']];showSheet('화면과 메시지',`<div class="stack appearance-ui"><h3>메시지 도착 속도</h3><div class="speed-card"><label><span class="rpm-visually-hidden">메시지 도착 속도</span><select id="reply-speed" aria-describedby="reply-speed-help" ${busy()||readBusy||replySpeedSaving?'disabled':''}>${replySpeeds.map(([id,label])=>`<option value="${id}" ${(w.settings.replySpeed||'fast')===id?'selected':''}>${label}</option>`).join('')}</select></label><p id="reply-speed-help" class="muted">AI 답장이 준비되면 첫 말풍선은 바로 표시돼요. 이후 여러 말풍선의 표시 간격만 조절해요.</p></div><div><h3>포인트 컬러</h3><p class="muted">보낸 메시지와 주요 버튼에 적용돼요.</p></div><div class="color-options">${colors.map(([n,c])=>`<button class="swatch" data-act="preset" data-arg="${c}" aria-label="${n}" aria-pressed="${appearance.accent===c}"><span style="background:${c};color:${V.colorTokens(c).ink}">${appearance.accent===c?'✓':''}</span></button>`).join('')}</div><div class="row"><label class="grow">직접 색상${field('custom-hex',appearance.accent,'#RRGGBB')}</label><label>색상<input id="custom-color" type="color" value="${appearance.accent}"></label></div><label>화면 모드<select id="appearance-mode">${[['system','시스템 설정 따름'],['light','라이트'],['dark','다크']].map(([v,n])=>`<option value="${v}" ${appearance.mode===v?'selected':''}>${n}</option>`).join('')}</select></label><label>글자 크기<select id="font-size">${[['small','작게'],['normal','보통'],['large','크게'],['xlarge','아주 크게']].map(([v,n])=>`<option value="${v}" ${(w.settings.fontSize||'normal')===v?'selected':''}>${n}</option>`).join('')}</select></label><div class="theme-preview"><p class="muted">실시간 미리보기</p><div class="bubble">조금 있다가 만나.<span class="translation">중립색 말풍선</span></div><div class="bubble mine">좋아, 이따 봐!<span class="translation">포인트 컬러 적용</span></div><div class="row spread"><span class="chip">선택됨 ✓</span><button class="send" aria-label="전송 색상 미리보기">${svg('send')}</button></div></div>${button('기본값 복원','reset-theme','','secondary')}</div>`,'','appearance')}
  function roomMenu(id){const r=w.rooms.find(x=>x.id===id);if(!r)return;showSheet(name(r),`<div class="stack">${button('대화방 열기','room',id,'secondary')}${button('휴지통으로 이동','delete-room',id,'danger',busy()||readBusy)}</div>`,'','room-menu')}
+ // Stage only the mutable containers. A rejected write must not affect a later save.
+ async function commitRoomChange(change){
+  const current=w;
+  roomMutation=true;
+  try{
+   const next=V.normalizeRoomReferences({...current});
+   next.rooms=next.rooms.slice();
+   if(next.trash)next.trash=next.trash.slice();
+   change(next);
+   await storage.save(next);
+   if(w!==current)return false;
+   w=next;
+   return true;
+  }finally{roomMutation=false;}
+ }
  function trashSheet(){showSheet('휴지통',`<div class="stack"><p class="muted">삭제한 대화방은 복원하거나 영구 삭제할 수 있어요. 본편에 이미 주입한 내용은 변경하지 않습니다.</p>${(w.trash||[]).map(x=>`<div class="memory-card"><h3>${escape(name(x.room))}</h3><p class="muted">${x.room.messages.length}개 메시지 · ${escape(x.deletedAt.slice(0,10))} 삭제</p><div class="row spread">${button('복원','restore-room',x.room.id,'secondary',busy()||readBusy)}${button('영구 삭제','purge-room',x.room.id,'danger',busy()||readBusy)}</div></div>`).join('')||'<p class="muted">휴지통이 비어 있습니다.</p>'}</div>`,'','trash')}
  function photoView(id,edit=false){const m=room()?.messages.find(m=>m.id===id);if(!m?.photo)return;showSheet(edit?'사진 설명 보기 · 수정':'사진',`<div class="stack"><img class="photo-full" src="${escape(w.messagePhotos?.[id]||'')}" alt="첨부 사진">${edit?`<label>사진 설명${area('photo-description',m.photoDescription||'','사진에 보이는 내용')}</label><p class="muted">설명은 대화창에 표시되지 않고 이후 AI 참고와 본편 주입에 사용됩니다.</p>`:''}</div>`,edit?button('저장','save-photo-description',id,'primary'):button('사진 설명 보기 · 수정','photo-description',id,'secondary'),'photo-view');}
  function contextMenu(id){if(selection||busy())return;const r=room(),m=r.messages.find(m=>m.id===id);if(!m)return;if(r.identityArchive){showSheet(m.photo?'사진':'메시지',`<div class="preview">${escape(m.original)}${m.translation?'\n'+escape(m.translation):''}</div><div class="context-menu">${m.photo?button('사진 크게 보기','view-photo',id):''}${button('복사','copy-message',id)}</div>`,'','context');return}if(m.photo){showSheet('사진',`<div class="context-menu">${button('사진 크게 보기','view-photo',id)}${button('사진 설명 보기 · 수정','photo-description',id)}${button('사진 설명 복사','copy-photo-description',id)}${button('삭제','delete-message',id,'danger')}</div>`,'','photo-menu');return}showSheet('메시지',`<div class="preview">${escape(m.original)}</div><div class="context-menu">${button('복사','copy-message',id)}${button('수정','edit-message',id)}${r.messages.at(-1)?.id===id&&V.rerollTargets(r,'single',w).length?button('이 메시지 다시 생성','reroll-single',id)+(V.lastBatch(r).length>1?button('마지막 답장 묶음 다시 생성','reroll',id):''):''}${button('삭제','delete-message',id,'danger')}</div>`,'','context')}
@@ -6444,10 +6469,13 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'save-room':{const r=room(),rpDate=C.messageStampInput($('#room-date').value);r.name=$('#edit-room-name').value.trim();r.instruction=$('#edit-room-guide').value;r.manualMemory=$('#edit-room-memory').value;r.referenceIds=chosenReferences();if(!r.referenceIds.includes(r.continuationSourceId))delete r.continuationSourceId;r.rpDate=rpDate;await storage.save(w);closeSheet();render();break}
    case'trash':trashSheet();break;
    case'delete-room':{const id=arg||rid,r=w.rooms.find(x=>x.id===id);if(!r)throw Error('대화방이 없습니다.');showSheet('대화방 삭제',`<p>${escape(name(r))} 방을 휴지통으로 이동합니다. 나중에 복원할 수 있습니다.</p>`,button('휴지통으로 이동','confirm-delete-room',id,'danger'));break;}
-   case'confirm-delete-room':{if(screen==='chat'&&rid===arg)capture();V.trashRoom(w,arg);await storage.save(w);closeSheet(true);if(rid===arg){rid='';screen='list';}render();toast('휴지통으로 이동했습니다.');break;}
-   case'restore-room':V.restoreRoom(w,arg);await storage.save(w);trashSheet();render();toast('대화방을 복원했습니다.');break;
+   case'confirm-delete-room':{if(screen==='chat'&&rid===arg)capture();if(!await commitRoomChange(next=>V.trashRoom(next,arg)))break;closeSheet(true);if(rid===arg){rid='';screen='list';}render();toast('휴지통으로 이동했습니다.');break;}
+   case'restore-room':if(!await commitRoomChange(next=>V.restoreRoom(next,arg)))break;trashSheet();render();toast('대화방을 복원했습니다.');break;
    case'purge-room':showSheet('대화방 영구 삭제','<p>이 대화방의 기록을 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다. 기존 본편 주입 기록은 그대로 유지됩니다.</p>',button('영구 삭제','confirm-purge-room',arg,'danger'));break;
-   case'confirm-purge-room':V.purgeRoom(w,arg);await storage.save(w);await storage.set(`view:${w.id}:${arg}`,null);closeSheet();trashSheet();render();toast('휴지통에서 삭제했습니다.');break;
+   case'confirm-purge-room':if(!await commitRoomChange(next=>{
+    if(next.messagePhotos)next.messagePhotos={...next.messagePhotos};
+    V.purgeRoom(next,arg);
+   }))break;await storage.set(`view:${w.id}:${arg}`,null);closeSheet();trashSheet();render();toast('휴지통에서 삭제했습니다.');break;
    case'send':{if(w.memory.source.through===null)throw Error('기억을 먼저 준비해 주세요.');const r=room();if(replyFailureBlocksSend(r))throw Error('이전 답장을 재시도하거나 먼저 메시지를 수정하세요.');const text=$('#compose').value,photo=isModern()?photoDraft():null;if(!text.trim()&&!photo)break;if(r.mode!=='participate'||!V.controlledActor(w,r))throw Error('직접 참여 인물의 발신 권한이 없습니다.');r.draft=text;if(!isModern()){const length=V.letterLength($('#letter-compose-length')?.value||r.letterLength);
    const clockWorld={...w},sourceClock=V.sceneClockNeedsRecovery(clockWorld)?await service.resolveSceneClock(clockWorld):V.sceneClock(clockWorld);
    const setLetter=(target,entry)=>{entry.letterLength=length;entry.letterAction='reply';entry.letterTopic='';V.appendPC(target,entry,text,null,{sourceClock});};
@@ -6474,7 +6502,17 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'edit-message':{const m=room().messages.find(m=>m.id===arg);if(!m||m.photo)throw Error('수정할 메시지가 없습니다.');showSheet('메시지 수정',`<div class="stack"><label>원문${area('edit-original',m.original)}</label><label>번역${area('edit-translation',m.translation)}</label><label>RP 시각${clockField('edit-message-date',m.date||'')}</label><p class="muted">이미 주입된 본편 내용은 자동으로 바뀌지 않습니다.</p></div>`,button('저장','save-message',arg,'primary'));break}
    case'save-message':{const r=room();if(busy()||!r)throw Error('대화 상태가 변경되었습니다.');roomMutation=true;try{const edited=V.clone(r);E.editMessage(edited,arg,{original:$('#edit-original').value,translation:$('#edit-translation').value,date:C.messageStampInput($('#edit-message-date').value)});const next={...w,rooms:w.rooms.map(x=>x.id===r.id?edited:x)};await storage.save(next);w=next;service.searchTopics.clear();closeSheet(true);render();}finally{roomMutation=false}break}
    case'delete-message':showSheet('메시지 삭제','<p>이 메시지를 삭제할까요? 주입된 본편은 바뀌지 않습니다.</p>',button('삭제','confirm-delete-message',arg,'danger'));break;
-   case'confirm-delete-message':{const r=room();E.confirmReroll(r);r.messageHistory=[...(r.messageHistory||[]),{reason:'삭제',message:V.clone(r.messages.find(m=>m.id===arg))}];r.messages=r.messages.filter(m=>m.id!==arg);r.pendingIds=(r.pendingIds||[]).filter(id=>id!==arg);V.archiveSourceChanged(r,arg);if(r.failed?.kind==='reply')r.failed=null;await storage.save(w);closeSheet(true);render();break}
+   case'confirm-delete-message':{
+    const edited=V.clone(room());
+    E.confirmReroll(edited);
+    edited.messageHistory=[...(edited.messageHistory||[]),{reason:'삭제',message:edited.messages.find(m=>m.id===arg)}];
+    edited.messages=edited.messages.filter(m=>m.id!==arg);
+    edited.pendingIds=(edited.pendingIds||[]).filter(id=>id!==arg);
+    V.archiveSourceChanged(edited,arg);
+    if(edited.failed?.kind==='reply')edited.failed=null;
+    if(!await commitRoomChange(next=>{next.rooms[next.rooms.indexOf(room())]=edited;}))break;
+    closeSheet(true);render();break
+   }
    case'select':if(room())finishReveal(revealKey(room()),false);selection=new Set();render();break;
    case'select-none':selection?.clear();render();break;
    case'select-all':{const used=injectedIds();selection=new Set(room().messages.filter(m=>!used.has(m.id)).map(m=>m.id));render();if(used.size)toast('이미 주입한 메시지는 자동 선택에서 제외했어요.');break}
@@ -6518,7 +6556,24 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'build':{if(sheetKind==='memory-import-done')closeSheet(true);await runMemory({refresh:true});break}
    case'external':case'external-full':if(act==='external'&&w.memory.source.through===null)throw Error('먼저 전체 재구축으로 기억을 정리해 주세요.');download(act==='external-full'?'RP-Messenger-전체-재구축.zip':'RP-Messenger-이어서-기억-정리.zip',await V.exportPack(w,act==='external-full',await storage.get(V.GUIDE_SETTINGS_KEY)));toast('외부 AI 정리 ZIP을 만들었습니다.');break;
    case'import-memory':{const id=w.id;pick('.txt,.json',async f=>{const raw=await f.text();if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');const rev=w.rev,up=await V.prepareMemoryImport(w,C.parseJson(raw));if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})});break;}
-   case'confirm-import':{if(!pendingImport||w.id!==pendingImport.worldId||w.rev!==pendingImport.rev)throw Error('가져오기 검토 중 RP가 변경되었습니다.');const importedMemory=pendingImport.kind==='memory'||pendingImport.parts?.includes('memory');if(importedMemory&&service.memoryState(w.id)?.stage==='elsewhere')throw Error('다른 탭의 기억 정리를 먼저 종료하세요.');if(pendingImport.kind==='memory'){await V.prepareMemoryImport(w,pendingImport.data);await storage.set('before-restore:'+w.id,w);w.history.push({memory:V.clone(w.memory),sourceHash:w.sourceHash,reason:'기억 가져오기'});w.memory=pendingImport.data;delete w.memoryRecovery;delete w.lastRecoveryAction;w.memoryEditEpoch=(w.memoryEditEpoch||0)+1;w.scopeEpoch=(w.scopeEpoch||0)+1;V.reconnectArchivedRooms(w);V.rememberCheckpoint(w,w.memory);w.invalidFrom=null;w.canonPendingFrom=null;delete w.builtTurnBeforeAppend;w.repairChange=null;w.memoryInvalid={experiences:[],current:[]};await storage.save(w)}else{await storage.set('before-restore:'+w.id,V.cloneWorld(w));const restored=pendingImport.data;restored.rev=w.rev;if(pendingImport.recoveryRecords?.length)await service.stageRecoveryRestore(restored,pendingImport.recoveryRecords);await storage.save(restored);w=V.normalizeCommunication(restored);C.Storage.applyPreferences(w,sharedPrefs);if(pendingImport.parts?.includes('conversations')){for(const r of V.allRooms(restored)){const key=restored.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}screen='list';rid='';roomSelection=null;}if(importedMemory){await service.clearJob(w.id);autoAttempts.delete(w.id)}pendingImport=null;backupCandidate=null;closeSheet(true);render();if(importedMemory){const through=w.memory.source.through,missing=V.pendingTurns(w);showSheet('기억 가져오기 완료',`<div class="stack"><p>${through===null?'정리된 기억이 없습니다.':escape(through)+'턴까지 기억을 가져왔어요.'}</p><p class="muted">${missing?'나머지 '+missing+'턴은 추가 정리가 필요해요.':'추가 정리할 턴이 없어요.'}</p></div>`,button('닫기','close-sheet','','secondary')+(missing?button('정리하기','build','','primary'):''),'memory-import-done')}else toast('적용했습니다.');break}
+   case'confirm-import':{if(!pendingImport||w.id!==pendingImport.worldId||w.rev!==pendingImport.rev)throw Error('가져오기 검토 중 RP가 변경되었습니다.');const importedMemory=pendingImport.kind==='memory'||pendingImport.parts?.includes('memory');if(importedMemory&&service.memoryState(w.id)?.stage==='elsewhere')throw Error('다른 탭의 기억 정리를 먼저 종료하세요.');if(pendingImport.kind==='memory'){
+    const current=w,data=pendingImport.data;
+    roomMutation=true;
+    try{
+     const next=V.cloneWorld(current);
+     await V.prepareMemoryImport(next,data);
+     await storage.set('before-restore:'+current.id,current);
+     next.history.push({memory:next.memory,sourceHash:next.sourceHash,reason:'기억 가져오기'});
+     next.memory=data;delete next.memoryRecovery;delete next.lastRecoveryAction;
+     next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.scopeEpoch=(next.scopeEpoch||0)+1;
+     V.reconnectArchivedRooms(next);V.rememberCheckpoint(next,next.memory);
+     next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;
+     next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};
+     await storage.save(next);
+     if(w!==current)break;
+     w=next;
+    }finally{roomMutation=false;}
+   }else{await storage.set('before-restore:'+w.id,V.cloneWorld(w));const restored=pendingImport.data;restored.rev=w.rev;if(pendingImport.recoveryRecords?.length)await service.stageRecoveryRestore(restored,pendingImport.recoveryRecords);await storage.save(restored);w=V.normalizeCommunication(restored);C.Storage.applyPreferences(w,sharedPrefs);if(pendingImport.parts?.includes('conversations')){for(const r of V.allRooms(restored)){const key=restored.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}screen='list';rid='';roomSelection=null;}if(importedMemory){await service.clearJob(w.id);autoAttempts.delete(w.id)}pendingImport=null;backupCandidate=null;closeSheet(true);render();if(importedMemory){const through=w.memory.source.through,missing=V.pendingTurns(w);showSheet('기억 가져오기 완료',`<div class="stack"><p>${through===null?'정리된 기억이 없습니다.':escape(through)+'턴까지 기억을 가져왔어요.'}</p><p class="muted">${missing?'나머지 '+missing+'턴은 추가 정리가 필요해요.':'추가 정리할 턴이 없어요.'}</p></div>`,button('닫기','close-sheet','','secondary')+(missing?button('정리하기','build','','primary'):''),'memory-import-done')}else toast('적용했습니다.');break}
    case'export-performance':if(service.diagnostics)download('RP-Messenger-Performance.json',new Blob([JSON.stringify(await service.diagnostics.export(),null,2)],{type:'application/json'}));break;
    case'download-memory':download('RP-Messenger-Memory.txt',new Blob([JSON.stringify(w.memory,null,2)],{type:'text/plain;charset=utf-8'}));break;
    case'edit-memory':memoryView(w.memory);break;
