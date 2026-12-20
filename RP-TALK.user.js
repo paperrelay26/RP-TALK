@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.50
+// @version      0.2.51
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.50";
+const RPMBuildVersion="0.2.51";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -399,7 +399,7 @@ function messageStamp(value){
 const messageDay=date=>messageStamp(date)?.date||'';
 const messageClock=date=>messageStamp(date)?.clock||'';
 const messageDayLabel=day=>/^--\d{2}-\d{2}$/.test(day)?Number(day.slice(2,4))+'월 '+Number(day.slice(5,7))+'일':day;
-function messageStampInput(value){const s=String(value??'').trim().replace('T',' ');if(!s)return '';const stamp=messageStamp(s);if(!stamp)throw Error('RP 시각 형식을 확인해 주세요.');return [stamp.date,stamp.clock].filter(Boolean).join(' ');}
+function messageStampInput(value){const s=String(value??'').trim().replace('T',' ').replace(/(^| )(\d):/,(_,prefix,hour)=>prefix+'0'+hour+':');if(!s)return '';const stamp=messageStamp(s);if(!stamp)throw Error('RP 시각 형식을 확인해 주세요.');return [stamp.date,stamp.clock].filter(Boolean).join(' ');}
 function formatTranscript(room,memory,selected,format){
  const names=new Map(memory.actors.map(a=>[a.id,a.name])),groups=new Map();
  const actors=new Map(memory.actors.map(a=>[a.id,a]));
@@ -4373,13 +4373,21 @@ class Service{
    stage='provider';const requestId=crypto.randomUUID(),phase=(phase,detail)=>{this.replyDiagCall(()=>this.replyDiagnostics.phase(diagnosticCall,phase,detail),w.id);if(signal?.aborted)return;if(purpose==='memory'&&(this.memoryControllers.get(w.id)||this.controllers.get(w.id))?.signal===signal&&this.memoryState(w.id)?.active){const j=this.memoryState(w.id);if(j.requestId!==requestId||j.phase!==phase){this.diagnostics?.step(w.id,phase);this.memoryUpdate(w.id,{requestId,phase,phaseAt:Date.now(),...(j.requestId!==requestId||phase==='sending'?{lastReceivedAt:null}:{}),...(detail?.at?{lastReceivedAt:detail.at}:{})});}else if(detail?.at){j.lastReceivedAt=detail.at;}}};phase('auth-wait');this.replyDiagCall(()=>this.replyDiagnostics.dispatch(diagnosticCall),w.id);const result=await this.ai('/generate',{provider:meta.provider,model:meta.model,instructions,input,...(images.length?{images}:{}),effort:meta.effort},signal,phase,transportOptions);this.replyDiagCall(()=>this.replyDiagnostics.response(diagnosticCall,result),w.id);const at=Date.now(),usage={provider:meta.provider,model:meta.model,usage:result.usage};this.queueAux('usage',s=>C.Usage.record(this.storage,usage,at,requestId,s));if(signal?.aborted)throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});return result.text;
   }catch(e){this.replyDiagCall(()=>this.replyDiagnostics.failure(diagnosticCall,diagnosticCode(e?.code),stage,signal?.aborted),w.id);if(!signal?.aborted)await this.recordFailure(w,e,stage,meta,diagnosticPurpose==='memory'?'':this.replyRooms.get(w.id)||'');throw e}
  }
- async build(w,{automatic=false,supplement=false,retryFresh=false,light=false,checkSource=null}={}){
+ failedInitialRun(w,j=this.memoryState(w.id)){
+  return j?.stage==='failed'&&!j.active&&j.buildMode==='initial'&&w.memory.source.through==null&&w.invalidFrom==null&&w.canonPendingFrom==null?j.runId:null;
+ }
+ async build(w,{automatic=false,supplement=false,retryFresh=false,light=false,checkSource=null,restartLight=null}={}){
   const deferred=()=>({deferred:true,paused:false,through:w.memory.source.through});
   const canStart=()=> V.autoReady(w)&&!this.deferAutomaticMemory(w.id)&&V.pendingTurns(w)>0&&!V.sourceBuildBlocked(w);
   if(automatic&&!canStart())return deferred();
   if(this.memoryActive(w.id)||this.busy.has(w.id)&&!(this.canAppend(w)&&this.replyKinds.get(w.id)==='ordinary'))throw Error('이 RP의 AI 요청이 진행 중입니다.');
   const run=async()=>{
    const row=await this.storage.get(jobKey(w.id)),pending=await this.storage.get(recoveryKey(w.id))||receivedInbox.get(this)?.get(w.id);
+   if(restartLight){
+    // Recheck the specific failed job under the existing memory lock before taking the reply lock.
+    if(restartLight!==this.failedInitialRun(w,row))throw Error('기억 정리 상태가 바뀌었어요. 현재 작업을 확인해 주세요.');
+    return this.withReply(w.id,()=>this.buildOwned(w,{light:true,retryFresh:true,restartLight,checkSource}));
+   }
    const startMode=memoryBuildMode(w,null,row,light);
    if(light&&startMode!=='initial-light')throw Error('기억 정리 상태가 바뀌었어요. 현재 작업을 확인해 주세요.');
    let append=startMode==='continue'&&this.canAppend(w)&&(!pending||pending.signature?.version===2||retryFresh)&&!(row?.itemRepairing);
@@ -4394,22 +4402,22 @@ class Service{
   };
   if(!this.storage.tryLock)return run();const result=await this.storage.tryLock(jobKey(w.id),run);if(!result)throw Error('다른 탭에서 기억을 정리 중입니다.');return result;
  }
- async buildOwned(w,{retryFresh=false,checkSource=null,append=false,light=false}={}){
+ async buildOwned(w,{retryFresh=false,checkSource=null,append=false,light=false,restartLight=null}={}){
   if(this.memoryActive(w.id)||this.busy.has(w.id)&&!(append&&this.replyKinds.get(w.id)==='ordinary'))throw Error('이 RP의 AI 요청이 진행 중입니다.');if(!w.turns.length)throw Error('원문이 없습니다.');
   if(V.sourceBuildBlocked(w))throw Error('채택이 확정되면 변경 구간의 기억을 복구할 수 있어요.');
   const live=w;if(append)w=await this.effective(V.cloneWorld(w));
   const basis=append?V.clone(memoryBasis(w)):null;
   const available=V.buildableTurns(w);
   if(available!==w.turns&&!V.pendingTurns(w)&&w.invalidFrom==null)throw Error('채택이 확정된 새 원문이 없어요.');
-  const previousJob=this.memoryState(w.id);let retry=previousJob?.retrySplit&&previousJob.sourceHash===w.sourceHash&&previousJob.engineRevision===E.GUIDE_REV?previousJob.retrySplit:null;if(!append)this.busy.set(w.id,'memory');else this.appendJobs.add(w.id);this.diagnostics?.start(w.id,{...w.settings,engineRevision:E.GUIDE_REV,requestLimitChars:E.requestLimit(w)});const sourceHash=w.sourceHash,ctrl=new AbortController();this.memoryControllers.set(w.id,ctrl);let through=w.memory.source.through??-1,pending=null,failureStage='plan',failureMeta={purpose:'memory'};const stop=()=>ctrl.signal.aborted||this.memoryState(w.id)?.stopRequested;const finishStop=async()=>{await this.markJob(w.id,{recoveryAvailable:!!pending,active:false,stage:stop()?'stopped':'paused',through:through>=0?through:null,endedAt:Date.now(),eta:null,pauseRequested:false,stopRequested:false});return{paused:true,through:through>=0?through:null}};
+  const previousJob=restartLight?null:this.memoryState(w.id);let retry=previousJob?.retrySplit&&previousJob.sourceHash===w.sourceHash&&previousJob.engineRevision===E.GUIDE_REV?previousJob.retrySplit:null;if(!append)this.busy.set(w.id,'memory');else this.appendJobs.add(w.id);this.diagnostics?.start(w.id,{...w.settings,engineRevision:E.GUIDE_REV,requestLimitChars:E.requestLimit(w)});const sourceHash=w.sourceHash,ctrl=new AbortController();this.memoryControllers.set(w.id,ctrl);let through=w.memory.source.through??-1,pending=null,failureStage='plan',failureMeta={purpose:'memory'};const stop=()=>ctrl.signal.aborted||this.memoryState(w.id)?.stopRequested;const finishStop=async()=>{await this.markJob(w.id,{recoveryAvailable:!!pending,active:false,stage:stop()?'stopped':'paused',through:through>=0?through:null,endedAt:Date.now(),eta:null,pauseRequested:false,stopRequested:false});return{paused:true,through:through>=0?through:null}};
   try{const guides=V.resolveGuides(w.settings,await this.storage.get(V.GUIDE_SETTINGS_KEY),'memory');if(append)await this.appendBase(w,basis);else await this.valid(w,w.rev,sourceHash);pending=await this.storage.get(recoveryKey(w.id));const undurable=receivedInbox.get(this)?.get(w.id);if(pending&&await this.acknowledgeRecovery(w,pending))pending=null;
    if(!pending&&undurable&&!retryFresh){
     try{await this.storage.set(recoveryKey(w.id),undurable);}
     catch{throw localFailure('pending_write','완료 응답 저장 실패');}
     pending=undurable;receivedInbox.get(this).delete(w.id);
    }
-   if(retryFresh)receivedInbox.get(this)?.delete(w.id);
-   const persistedJob=await this.storage.get(jobKey(w.id));
+   if(retryFresh&&!restartLight)receivedInbox.get(this)?.delete(w.id);
+   const persistedJob=restartLight?null:await this.storage.get(jobKey(w.id));
    if(!pending&&!retryFresh&&persistedJob?.failureCode==='pending_write')throw localFailure('pending_write','저장되지 않은 완료 응답은 이 탭에서 다시 열 수 없어요.');
    const recovered=await this.restoreSavedItemJob(w,persistedJob,pending);if(recovered){if(recovered.stage==='complete')return{paused:false,through:recovered.through};pending=null;}if(await finalMatches(w,persistedJob,pending)){await this.markJob(w.id,{...persistedJob,active:false,stage:'complete',through:w.memory.source.through,error:'',failureCode:null,failurePhase:null,recoveryAvailable:false,eta:null,pauseRequested:false,stopRequested:false});return{paused:false,through:w.memory.source.through};}const blocked=(await this.currentRecoveryEntries(w)).find(r=>r.blocked);
    if(blocked&&!retryFresh){await this.markJob(w.id,{active:false,stage:'failed',recoveryAvailable:false,error:'보완 또는 재요청이 필요한 저장 응답이 있어요.'});return {paused:true,through:w.memory.source.through,partial:true};}
@@ -4421,10 +4429,24 @@ class Service{
     if(append){const saved=await this.saveAppend(live,w,basis,guide,stop,release);w.memoryRecovery=saved.memoryRecovery;w.rev=saved.rev;}
     else{const next=release(w);await this.storage.save(next);adoptFinal(w,next);}
    }
+   const discarded=restartLight&&pending;
    if(pending&&retryFresh){
     const old=R.entries(w).find(r=>r.opId===pending.opId);
     if(old){const record=await R.readRecord(this.storage,w,old);await this.stageRecoveryRestore(w,[{record,entry:old}]);}
     await this.storage.set(recoveryKey(w.id),null);pending=null;
+   }
+   if(restartLight){
+    // Only the failed initial build's progress is discarded. Keep the live memory and user data.
+    if(w.checkpoints.length){
+     const next={...w,checkpoints:[],lastMemoryCommit:null};
+     try{await this.storage.saveVerified(next,w.rev,sourceHash,stop);}
+     catch(e){
+      if(discarded){await this.storage.set(recoveryKey(w.id),discarded);pending=discarded;}
+      throw e;
+     }
+     w.rev=next.rev;w.checkpoints=next.checkpoints;w.lastMemoryCommit=null;
+    }
+    receivedInbox.get(this)?.delete(w.id);
    }
    // Derive the smaller range on explicit resume, including timeouts saved by 0.2.42.
    // Never change the request behind a complete response waiting for local replay.
@@ -5244,7 +5266,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   catch(e){throw Error('크랙 원문을 확인하지 못했어요. 기존 응답과 체크포인트를 보존했습니다.',{cause:e});}
   if(!parsed.stats?.complete||!V.unchangedSource(target,parsed))throw Error('크랙 원문이 변경되었어요. 기존 응답과 체크포인트를 보존했습니다.');
  }
- async function runMemory({automatic=false,refresh=false,checkConnection=false,supplement=false,retryFresh=false,repairItems=false,light=false}={}){if(!w||busy()||(readBusy&&!refresh))return;const id=w.id;const sameWorld=()=>w?.id===id&&(platform.kind!=='crack'||platform.current?.()?.worldId===id);if(!sameWorld())return;memoryLaunching=true;paintMemoryProgress();updateReplyControls();try{if(refresh&&platform.kind==='crack'&&platform.current?.())await refreshFromCrack();if(!sameWorld())return;if(automatic&&(!V.autoReady(w)||deferGenerationAuto(id)||service.autoBlocked(id)||V.pendingTurns(w)===0))return;/* Authentication is checked by the new generation request itself; no separate lock wait before the job becomes visible. */if(!sameWorld())return;if(automatic&&autoAttempts.get(id)===autoKey(w))return;autoAttempts.set(id,autoKey(w));const job=repairItems?service.repairMemoryItems(w,{isCurrent:()=>open&&sameWorld(),checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined}):service.build(w,{automatic,supplement,retryFresh,light,checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined});refreshVisibleControls();if(open&&screen!=='chat'&&root.activeElement?.id!=='compose')render();const result=await job;if(result.deferred)autoAttempts.delete(id);if(!result.paused&&!result.deferred)if(!automatic&&open&&w.id===id)toast(repairItems&&result.paused?'오류 항목을 보완해 저장했어요. 남은 구간은 재개할 수 있어요.':result.partial?'처리 범위를 저장했어요. 기억과 원문에서 미반영 항목을 확인할 수 있어요.':result.paused?'완료한 구간을 보존했습니다.':service.memoryState(id)?.buildMode==='initial-light'?lightMemorySummary(w.memory):'기억 갱신을 완료했습니다.');}finally{memoryLaunching=false;if(w?.id===id){if(!inFlight)progress='';C.Storage.applyPreferences(w,sharedPrefs);refreshVisibleControls();updateReplyControls();if(open&&root.activeElement?.id!=='compose'&&!inFlight)render({keepChat:true});}}}
+ async function runMemory({automatic=false,refresh=false,checkConnection=false,supplement=false,retryFresh=false,repairItems=false,light=false,restartLight=null}={}){if(!w||busy()||(readBusy&&!refresh))return;const id=w.id;const sameWorld=()=>w?.id===id&&(platform.kind!=='crack'||platform.current?.()?.worldId===id);if(!sameWorld())return;memoryLaunching=true;paintMemoryProgress();updateReplyControls();try{if(refresh&&platform.kind==='crack'&&platform.current?.())await refreshFromCrack();if(!sameWorld())return;if(automatic&&(!V.autoReady(w)||deferGenerationAuto(id)||service.autoBlocked(id)||V.pendingTurns(w)===0))return;/* Authentication is checked by the new generation request itself; no separate lock wait before the job becomes visible. */if(!sameWorld())return;if(automatic&&autoAttempts.get(id)===autoKey(w))return;autoAttempts.set(id,autoKey(w));const job=repairItems?service.repairMemoryItems(w,{isCurrent:()=>open&&sameWorld(),checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined}):service.build(w,{automatic,supplement,retryFresh,light,restartLight,checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined});refreshVisibleControls();if(open&&screen!=='chat'&&root.activeElement?.id!=='compose')render();const result=await job;if(result.deferred)autoAttempts.delete(id);if(!result.paused&&!result.deferred)if(!automatic&&open&&w.id===id)toast(repairItems&&result.paused?'오류 항목을 보완해 저장했어요. 남은 구간은 재개할 수 있어요.':result.partial?'처리 범위를 저장했어요. 기억과 원문에서 미반영 항목을 확인할 수 있어요.':result.paused?'완료한 구간을 보존했습니다.':service.memoryState(id)?.buildMode==='initial-light'?lightMemorySummary(w.memory):'기억 갱신을 완료했습니다.');}finally{memoryLaunching=false;if(w?.id===id){if(!inFlight)progress='';C.Storage.applyPreferences(w,sharedPrefs);refreshVisibleControls();updateReplyControls();if(open&&root.activeElement?.id!=='compose'&&!inFlight)render({keepChat:true});}}}
  async function autoTick(){
   if(autoPolling||routeBusy||readBusy||busy()||document.visibilityState==='hidden'||platform.kind!=='crack'||platform.current?.()?.worldId!==w?.id)return;
   const id=w.id,state=generation?.state(id);
@@ -6270,8 +6292,10 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const missing=V.pendingTurns(w),observedMissing=V.observedPendingTurns(w),ready=!!w.turns.length,locked=busy()||readBusy;
   const noBuildableUpdates=ready&&w.memory.source.through!==null&&missing===0&&w.invalidFrom===null;
   const initial=w.memory.source.through===null&&w.invalidFrom==null&&w.canonPendingFrom==null;
-  const lightButton=initial&&!service.autoBlocked(w.id)?
-   button('AI로 기억 구축 (경량)','build-light','','secondary',locked||!ready)+
+  const restart=initial&&service.failedInitialRun(w);
+  const lightButton=initial&&(!service.autoBlocked(w.id)||restart)?
+   (restart?button('경량으로 처음부터 다시 구축','restart-light',restart,'secondary',locked||!ready):
+    button('AI로 기억 구축 (경량)','build-light','','secondary',locked||!ready))+
    '<p class="muted">경량은 인물의 말투와 관계, 주요 사건을 중심으로 정리해요. 일부 세부 기억이 생략될 수 있어요.</p>':'';
   const idleBuildLabel=observedMissing?'원문 확정 대기':w.memoryRecovery?.some(r=>r.items.length)?'미정리 0턴 · 미반영 항목 있음':'정리 완료 · 미정리 0턴';
   showSheet('기억과 원문',`<div class="stack memory-ui"><div class="memory-overview"><div class="memory-overview-counts"><div><p class="muted">저장된 RP 원문</p><h2>${escape(V.turnLabel(w.turns))}</h2></div><div><p class="muted">${isModern()?'메신저':'편지'} 기억</p><h2>${w.invalidFrom!==null?'복구 필요':w.memory.source.through===null?'미구축':w.memory.source.through+'턴까지'}</h2></div></div>${w.invalidFrom!==null?`<p class="notice error">${missing===0?`${w.invalidFrom}턴부터 원문이 삭제되었어요. 삭제된 근거와 관련된 기억을 복구해야 해요.`:`${w.invalidFrom}턴부터 원문이 변경되었어요. 변경된 범위만 복구합니다.`} 이전 기억은 보존되어 있어요.</p>`:''}<p class="muted">${w.invalidFrom!==null?(missing===0?'삭제된 원문 근거 복구 필요':'갱신 필요 '+missing+'턴'):'미정리 '+observedMissing+'턴'} · 답장에는 정리된 기억을 사용해요.</p></div><p id="read-status" class="muted">${escape(readBusy?readProgress:readError)}</p><div id="memory-progress" class="memory-progress" hidden></div>${w.memoryRecovery?.length?recoveryActions(locked):''}<h3>1. RP 원문</h3><div class="memory-actions memory-ui-card">${button(readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침','sync','','secondary',!platform.canRead||locked)}<p class="muted">기기에 원문을 저장합니다. AI 연결은 필요하지 않아요.</p><p class="muted">본편을 수정했다면 원문을 새로고침해 기억 복구가 필요한지 확인하세요. 자동 갱신을 켠 경우 최근 50개 메시지(약 25턴)의 변경은 자동으로 감지해요.</p></div><h3>2. ${isModern()?'메신저':'편지'} 기억</h3><div class="memory-actions memory-ui-card">${button(service.memoryState(w.id)?.active?'기억 정리 중…':readBusy?'원문을 불러오는 중…':noBuildableUpdates?idleBuildLabel:w.invalidFrom!==null?'변경된 기억 복구하기':w.memory.source.through===null?'AI로 기억 구축':'AI로 이어서 정리','build','','primary',locked||!ready||noBuildableUpdates||service.autoBlocked(w.id))}${lightButton}<p class="muted">최신 본편을 답장에 반영하려면 ‘AI로 이어서 정리’를 이용하거나 자동 갱신에서 ‘본편 N턴 진행 시’를 선택하세요.</p>${w.memory.source.through===null&&V.longSource(w.turns)?'<p class="notice">원문 분량이 많아요. 외부 AI로 처음 기억을 구축한 뒤 연결한 AI로 이어서 정리할 수 있어요. 내부 구축도 이용할 수 있습니다.</p>':''}${button('현재 기억 보기 · 수정','edit-memory','','secondary',w.memory.source.through===null)}</div><div class="memory-folds">${replyQuoteControls(locked)}<details class="memory-details"><summary>외부 AI로 기억 정리</summary><div class="memory-actions">${button('이어서 기억 정리','external','','secondary',!ready||locked||noBuildableUpdates||w.memory.source.through===null)}<p class="muted">기존 기억을 유지하고 미정리 원문만 추가로 정리해 기억을 갱신합니다. 원문 수정·삭제 시 필요한 범위를 복구합니다.</p>${button('전체 재구축','external-full','','secondary',!ready||locked)}<p class="muted">최초 기억 정리 또는 전체 RP 원문을 바탕으로 기억을 처음부터 다시 구축할 때 사용합니다.</p>${button('정리 결과 TXT 가져오기','import-memory','','secondary',locked)}<p class="muted">외부 AI에 ZIP을 그대로 전달하고, AI가 완성한 RP-Messenger-Memory.txt를 선택하세요.</p></div></details><details class="memory-details"><summary>원문·기억 관리 및 고급 설정</summary><div class="memory-advanced"><h4>원문과 기억</h4><div class="ui-action-group">${button('RP 원문 TXT 가져오기','log','','secondary',locked)}${button('현재 기억 TXT 다운로드','download-memory','','secondary',w.memory.source.through===null)}${button('원문 검색','source-search','','secondary',!ready)}</div><h4>AI 지침</h4><div class="ui-action-group">${button('기억 정리 지침','memory-guide','','secondary')}${button('답장 생성 지침','generate-guide','','secondary')}${button('번역 지침','translation-guide','','secondary')}</div>${service.diagnostics?`<h4>오류 확인</h4><div class="ui-action-group">${button('성능 진단 JSON 다운로드(오류 확인용)','export-performance','','secondary')}<p class="muted ui-diagnostic-help">기억 정리 단계·소요 시간·오류 코드 확인용 파일이에요. RP 원문, 메신저 대화 및 AI 응답 본문은 포함되지 않아요.</p></div>`:''}</div></details></div><h3>자동 기억 갱신</h3><div class="memory-actions memory-ui-card"><label>갱신 시점<select id="auto-when">${[['off','끄기'],['rp','본편 N턴 진행 시']].map(([v,n])=>`<option value="${v}" ${(w.settings.autoConsent&&w.settings.autoWhen==='rp'?'rp':'off')===v?'selected':''}>${n}</option>`).join('')}</select></label><p class="muted">본편 N턴 진행 시: 크랙 채팅 탭이 화면에 열려 있을 때 새 원문을 주기적으로 확인하고 기준 턴에 도달하면 자동으로 기억을 정리해요. 메신저를 사용하지 않아도 AI 사용량이 발생할 수 있어요. 최초 구축 후에만 작동합니다.</p><label>갱신 기준 턴 수${field('auto-threshold',w.settings.autoUpdate||20,'','number')}</label><p class="memory-recommendation">자동 기억 정리는 20턴 간격을 권장해요.</p><p class="muted">0은 OFF. 원문 확인은 크랙 조회 및 기기 내 비교만 수행해요. AI 비용은 기억을 실제로 정리할 때만 발생합니다.</p>${button('자동 갱신 설정 저장','save-auto','','primary',locked)}</div></div>`,'','memory');updateAutoControls();updateReadUI();paintMemoryProgress();paintGenerationNotice()}
@@ -6636,6 +6660,11 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
 
    case'sync':{await refreshFromCrack(true);toast(`크랙 원문 ${V.turnLabel(w.turns)}을 가져왔습니다.`);break}
    case'log':pick('.txt',async f=>{const targetId=w.id,rev=w.rev;const parsed=await V.ingest(await f.text(),targetId,w.injections);if(w.id!==targetId||w.rev!==rev)throw Error('RP가 변경되었습니다. 다시 가져오세요.');const next=V.reconcile(w,parsed);await storage.save(next);w=next;memorySheet();render();toast(`${V.turnLabel(w.turns)} 원문을 가져왔습니다. 파일 시험이며 자동 수집이 아닙니다.`)});break;
+   case'restart-light':
+    if(!busy()&&!readBusy&&arg&&arg===service.failedInitialRun(w)&&
+       confirm('경량으로 처음부터 다시 구축할까요? 기본 구축의 진행 내역과 저장된 응답이 삭제되고 AI 사용량이 새로 발생해요. 취소하면 기존 작업이 유지됩니다.'))
+     await runMemory({refresh:true,restartLight:arg});
+    break;
    case'build-light':case'build':{if(sheetKind==='memory-import-done')closeSheet(true);await runMemory({refresh:true,light:act==='build-light'});break}
    case'external':case'external-full':if(act==='external'&&w.memory.source.through===null)throw Error('먼저 전체 재구축으로 기억을 정리해 주세요.');download(act==='external-full'?'RP-Messenger-전체-재구축.zip':'RP-Messenger-이어서-기억-정리.zip',await V.exportPack(w,act==='external-full',await storage.get(V.GUIDE_SETTINGS_KEY)));toast('외부 AI 정리 ZIP을 만들었습니다.');break;
    case'import-memory':{const id=w.id;pick('.txt,.json',async f=>{const raw=await f.text();if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');const rev=w.rev,up=await V.prepareMemoryImport(w,R.memoryJson(raw).value);if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})});break;}
