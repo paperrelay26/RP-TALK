@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.45
+// @version      0.2.46
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.45";
+const RPMBuildVersion="0.2.46";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2927,11 +2927,20 @@ const entries=w=>Array.isArray(w.memoryRecovery)?w.memoryRecovery:[];
 const notices=w=>entries(w).filter(r=>r.items?.length);
 const rows=(list,property,value)=>list.filter(row=>row?.[property]===value);
 
-// JSON.parse otherwise silently chooses a winner for repeated object keys.
-function uniqueJson(raw){
- const s=String(raw).trim().replace(/^\x60\x60\x60(?:json|txt)?\s*([\s\S]*?)\s*\x60\x60\x60$/i,'$1');
- let value;
- try{value=JSON.parse(s);}catch{return null;}
+// Memory results only. Never splice fragments or infer missing values.
+const jsonIssues=Object.freeze({
+ empty:'응답 내용이 비어 있어요.',
+ no_data:'응답에서 기억 JSON을 찾지 못했어요.',
+ unfinished:'JSON의 끝이 닫히지 않았어요.',
+ ambiguous:'여러 JSON이 섞여 있거나 경계가 불분명해요.',
+ syntax:'기억 JSON의 문법을 확인해 주세요.',
+ duplicate:'같은 JSON 항목에 중복된 키가 있어요.'
+});
+function jsonFailure(jsonIssue){
+ throw Object.assign(new SyntaxError(jsonIssues[jsonIssue]),{code:'invalid_json',jsonIssue});
+}
+// Check decoded key names on valid JSON before accepting any recovered object.
+function checkUnique(s){
  const stack=[];
  for(const match of s.matchAll(/"(?:\\[\s\S]|[^"\\])*"\s*:?|[{}\[\]]/g)){
   const token=match[0];
@@ -2939,11 +2948,61 @@ function uniqueJson(raw){
   else if(token==='}'||token===']')stack.pop();
   else if(token.endsWith(':')){
    const name=JSON.parse(token.slice(0,-1)),seen=stack.at(-1);
-   if(seen.has(name))return null;
+   if(seen.has(name))jsonFailure('duplicate');
    seen.add(name);
   }
  }
- return value;
+}
+function recoverJsonText(s){
+ const start=s.search(/[\[\]{}"]/);
+ if(start<0)jsonFailure(s?'no_data':'empty');
+ if(s[start]!=='{'&&s[start]!=='[')jsonFailure('ambiguous');
+ let depth=0,quoted=false,end=-1,last=start;
+ const pieces=[];
+ for(let i=start;i<s.length;i++){
+  const c=s[i];
+  if(quoted){
+   if(c==='\\')i++;
+   else if(c==='"')quoted=false;
+   continue;
+  }
+  if(c==='"'){quoted=true;continue;}
+  if(c==='{'||c==='['){depth++;continue;}
+  if(c==='}'||c===']'){
+   // Only skip a comma immediately after a value and before a closing delimiter.
+   let j=i-1;
+   while(j>=last&&/[ \t\n\r]/.test(s[j]))j--;
+   if(s[j]===','){
+    let k=j-1;
+    while(k>=last&&/[ \t\n\r]/.test(s[k]))k--;
+    if(k>=last&&/["}\]0-9el]/.test(s[k])){pieces.push(s.slice(last,j));last=j+1;}
+   }
+   if(--depth===0){end=i+1;break;}
+  }
+ }
+ if(end<0)jsonFailure('unfinished');
+ if(/[\[\]{}"]/.test(s.slice(end)))jsonFailure('ambiguous');
+ pieces.push(s.slice(last,end));
+ const text=pieces.join('');
+ let value;
+ try{value=JSON.parse(text);}catch{jsonFailure('syntax');}
+ checkUnique(text);
+ return {text,value};
+}
+function memoryJson(raw,unique=false){
+ let value;
+ try{value=C.parseJson(raw);}
+ catch(e){
+  if(e.name!=='SyntaxError')throw e;
+  return recoverJsonText(String(raw).trim());
+ }
+ // Decode at most one string wrapping a whole structured result.
+ if(typeof value==='string'&&/^[\[{]/.test(value.trim()))return recoverJsonText(value.trim());
+ if(unique)checkUnique(String(raw));
+ return {text:raw,value};
+}
+function uniqueJson(raw){
+ try{return memoryJson(raw,true).value;}catch{return null;}
 }
 function unpack(raw){
  let d=uniqueJson(raw);
@@ -3464,7 +3523,7 @@ function repairSubset(offered,waiting,schema,source,turns,verify){
  return {result,applied:result?good:[]};
 }
 
-C.Recovery={entries,notices,recover,merge,anchors,sourceStamp,readRecord,storageKey,hash,eq,uniqueJson,normalize,select,isolate,actorRefs,scope,targetValue,protectionMatches,requestContext,recoveryUnits,repaired,unidentifiedEventContext,unchangedResolvedTarget,repairSubset,validated};
+C.Recovery={memoryJson,jsonIssues,entries,notices,recover,merge,anchors,sourceStamp,readRecord,storageKey,hash,eq,uniqueJson,normalize,select,isolate,actorRefs,scope,targetValue,protectionMatches,requestContext,recoveryUnits,repaired,unidentifiedEventContext,unchangedResolvedTarget,repairSubset,validated};
 })(RPMContext);
 
 /* module: service.js */
@@ -3605,7 +3664,7 @@ function adoptFinal(w,next){V.normalizeRoomReferences(w);V.normalizeRoomReferenc
 
 const blockingStage=stage=>['paused','stopped','failed','interrupted','elsewhere'].includes(stage);
 const abortable=C.abortable;
-function jobError(e){const row=e?.rpmDiagnostic;const code=diagnosticCode(row?.code||e?.code);const message=({auth_lock_timeout:'AI 인증 잠금 대기 시간이 초과되었어요.',auth_processing_timeout:'AI 인증 처리 시간이 초과되었어요.',network:'AI 네트워크 연결에 실패했어요.',timeout:'AI 응답 시간이 초과되었어요.',reauth_required:'구독 인증을 다시 연결해야 해요.',pending_write:'완료 응답을 로컬에 저장하지 못했어요.',invalid_json:'완료 응답의 JSON 형식을 확인할 수 없어요.',proof_missing:'신규·변경 기억의 근거가 누락되었어요.',response_contract:'기억 응답 계약이 일치하지 않아요.',protected_edit_conflict:'수동 정정/잠금과 충돌하는 변경이 있어요.',stale_pending:'저장된 응답의 기준이 변경되었어요. 자동 적용하지 않습니다.',checkpoint_write:'구간 체크포인트를 저장하지 못했어요.',finalize_write:'완료한 기억의 최종 저장에 실패했어요.',pending_cleanup:'저장된 응답 정리에 실패했어요. 완료 구간은 유지됩니다.'})[code]||'기억 정리 중 오류가 발생했어요.';return message+(code?' ('+code+')':'')+' 완료한 구간은 보존됩니다.';}
+function jobError(e){const row=e?.rpmDiagnostic;const code=diagnosticCode(row?.code||e?.code);const message=({auth_lock_timeout:'AI 인증 잠금 대기 시간이 초과되었어요.',auth_processing_timeout:'AI 인증 처리 시간이 초과되었어요.',network:'AI 네트워크 연결에 실패했어요.',timeout:'AI 응답 시간이 초과되었어요.',reauth_required:'구독 인증을 다시 연결해야 해요.',pending_write:'완료 응답을 로컬에 저장하지 못했어요.',invalid_json:Object.hasOwn(R.jsonIssues,row?.jsonIssue)?R.jsonIssues[row.jsonIssue]:'완료 응답의 JSON 형식을 확인할 수 없어요.',proof_missing:'신규·변경 기억의 근거가 누락되었어요.',response_contract:'기억 응답 계약이 일치하지 않아요.',protected_edit_conflict:'수동 정정/잠금과 충돌하는 변경이 있어요.',stale_pending:'저장된 응답의 기준이 변경되었어요. 자동 적용하지 않습니다.',checkpoint_write:'구간 체크포인트를 저장하지 못했어요.',finalize_write:'완료한 기억의 최종 저장에 실패했어요.',pending_cleanup:'저장된 응답 정리에 실패했어요. 완료 구간은 유지됩니다.'})[code]||'기억 정리 중 오류가 발생했어요.';return message+(code?' ('+code+')':'')+' 완료한 구간은 보존됩니다.';}
 function memoryBuildMode(w,repair,job){
  if(repair||w.invalidFrom!=null||w.canonPendingFrom!=null)return 'repair';
  if(w.memory.source.through==null)return 'initial';
@@ -3806,7 +3865,7 @@ class Service{
   const input=JSON.stringify({source,previous,identityCatalog:[],log:group.map(V.memoryTurnText),format,reviewRefs,userProtection});
   const signature=await memorySignature(w,working,group,source,guide,input,pending.signature.version===2);
   if(!sameMemoryRequest(pending.signature,signature,w,mode)||pending.through!==source.through)return null;
-  const recovery=E.itemRecovery(pending.raw,working,source,group,previous,repair,w.turns,reviewRefs,{routineCollection:mode!=='repair'});
+  const recovery=E.itemRecovery(R.memoryJson(pending.raw).text,working,source,group,previous,repair,w.turns,reviewRefs,{routineCollection:mode!=='repair'});
   return recovery&&{...recovery,mode,guide,working,migratedOverrides,group,remaining,source,previous,reviewRefs,userProtection};
  }
  async repairMemoryItems(w,{isCurrent=()=>true,checkSource}={}){
@@ -3864,7 +3923,7 @@ class Service{
    const patch=await abortable(this.request(w,ITEM_RECOVERY_GUIDE,input,ctrl.signal,'memory'),ctrl.signal);
    await assertCurrent();
    this.memoryUpdate(id,{stage:'verify'});
-   const raw=E.applyItemRecovery(patch,plan,group);
+   const raw=E.applyItemRecovery(R.memoryJson(patch).text,plan,group);
    const result=E.mergeUpdate(raw,working,source,group,previous,null,w.turns,reviewRefs,{routineCollection:plan.mode!=='repair'});
    V.guardResetIdentity(w,result);
    const checkpoint=V.normalizeRoomReferences({...w,checkpoints:w.checkpoints.slice()});
@@ -4289,6 +4348,10 @@ class Service{
   if(e?.rpmDiagnostic||e?.code==='no_compression'||e?.code==='abort'||(stage!=='failure-state-storage'&&meta?.purpose!=='memory'&&this.cancelled.has(w.id))||String(e?.message||'').startsWith('누적 기억 정리 대기 '))return;
   const m=meta||{},number=x=>Number.isSafeInteger(x)&&x>=0?x:null;const message=String(e?.message||''),localCode=e?.name==='SyntaxError'?'invalid_json':message.startsWith('AI 답장이 JSON')?'invalid_json':message.startsWith('발신자/메시지 검증')?'sender_or_message_validation':message.startsWith('AI가 표시할 메시지')?'empty_messages':message.startsWith('관람형 대화에는')?'observer_minimum_speakers':message.startsWith('메시지 응답 형식')?'invalid_messages':message.startsWith('사진 설명 형식')?'invalid_photo_description':message.includes('모델 입력 한도')||message.includes('참고 자료 입력 한도')?'local_context_limit':'';
   const row={at:Date.now(),roomId,stage,purpose:['reply','memory','archive-catchup','archive-compress','scope'].includes(m.purpose)?m.purpose:'unknown',provider:['api','gemini','subscription','vertex'].includes(m.provider||w.settings.provider)?m.provider||w.settings.provider:'',model:diagnosticModel(m.model||w.settings.model),effort:['minimal','low','medium','high','xhigh'].includes(m.effort)?m.effort:'',event:diagnosticCode(e?.event),code:diagnosticCode(e?.code)||localCode,reason:diagnosticCode(e?.reason),httpStatus:number(e?.status),characters:number(m.characters),bytes:number(m.bytes),tokenUpperBound:number(m.tokenUpperBound),contextTokens:number(m.contextTokens??w.settings.contextTokens),imageCount:number(m.imageCount)};
+  if(m.purpose==='memory'&&stage==='verify'){
+   if(number(m.outputBytes)!==null)row.outputBytes=m.outputBytes;
+   if(Object.hasOwn(R.jsonIssues,e?.jsonIssue))row.jsonIssue=e.jsonIssue;
+  }
   // Failure history contains metadata only; no prompts, output, raw provider messages, credentials, or URLs.
   try{if(e&&typeof e==='object')e.rpmDiagnostic=row;const ctrl=new AbortController();let timer;const deadline=new Promise((_,reject)=>{timer=setTimeout(()=>{ctrl.abort();reject(Error('오류 기록 저장 대기 시간 초과'))},5000)});try{await Promise.race([this.storage.lock(diagnosticKey(w.id),async()=>{if(ctrl.signal.aborted)return;const rows=await this.storage.get(diagnosticKey(w.id));await this.storage.set(diagnosticKey(w.id),[...(Array.isArray(rows)?rows:[]),row].slice(-60))},ctrl.signal),deadline])}finally{clearTimeout(timer)}}catch{this.diagnosticWarning=true;}
  }
@@ -4382,9 +4445,9 @@ class Service{
     const signature=await memorySignature(w,working,group,source,guide,input,append);let raw;const reusedRaw=!!pending;
     if(pending){failureStage='pending-verify';if(!sameMemoryRequest(pending.signature,signature,w,mode)||typeof pending.raw!=='string'||pending.checksum!==await V.hash(pending.raw)||typeof pending.opId!=='string')throw localFailure('stale_pending','완료 응답의 원문/기억/요청 기준이 일치하지 않습니다.');raw=pending.raw;this.memoryUpdate(w.id,{recoveryAvailable:true,phase:'recovery'});}else{failureStage='provider';raw=await abortable(this.request(w,guide,input,ctrl.signal,'memory',[],'memory',{memoryBuild:true}),ctrl.signal);if(stop()&&!append)return await finishStop();failureStage='pending-write';this.memoryUpdate(w.id,{stage:'persist-response'});const record={signature,opId:crypto.randomUUID(),through:source.through,raw,checksum:await V.hash(raw),requestId:this.memoryState(w.id)?.requestId??null,at:Date.now()};if(stop()&&!append)return await finishStop();try{await this.storage.set(recoveryKey(w.id),record);pending=record;}catch{if(!receivedInbox.has(this))receivedInbox.set(this,new Map());receivedInbox.get(this).set(w.id,record);throw localFailure('pending_write','완료 응답 저장 실패');}this.memoryUpdate(w.id,{recoveryAvailable:true});}
     if(stop())return await finishStop();failureStage='verify';this.memoryUpdate(w.id,{stage:'verify'});if(append)await this.appendBase(w,basis,guide);else if(!this.storage.saveVerified)await this.valid(w,rev,sourceHash);if(stop())return await finishStop();
-    this.diagnostics?.step(w.id,'parse-validate',{outputBytes:C.bytes(raw)});const verify=body=>V.guardResetIdentity(w,E.mergeUpdate(body,working,source,group,prev,repair,w.turns,planned.reviewRefs,collectionOptions));
+    failureMeta.outputBytes=C.bytes(raw);this.diagnostics?.step(w.id,'parse-validate',{outputBytes:failureMeta.outputBytes});const verify=body=>V.guardResetIdentity(w,E.mergeUpdate(body,working,source,group,prev,repair,w.turns,planned.reviewRefs,collectionOptions));
     let result;
-    try{result=verify(raw);}
+    try{result=verify(R.memoryJson(raw).text);}
     catch(error){
      const context={working,input,guide,guideRepair,mode,contextCanonRisk:planned.contextCanonRisk};
      const recovered=await this.recoverMemoryResponse(w,pending,context,verify,error,migratedOverrides,this.memoryState(w.id).runId,stop,
@@ -5669,7 +5732,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function archiveEditor(r,text=r.archive?.text||'',compression=false,before=V.clone(r.archive)){clearTimeout(toastTimer);$('.toast').hidden=true;archiveDraft={worldId:w.id,roomId:r.id,before,compression};showSheet(compression?'AI 압축 요약 결과':'누적 기억 편집',`<div class="stack">${compression?`<div class="archive-comparison-count" id="archive-comparison-count"></div><div class="archive-compare-block"><h3>기존 누적 기억</h3><div class="preview archive-before">${escape(before.text)}</div></div><label>압축된 누적 기억 · 직접 수정 가능${area('archive-edit',text)}</label>`:`<p class="muted">내용을 비워 저장하면 원문에서 다시 정리할 수 있습니다.</p>${area('archive-edit',text)}`}<p class="muted">저장하기 전까지 기존 기억은 변경되지 않습니다. 저장 전 기억은 복원할 수 있어요.</p></div>`,button('취소','close-sheet','','secondary')+button('저장하기','save-archive',r.id,'primary'),'archive-edit');archiveComparison();}
  function continueSheet(r){if(!r||r.identityArchive)throw Error('참조할 방이 없습니다.');showSheet('새 대화방으로 이어가기',`<div class="stack"><p class="muted">현재 방을 기억 연결 대상으로 선택한 상태에서 새 방을 만듭니다.</p><div class="compact-settings">${compactAction('메신저','새 메시지 대화 시작','continue-modern','chat',r.id)}${compactAction('편지','새 편지 교환 시작','continue-letter','mail',r.id)}</div></div>`,'','continue-room');}
  function compactAction(label,detail,act,icon,arg='',disabled=false){return `<button type="button" class="compact-action" data-act="${act}" data-arg="${escape(arg)}" ${disabled?'disabled':''}>${svg(icon)}<span class="grow"><b>${escape(label)}</b>${detail?`<small>${escape(detail)}</small>`:''}</span>${svg('chevron')}</button>`;}
- async function errorDetails(roomId=''){const worldId=w.id,current=sheetKey,currentScreen=screen,currentRoom=rid,all=await storage.get(C.diagnosticKey(worldId));if(w.id!==worldId||sheetKey!==current||screen!==currentScreen||rid!==currentRoom||!open)return;const rows=(Array.isArray(all)?all:[]).filter(x=>!roomId||x.roomId===roomId).slice().reverse();const val=x=>x===null||x===undefined||x===''?'미제공':typeof x==='number'?x.toLocaleString():String(x);const labels={provider:'AI 서비스 요청',preflight:'전송 전 검사',prepare:'요청 준비','response-validation':'응답 형식 검사','revision-check':'저장 전 변경 확인',storage:'저장','archive-validation':'누적 기억 결과 검사'};const items=rows.map(x=>`<div class="memory-card diagnostic-card"><b>${escape(labels[x.stage]||x.stage||'오류')} · ${escape(new Date(x.at).toLocaleString('ko-KR'))}</b>${!roomId&&x.roomId?`<p class="muted">${escape(w.rooms.find(r=>r.id===x.roomId)?name(w.rooms.find(r=>r.id===x.roomId)):'이전 대화방')}</p>`:''}<dl>${[['작업',x.purpose],['연결',x.provider],['모델',x.model],['추론',x.effort],['응답 유형',x.event],['오류 코드',x.code],['상세 사유',x.reason],['HTTP 상태',x.httpStatus||null],['입력 문자',x.characters],['UTF-8 바이트',x.bytes],['토큰 상한 추정',x.tokenUpperBound],['설정 입력 한도',x.contextTokens],['첨부 사진',x.imageCount]].map(([k,v])=>`<dt>${escape(k)}</dt><dd>${escape(val(v))}</dd>`).join('')}</dl></div>`).join('');clearTimeout(toastTimer);$('.toast').hidden=true;showSheet('AI 오류 기록',`<div class="stack"><p class="muted">${roomId?'이 대화방':'현재 RP'}의 최근 실패 기록 · 최대 60건(현재 RP 전체 기준). 성공 후에도 유지됩니다. 서버가 제공하지 않은 값은 미제공으로 표시해요. 일반 오류 기록에는 대화 원문, 인증 정보 및 서버 응답 전문을 저장하지 않습니다.</p>${service.diagnosticWarning?'<p class="error">일부 오류 기록 저장에 실패했습니다.</p>':''}${items||'<p class="muted">기록된 오류가 없습니다. 이전 버전의 실패는 소급 기록되지 않습니다.</p>'}</div>`,rows.length?button('오류 기록 TXT 저장','export-errors',roomId,'secondary'):'','error-details');}
+ async function errorDetails(roomId=''){const worldId=w.id,current=sheetKey,currentScreen=screen,currentRoom=rid,all=await storage.get(C.diagnosticKey(worldId));if(w.id!==worldId||sheetKey!==current||screen!==currentScreen||rid!==currentRoom||!open)return;const rows=(Array.isArray(all)?all:[]).filter(x=>!roomId||x.roomId===roomId).slice().reverse();const val=x=>x===null||x===undefined||x===''?'미제공':typeof x==='number'?x.toLocaleString():String(x);const labels={provider:'AI 서비스 요청',preflight:'전송 전 검사',prepare:'요청 준비','response-validation':'응답 형식 검사','revision-check':'저장 전 변경 확인',storage:'저장','archive-validation':'누적 기억 결과 검사'};const items=rows.map(x=>`<div class="memory-card diagnostic-card"><b>${escape(labels[x.stage]||x.stage||'오류')} · ${escape(new Date(x.at).toLocaleString('ko-KR'))}</b>${!roomId&&x.roomId?`<p class="muted">${escape(w.rooms.find(r=>r.id===x.roomId)?name(w.rooms.find(r=>r.id===x.roomId)):'이전 대화방')}</p>`:''}<dl>${[['작업',x.purpose],['연결',x.provider],['모델',x.model],['추론',x.effort],['응답 유형',x.event],['오류 코드',x.code],['상세 사유',x.reason],['HTTP 상태',x.httpStatus||null],['입력 문자',x.characters],['UTF-8 바이트',x.bytes],...(Number.isSafeInteger(x.outputBytes)?[['응답 UTF-8 바이트',x.outputBytes]]:[]),...(Object.hasOwn(R.jsonIssues,x.jsonIssue)?[['JSON 오류 유형',R.jsonIssues[x.jsonIssue]]]:[]),['토큰 상한 추정',x.tokenUpperBound],['설정 입력 한도',x.contextTokens],['첨부 사진',x.imageCount]].map(([k,v])=>`<dt>${escape(k)}</dt><dd>${escape(val(v))}</dd>`).join('')}</dl></div>`).join('');clearTimeout(toastTimer);$('.toast').hidden=true;showSheet('AI 오류 기록',`<div class="stack"><p class="muted">${roomId?'이 대화방':'현재 RP'}의 최근 실패 기록 · 최대 60건(현재 RP 전체 기준). 성공 후에도 유지됩니다. 서버가 제공하지 않은 값은 미제공으로 표시해요. 일반 오류 기록에는 대화 원문, 인증 정보 및 서버 응답 전문을 저장하지 않습니다.</p>${service.diagnosticWarning?'<p class="error">일부 오류 기록 저장에 실패했습니다.</p>':''}${items||'<p class="muted">기록된 오류가 없습니다. 이전 버전의 실패는 소급 기록되지 않습니다.</p>'}</div>`,rows.length?button('오류 기록 TXT 저장','export-errors',roomId,'secondary'):'','error-details');}
 
  function letterRequestSheet(r=null,seed=null){if(w.memory.source.through===null)throw Error('기억을 먼저 준비해 주세요.');if(!pc())throw Error('PC 정보가 필요합니다.');const npcs=w.memory.actors.filter(a=>a.role==='NPC');if(!npcs.length)throw Error('편지를 보낼 인물이 없습니다.');showSheet(r&&V.pendingIds(r).size?'답서 받기':r?'새 편지 받기':'새 편지',`<div class="stack">${r?'':`<label>시작 방식<select id="letter-start"><option value="receive">편지 받기</option><option value="send">먼저 보내기</option></select></label><label>상대 인물<select id="letter-sender">${npcs.map(a=>`<option value="${escape(a.id)}">${escape(actor(a.id).name)}</option>`).join('')}</select></label>`}${r?'':referencePicker(null,seed)}<label>편지 길이<select id="letter-request-length"><option value="short">짧은 편지</option><option value="long" selected>긴 편지</option></select></label><label>상황 또는 주제 (선택)${area('letter-topic','','비우면 최신 RP 상황에 어울리는 편지가 와요.')}</label><p class="muted" id="letter-start-help">${r&&V.pendingIds(r).size?'보낸 편지에 대한 답서 한 통을 받아요.':'NPC가 먼저 한 통을 보내요. 답장하지 않아도 됩니다.'}</p></div>`,button('편지 받기','confirm-letter',r?.id||'','primary'),'letter-request');if(seed&&!r){const input=document.createElement('input');input.type='hidden';input.id='continuation-source';input.value=seed.id;$('.sheet-body').append(input);const match=seed.members.find(id=>w.memory.actors.some(a=>a.id===id&&a.role==='NPC'));if(match)$('#letter-sender').value=match;}}
  const settingsRow=(title,sub,act,icon)=>`<button class="settingsrow" data-act="${act}"><span class="icon-tile">${svg(icon)}</span><span class="grow"><b>${title}</b><small>${sub}</small></span>${svg('chevron')}</button>`;
@@ -6390,7 +6453,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'reveal-all':if(room())finishReveal(revealKey(room()));break;
    case'usage':await usageSheet();break;
    case'error-details':await errorDetails(arg);break;
-   case'export-errors':{const rows=await storage.get(C.diagnosticKey(w.id));const safe=(Array.isArray(rows)?rows:[]).filter(x=>!arg||x.roomId===arg).map(({at,stage,purpose,provider,model,effort,event,code,reason,httpStatus,characters,bytes,tokenUpperBound,contextTokens,imageCount})=>({at:new Date(at).toISOString(),stage,purpose,provider,model,effort,event,code,reason,httpStatus,characters,bytes,tokenUpperBound,contextTokens,imageCount}));download('RP-Messenger-AI-Errors.txt',new Blob([JSON.stringify(safe,null,2)],{type:'text/plain;charset=utf-8'}));break;}
+   case'export-errors':{const rows=await storage.get(C.diagnosticKey(w.id));const safe=(Array.isArray(rows)?rows:[]).filter(x=>!arg||x.roomId===arg).map(({at,stage,purpose,provider,model,effort,event,code,reason,httpStatus,characters,bytes,tokenUpperBound,contextTokens,imageCount,outputBytes,jsonIssue})=>({at:new Date(at).toISOString(),stage,purpose,provider,model,effort,event,code,reason,httpStatus,characters,bytes,tokenUpperBound,contextTokens,imageCount,outputBytes,jsonIssue}));download('RP-Messenger-AI-Errors.txt',new Blob([JSON.stringify(safe,null,2)],{type:'text/plain;charset=utf-8'}));break;}
    case'continue-room':continueSheet(w.rooms.find(x=>x.id===arg));break;
    case'tab':capture();roomSelection=null;tab=arg==='letter'?'letter':'modern';screen='list';rid='';query='';render();break;
    case'new-letter':letterRequestSheet();break;
