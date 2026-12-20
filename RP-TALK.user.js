@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.40
+// @version      0.2.41
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.40";
+const RPMBuildVersion="0.2.41";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -428,7 +428,9 @@ function replyOwner(users,reply){
  if(reply.parentTurnId==null||reply.parentTurnId==='')return undefined;
  return users.get(reply.parentTurnId)??null;
 }
-const C={SCHEMA,id,norm,bytes,parseLog,turnText,digest,difference,recent,chunks,tokens,createIndex,search,emptyMemory,validateMemory,parseJson,relevantMemory,MEMORY_GUIDE,GENERATION_GUIDE,FORMAT,payload,validateReply,formatTranscript,messageDay,messageClock,injectionMessage,validInjectionFormat,DEFAULT_INJECTION_TEMPLATE,translationText,distinctTranslation,koreanLanguage,zip,replyUsers,replyOwner};g.RPM=C;if(typeof module!=='undefined')module.exports=C;
+// Stops waiting, not the underlying operation. Callers must make late completion harmless.
+function abortable(promise,signal){if(!signal)return promise;return new Promise((resolve,reject)=>{const cancel=()=>{signal.removeEventListener('abort',cancel);reject(Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'}))};signal.addEventListener('abort',cancel,{once:true});Promise.resolve(promise).then(v=>{signal.removeEventListener('abort',cancel);resolve(v)},e=>{signal.removeEventListener('abort',cancel);reject(e)});if(signal.aborted)cancel()})}
+const C={abortable,SCHEMA,id,norm,bytes,parseLog,turnText,digest,difference,recent,chunks,tokens,createIndex,search,emptyMemory,validateMemory,parseJson,relevantMemory,MEMORY_GUIDE,GENERATION_GUIDE,FORMAT,payload,validateReply,formatTranscript,messageDay,messageClock,injectionMessage,validInjectionFormat,DEFAULT_INJECTION_TEMPLATE,translationText,distinctTranslation,koreanLanguage,zip,replyUsers,replyOwner};g.RPM=C;if(typeof module!=='undefined')module.exports=C;
 })(RPMContext);
 
 /* module: engine.js */
@@ -2143,27 +2145,27 @@ class Storage{
  }throw Error('다른 버전 또는 탭의 저장 기록이 충돌했습니다. 기존 기록은 유지됩니다.');}
  async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;return this.rawGet(key)}
  async prepareSend(w){return this.lock('world:'+w.id,async()=>{const {world,journal}=await this.readWorld(w.id);if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');if(!journal||journal.folding)await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});})}
- async snapshotWorld(id,sent=null){return this.lock('world:'+id,async()=>{
+ async snapshotWorld(id,sent=null,signal){return this.lock('world:'+id,async()=>{
   if(sent?.world.id===id){
-   const journal=await this.rawGet(this.journalKey(id));
+   const journal=await C.abortable(this.rawGet(this.journalKey(id)),signal);
    // Every later full save folds the journal. Failed cleanup leaves the fold marker in place.
    if(journal?.schema===1&&!journal.folding&&journal.rev===sent.world.rev&&journal.sourceHash===sent.world.sourceHash&&
       Array.isArray(journal.entries)&&journal.rev===journal.baseRev+journal.entries.length&&
       journal.entries.at(-1)?.message?.id===sent.messageId)return sent.world;
   }
-  const {world}=await this.readWorld(id);return world;
- });}
- async saveSend(w,r,m,stats={},rebase=null,beforeWrite=null){return this.lock('world:'+w.id,async()=>{const k=this.journalKey(w.id),clock=()=>performance.now(),start=clock();let j=rebase?null:await this.rawGet(k);if(!rebase)stats.journalReadMs=clock()-start;
+  const {world}=await C.abortable(this.readWorld(id),signal);return world;
+ },signal);}
+ async saveSend(w,r,m,stats={},rebase=null,beforeWrite=null,signal){return this.lock('world:'+w.id,async()=>{const k=this.journalKey(w.id),clock=()=>performance.now(),start=clock();let j=rebase?null:await C.abortable(this.rawGet(k),signal);if(!rebase)stats.journalReadMs=clock()-start;
   // Concurrent conversation: validate the exact pre-send room against the latest folded world.
   // Keep the durable small send journal, even when a memory checkpoint has advanced the revision.
   let latest=null;
-  if(rebase){const read=await this.readWorld(w.id);stats.baseReadMs=clock()-start;latest=read.world;if(!latest)throw Error('RP를 찾을 수 없습니다.');await rebase.verify(latest);j=read.journal?{...read.journal,folding:false}:{schema:1,baseRev:latest.rev,rev:latest.rev,sourceHash:latest.sourceHash,entries:[],folding:false};}
-  if(!j||j.folding){const t=clock(),{world,journal}=await this.readWorld(w.id);stats.baseReadMs=clock()-t;if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');j=journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false};}
+  if(rebase){const read=await C.abortable(this.readWorld(w.id),signal);stats.baseReadMs=clock()-start;latest=read.world;if(!latest)throw Error('RP를 찾을 수 없습니다.');await C.abortable(rebase.verify(latest),signal);j=read.journal?{...read.journal,folding:false}:{schema:1,baseRev:latest.rev,rev:latest.rev,sourceHash:latest.sourceHash,entries:[],folding:false};}
+  if(!j||j.folding){const t=clock(),{world,journal}=await C.abortable(this.readWorld(w.id),signal);stats.baseReadMs=clock()-t;if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');j=journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false};}
   if(j.schema!==1||!Array.isArray(j.entries)||j.rev!==(latest||w).rev||j.sourceHash!==(latest||w).sourceHash||j.rev!==j.baseRev+j.entries.length)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');
-  if(r.messages.at(-1)!==m)throw Error('발신 메시지가 변경되었습니다.');const entry={roomId:r.id,anchor:r.messages.at(-2)?.id??null,message:m,pendingIds:[...r.pendingIds],lastActivityAt:r.lastActivityAt,...(m.photo?{photo:w.messagePhotos[m.id]}:{})};const next={...j,rev:j.rev+1,entries:[...j.entries,entry]};const t=clock();if(beforeWrite?.()===false)return null;await this.rawSet(k,next);stats.journalWriteMs=clock()-t;stats.journalEntries=next.entries.length;w.rev=next.rev;
+  if(r.messages.at(-1)!==m)throw Error('발신 메시지가 변경되었습니다.');const entry={roomId:r.id,anchor:r.messages.at(-2)?.id??null,message:m,pendingIds:[...r.pendingIds],lastActivityAt:r.lastActivityAt,...(m.photo?{photo:w.messagePhotos[m.id]}:{})};const next={...j,rev:j.rev+1,entries:[...j.entries,entry]};const t=clock();if(signal?.aborted||beforeWrite?.()===false)return null;await this.rawSet(k,next);stats.journalWriteMs=clock()-t;stats.journalEntries=next.entries.length;w.rev=next.rev;
   if(latest){const live=latest.rooms.find(x=>x.id===entry.roomId);live.messages.push(structuredClone(entry.message));live.pendingIds=entry.pendingIds;live.lastActivityAt=entry.lastActivityAt;live.draft='';delete live.rerollCompare;if(entry.photo){latest.messagePhotos||={};latest.messagePhotos[entry.message.id]=entry.photo;}latest.rev=next.rev;rebase.committed(latest);}
   this.channel?.postMessage({key:'world:'+w.id,rev:w.rev});return w;
- })}
+ },signal)}
  async flushSend(w){const j=await this.rawGet(this.journalKey(w.id));if(j?.entries?.length&&j.rev===w.rev)await this.save(w);return w;}
  async lock(name,fn,signal){if(!navigator.locks)throw Error('동시 저장 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return signal?navigator.locks.request('rpm2:'+name,{signal},fn):navigator.locks.request('rpm2:'+name,fn)}
  async tryLock(name,fn){if(!navigator.locks)throw Error('동시 작업 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return navigator.locks.request('rpm2:'+name,{ifAvailable:true},lock=>lock?fn():null)}
@@ -2775,7 +2777,7 @@ class ReplyDiagnostics{
  constructor(storage){this.storage=storage;this.config={};this.warning=null;this.queue=Promise.resolve();this.active=new Map();this.ready=this.reload();storage.listeners?.push(e=>{if(e.key===CONFIG)this.ready=this.reload()});}
  async reload(){try{this.config=await this.storage.get(CONFIG)||{}}catch{this.config={};this.warning='config_read_failed'}}
  async setEnabled(worldId,roomId,enabled){if(typeof worldId!=='string'||typeof roomId!=='string'||typeof enabled!=='boolean')throw Error('진단 방과 켜기 값을 확인하세요.');await this.storage.lock(KEY,async()=>{const config=await this.storage.get(CONFIG)||{};config[roomKey(worldId,roomId)]={enabled,epoch:config[roomKey(worldId,roomId)]?.epoch||0};await this.storage.set(CONFIG,config);this.config=config});return this.status(worldId,roomId)}
- async begin(w,r,mode){await this.ready;const key=roomKey(w.id,r.id);if(!this.config[key]?.enabled)return null;const x={id:crypto.randomUUID(),worldId:w.id,roomId:r.id,epoch:this.config[key].epoch||0,at:Date.now(),version:typeof RPMBuildVersion==='string'?RPMBuildVersion:'0.2.33',guideRevision:C.Evolution.GUIDE_REV,sourceRevision:w.sourceRevision||0,memoryRevision:C.Guard.revision(w.memory),memoryEditEpoch:w.memoryEditEpoch||0,sourceHash:w.sourceHash,mode,state:'NOT_SENT',committed:false,calls:[],trace:{events:[]}};this.active.set(w.id,x);return x;}
+ async begin(w,r,mode,signal){await C.abortable(this.ready,signal);if(signal?.aborted)throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});const key=roomKey(w.id,r.id);if(!this.config[key]?.enabled)return null;const x={id:crypto.randomUUID(),worldId:w.id,roomId:r.id,epoch:this.config[key].epoch||0,at:Date.now(),version:typeof RPMBuildVersion==='string'?RPMBuildVersion:'0.2.33',guideRevision:C.Evolution.GUIDE_REV,sourceRevision:w.sourceRevision||0,memoryRevision:C.Guard.revision(w.memory),memoryEditEpoch:w.memoryEditEpoch||0,sourceHash:w.sourceHash,mode,state:'NOT_SENT',committed:false,calls:[],trace:{events:[]}};this.active.set(w.id,x);return x;}
  request(w,instructions,input,meta,images,purpose){const x=this.active.get(w.id);if(!x)return null;const row={id:crypto.randomUUID(),purpose,at:Date.now(),state:'NOT_SENT',instructions:text(instructions),input:text(input),provider:meta.provider,model:meta.model,effort:meta.effort,characters:meta.characters,bytes:meta.bytes,tokenUpperBound:meta.tokenUpperBound,tokenMethod:'utf8-byte-fallback',contextTokens:meta.contextTokens,imageIds:images.map(p=>p.id),imageBytesOmitted:!!images.length,providerReceipt:'unknown',usage:null,firstReceivedAt:null,lastReceivedAt:null};x.calls.push(row);return row;}
  dispatch(row){if(row){row.state='DISPATCHED';row.dispatchedAt=Date.now();}}
  phase(row,phase,detail){if(!row)return;if(phase==='sending')row.sendingAt=Date.now();if(number(detail?.at)!==null){row.firstReceivedAt??=detail.at;row.lastReceivedAt=detail.at;}}
@@ -3488,9 +3490,7 @@ async function savedItemJob(w,row,pending){
 function adoptFinal(w,next){V.normalizeRoomReferences(w);V.normalizeRoomReferences(next);const old=new Map(V.allRooms(w).map(r=>[r.id,r]));const adopt=r=>{const found=old.get(r.id);if(!found)return r;for(const k of Object.keys(found))if(!(k in r))delete found[k];return Object.assign(found,r);};next.rooms=next.rooms.map(adopt);next.trash=(next.trash||[]).map(x=>({...x,room:adopt(x.room)}));Object.assign(w,next);}
 
 const blockingStage=stage=>['paused','stopped','failed','interrupted','elsewhere'].includes(stage);
-// Stop locally even if provider authentication or a transport ignores cancellation.
-// Late results are discarded by the settled promise and the job's own abort signal.
-function abortable(promise,signal){return new Promise((resolve,reject)=>{const cancel=()=>{signal.removeEventListener('abort',cancel);reject(Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'}))};signal.addEventListener('abort',cancel,{once:true});Promise.resolve(promise).then(v=>{signal.removeEventListener('abort',cancel);resolve(v)},e=>{signal.removeEventListener('abort',cancel);reject(e)});if(signal.aborted)cancel()})}
+const abortable=C.abortable;
 function jobError(e){const row=e?.rpmDiagnostic;const code=diagnosticCode(row?.code||e?.code);const message=({auth_lock_timeout:'AI 인증 잠금 대기 시간이 초과되었어요.',auth_processing_timeout:'AI 인증 처리 시간이 초과되었어요.',network:'AI 네트워크 연결에 실패했어요.',timeout:'AI 응답 시간이 초과되었어요.',reauth_required:'구독 인증을 다시 연결해야 해요.',pending_write:'완료 응답을 로컬에 저장하지 못했어요.',invalid_json:'완료 응답의 JSON 형식을 확인할 수 없어요.',proof_missing:'신규·변경 기억의 근거가 누락되었어요.',response_contract:'기억 응답 계약이 일치하지 않아요.',protected_edit_conflict:'수동 정정/잠금과 충돌하는 변경이 있어요.',stale_pending:'저장된 응답의 기준이 변경되었어요. 자동 적용하지 않습니다.',checkpoint_write:'구간 체크포인트를 저장하지 못했어요.',finalize_write:'완료한 기억의 최종 저장에 실패했어요.',pending_cleanup:'저장된 응답 정리에 실패했어요. 완료 구간은 유지됩니다.'})[code]||'기억 정리 중 오류가 발생했어요.';return message+(code?' ('+code+')':'')+' 완료한 구간은 보존됩니다.';}
 function memoryBuildMode(w,repair,job){
  if(repair||w.invalidFrom!=null||w.canonPendingFrom!=null)return 'repair';
@@ -3593,13 +3593,13 @@ class Service{
    scopeEpoch:w.scopeEpoch,memory:w.memory,actorOverrides:w.actorOverrides,rooms:[r],messagePhotos:Object.fromEntries(photoBasis(w,r)),settings:w.settings}),
    turns:w.turns,history:w.history.slice()};
  }
- async saveOutgoing(live,r,snapshot,work,m,stats={},beforeWrite=null){
+ async saveOutgoing(live,r,snapshot,work,m,stats={},beforeWrite=null,signal){
   const before=snapshot.rooms.find(x=>x.id===r.id);
   let committed;
   await this.storage.saveSend(snapshot,work,m,stats,{
    verify:current=>this.replyBasisMatches(snapshot,before,current,[]),
    committed:next=>{adoptConversation(live,next);committed={world:next,messageId:m.id};}
-  },beforeWrite);
+  },beforeWrite,signal);
   return committed;
  }
  async saveLetter(live,r,before,change){
@@ -4373,32 +4373,39 @@ class Service{
   const run=()=>this.generateOwned(w,r,opts,parallel);
   return opts.owned?run():this.withReply(w.id,run);
  }
- async generateOwned(w,r,{reroll=false,allowArchiveCatchup=false,sentBasis=null,isCancelled=()=>false,confirmed}={},parallel=false){
+ async generateOwned(w,r,{reroll=false,allowArchiveCatchup=false,sentBasis=null,isCancelled=()=>false,confirmed,controller}={},parallel=false){
   if(r.identityArchive)throw Error('인물 연결이 확인되지 않은 이전 대화방입니다. 기존 대화는 열람할 수 있습니다.');
   if(this.replyBlocked(w))throw Error('AI 요청이 진행 중입니다.');
   if((confirmed||w).memory.source.through===null)throw Error('메신저용 기억을 먼저 구축하세요.');
-  const live=w,liveRoom=r;let replyBasis=null;
+  const live=w,liveRoom=r,ctrl=controller||new AbortController();let replyBasis=null;
+  const checkCancelled=()=>{if(ctrl.signal.aborted||isCancelled())throw localFailure('abort','응답 대기를 취소했습니다. 기존 대화는 유지됩니다.');};
+  checkCancelled();
   if(parallel){
    // The send journal can confirm that the detached snapshot is still current at reply start.
-   const fresh=await this.storage.snapshotWorld(w.id,sentBasis);
+   const fresh=await abortable(this.storage.snapshotWorld(w.id,sentBasis,ctrl.signal),ctrl.signal);
+   checkCancelled();
    if(fresh!==sentBasis?.world){
-    await this.replyBasisMatches(w,r,fresh,[]);
+    await abortable(this.replyBasisMatches(w,r,fresh,[]),ctrl.signal);
+    checkCancelled();
     if(live.rev!==fresh.rev)adoptConversation(live,fresh);
    }else replyBasis=sentBasis;
-   if(confirmed&&!await replyMemoryMatches(confirmed,fresh))throw changed();
-   w=await this.effective(fresh);r=w.rooms.find(x=>x.id===liveRoom.id);
+   if(confirmed&&!await abortable(replyMemoryMatches(confirmed,fresh),ctrl.signal))throw changed();
+   w=await abortable(this.effective(fresh),ctrl.signal);r=w.rooms.find(x=>x.id===liveRoom.id);
   }
   confirmed??={...w};
-  if(isCancelled())throw localFailure('abort','응답 대기를 취소했습니다. 기존 대화는 유지됩니다.');
+  checkCancelled();
   this.replyKinds.set(w.id,parallel?'ordinary':'exclusive');
-  this.busy.set(w.id,'reply');this.replyRooms.set(w.id,r.id);this.cancelled.delete(w.id);const ctrl=new AbortController();this.controllers.set(w.id,ctrl);const before=V.clone(r),sourceHash=w.sourceHash;let failureStage='prepare',failureMeta={purpose:'reply'};let replyRecord=null,npcs=r.members,guideValues=null,linked=[];
+  this.busy.set(w.id,'reply');this.replyRooms.set(w.id,r.id);this.cancelled.delete(w.id);this.controllers.set(w.id,ctrl);const before=V.clone(r),sourceHash=w.sourceHash;let failureStage='prepare',failureMeta={purpose:'reply'};let replyRecord=null,npcs=r.members,guideValues=null,linked=[];
   try{
-   const common=await this.storage.get(V.GUIDE_SETTINGS_KEY);
+   const common=await abortable(this.storage.get(V.GUIDE_SETTINGS_KEY),ctrl.signal);
+   checkCancelled();
    guideValues={...V.resolveGuides(w.settings,common,'reply'),...V.resolveGuides(w.settings,common,'translation')};
-   try{replyRecord=await this.replyDiagnostics.begin(w,r,reroll?'reroll-'+reroll:'reply')}catch{this.replyDiagnostics.warning='capture_failed';}
+   try{replyRecord=await this.replyDiagnostics.begin(w,r,reroll?'reroll-'+reroll:'reply',ctrl.signal)}catch(e){if(ctrl.signal.aborted)throw e;this.replyDiagnostics.warning='capture_failed';}
+   checkCancelled();
    const work=V.clone(r);if(!reroll)E.confirmReroll(work);if(reroll&&E.comparison(r)?.versions.length>=20)throw Error('답장 후보가 20개입니다. 먼저 사용할 버전을 확정해 주세요.');const last=reroll?V.rerollTargets(work,reroll,w):[];if(reroll&&(!last.length||last.some(m=>m.senderId===V.controlledActor(w,work)?.id||!w.memory.actors.some(a=>a.id===m.senderId&&a.role==='NPC'))))throw Error('마지막 AI 생성 메시지만 재생성할 수 있습니다.');const singleSender=reroll==='single'?last[0].senderId:null;
    if(reroll){const ids=new Set(last.map(m=>m.id));work.messages=work.messages.filter(m=>!ids.has(m.id));for(const id of ids)V.archiveSourceChanged(work,id);const controlled=V.controlledActor(w,work)?.id,waiting=[];if(controlled)for(let i=work.messages.length-1;i>=0&&work.messages[i].senderId===controlled;i--)waiting.unshift(work.messages[i].id);work.pendingIds=waiting;}
    const index=await this.replyIndex(confirmed),contextTurns=index.turns,rpDate=V.messageDate({turns:contextTurns},work),archiveStats=[];
+   checkCancelled();
    const archiveBatch=await this.archiveBatch(w,work,archiveStats,ctrl.signal,allowArchiveCatchup),memory={...confirmed.memory};memory.actors=memory.actors.map(a=>V.canonicalActor(a,w.actorOverrides[a.id]||{},memory));
    const searchStarted=replyRecord?performance.now():0;
    const query=(V.medium(work.medium)==='letter'&&work.letterTopic?work.letterTopic:'')||work.messages.at(-1)?.original||r.instruction||'',topicKey=w.id+'|'+r.id,topicSignature=JSON.stringify([work.members,work.controlledId,work.range,work.referenceIds,work.medium,work.rpDate,work.instruction,work.manualMemory,work.members.map(id=>w.actorOverrides[id]||null),w.scopeEpoch||0,w.memoryEditEpoch||0,C.Guard.revision(w.memory),V.referenceRooms(w,work).map(s=>[s.id,s.recallEpoch||0,s.generation||0,s.messages.length,s.messages.at(-1)?.id])]),hit=this.searchTopics.get(topicKey),prior=!reroll&&hit?.sourceHash===sourceHash&&hit.memory===live.memory&&hit.room===liveRoom&&hit.epoch===(r.recallEpoch||0)&&hit.signature===topicSignature&&hit.generation===(r.generation||0)&&work.messages.length>=hit.count&&hit.tail.every((id,i)=>work.messages[hit.count-hit.tail.length+i]?.id===id)?hit:null,plan=V.planContext(memory,contextTurns,index,work,query,null,confirmed.memory,prior,singleSender,replyRecord?.trace,false,rpDate);
@@ -4410,7 +4417,8 @@ class Service{
    const p=V.dialoguePayload({memory,turns:contextTurns,rpDate,index,room:work,query,replyQuoteCaps:w.settings.replyQuoteCaps,guideValues,guide:(guideValues.replyExtra||'')+photoInstructions,contextTokens:w.settings.contextTokens,plan,archiveBatch,linkedRooms:V.referenceRooms(w,work,singleSender?[singleSender]:plan.npcs),singleSender,trace:replyRecord?.trace}),rev=w.rev;linked=JSON.parse(p.input).room.linkedMessages||[];if(replyRecord)replyRecord.assemblyMs=performance.now()-assemblyStarted;if(replyRecord){try{this.replyDiagnostics.assembled(replyRecord,plan,p)}catch{this.replyDiagnostics.warning='capture_failed';replyRecord.captureIncomplete=true;}}
    if(this.cancelled.has(w.id))throw Error('응답 대기를 취소했습니다. 기존 대화는 유지됩니다.');
    if(parallel){
-    await this.replyBasisMatches(w,before,await this.storage.snapshotWorld(w.id,replyBasis),npcs,guideValues,linked);
+    const current=await abortable(this.storage.snapshotWorld(w.id,replyBasis,ctrl.signal),ctrl.signal);
+    await abortable(this.replyBasisMatches(w,before,current,npcs,guideValues,linked),ctrl.signal);
    }
    if(ctrl.signal.aborted||isCancelled())throw localFailure('abort','응답 대기를 취소했습니다. 기존 대화는 유지됩니다.');
    failureMeta=this.requestMeta(w,p.instructions,p.input,'reply',photos);failureStage='provider';this.onprogress('대화 응답 생성 중',w.id,'reply');const request=this.request(w,p.instructions,p.input,ctrl.signal,'reply',photos),raw=parallel?await abortable(request,ctrl.signal):await request;failureStage='revision-check';if(!parallel)await this.valid(w,rev,sourceHash);
@@ -4426,7 +4434,7 @@ class Service{
    if(parallel)await this.saveReply(live,w,before,next,npcs,guideValues,()=>ctrl.signal.aborted||isCancelled(),linked);
    else{if(!reroll)E.confirmReroll(r);Object.assign(r,next,{draft:r.draft,scroll:r.scroll,pov:r.pov});await this.storage.save(w);}
    if(sameMemory(live.memory,confirmed.memory)){this.searchTopics.set(topicKey,{sourceHash,memory:live.memory,room:liveRoom,epoch:r.recallEpoch||0,generation:r.generation||0,signature:topicSignature,count:work.messages.length,tail:work.messages.slice(-12).map(m=>m.id),main:plan.recallContext.main,named:V.mentionedActors(w.memory,plan.recallContext.main),ids:(plan.priorityIds.length?plan.priorityIds:plan.topicIds).filter(id=>p.recallIds.includes(id))});while(this.searchTopics.size>12)this.searchTopics.delete(this.searchTopics.keys().next().value);}this.replyDiagCall(()=>this.replyDiagnostics.finish(replyRecord,{committed:true,normalized:replyRecord?V.clone(output):null}),w.id);return output;
-  }catch(e){this.replyDiagCall(()=>this.replyDiagnostics.finish(replyRecord,{failure:{stage:failureStage,code:diagnosticCode(e?.code),cancelled:ctrl.signal.aborted||this.cancelled.has(w.id)}}),w.id);await this.recordFailure(w,e,failureStage,failureMeta,r.id);const failed={message:e.message,kind:reroll?'reroll':'reply',...(reroll?{rerollMode:reroll}:{})};
+  }catch(e){this.replyDiagCall(()=>this.replyDiagnostics.finish(replyRecord,{failure:{stage:failureStage,code:diagnosticCode(e?.code),cancelled:ctrl.signal.aborted||this.cancelled.has(w.id)}}),w.id);if(failureStage==='prepare'&&(ctrl.signal.aborted||isCancelled()))throw e;await this.recordFailure(w,e,failureStage,failureMeta,r.id);const failed={message:e.message,kind:reroll?'reroll':'reply',...(reroll?{rerollMode:reroll}:{})};
    if(parallel){try{await this.saveReply(live,w,before,{...before,failed},npcs,guideValues,()=>false,linked);}catch(saveError){this.diagnosticWarning=true;await this.recordFailure(w,saveError,'failure-state-storage',failureMeta,r.id);}}
    else{E.confirmReroll(r);Object.assign(r,before,{draft:r.draft,scroll:r.scroll,pov:r.pov,failed});const fresh=await this.storage.get('world:'+w.id);if(fresh.rev===w.rev&&fresh.sourceHash===sourceHash)await this.storage.save(w);}
    throw e}
@@ -4864,6 +4872,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function replyStatus(r){
   const blocked=replyBusy(),activeReply=service.replyRooms.get(w.id);
   const ownBusy=blocked&&(replyRequestRoom?replyRequestRoom===revealKey(r):!activeReply||activeReply===r.id);
+  if(ownBusy&&replyOperation?.controller.signal.aborted)return '<span class="muted">취소 중 · 저장 확인 중</span>';
   if(ownBusy)return `<span><i class="spinner"></i> ${escape(progress||'응답 생성 중')}</span>${service.busy.get(w.id)==='memory'?'':button('요청 취소','pause')}`;
   if(activeReveal())return `<span class="muted">답장이 도착하고 있어요.</span>${button('모두 보기','reveal-all')}`;
   if(blocked)return '<span class="muted">다른 대화방에서 답장을 생성하고 있어요.</span>';
@@ -5066,7 +5075,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }if(recovered)await storage.set('injection-journal:'+target.id,null)}else{w.platformCache=parsed.cache;w.syncStats=parsed.stats}observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true})}catch(e){if(sameWorld())readError=e.message||String(e);throw e}finally{service.diagnostics?.sourceRead(target.id,performance.now()-readAt);readBusy=false;readProgress='';readJob=null;readJobWorldId=null;refreshVisibleControls();updateReadUI();if(sheetKind==='connection'&&!busy())loadModels().catch(report)}})();readJob=job;return job;
  }
  async function refreshTitle(force=false){const target=w,current=platform.current?.();if(!target||current?.worldId!==target.id||!platform.roomTitle||titleBusy||document.visibilityState==='hidden')return;const prev=titleAttempts.get(target.id),hint=document.title;if(!force&&prev&&prev.hint===hint&&Date.now()-prev.at<30000)return;titleAttempts.set(target.id,{at:Date.now(),hint});titleBusy=true;try{const title=await platform.roomTitle(target.id);if(title&&w===target&&platform.current?.()?.worldId===target.id&&await storage.renameWorld(target,title)){const label=$('.world-label');if(label)label.textContent=title+' ⌄';if(open&&screen==='settings'&&sheetKind==='')render();}}catch{/* Title lookup failure must not block launcher, source retrieval or AI. */}finally{titleBusy=false}}
- async function followRoute(){const current=platform.current?.();if(!current||routeBusy||roomMutation)return;if(current.worldId===w?.id){if(!busy()&&!readBusy)void refreshTitle();return}routeBusy=true;if(inFlight)replyCancelled=true;if(sendPreview)sendPreview.departed=true;try{if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}const existing=await storage.get('world:'+current.worldId);if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));await loadWorld(current.worldId);void refreshTitle(true);if(open)await refreshFromCrack(true)}catch(e){report(e)}finally{routeBusy=false}}
+ async function followRoute(){const current=platform.current?.();if(!current||routeBusy||roomMutation)return;if(current.worldId===w?.id){if(!busy()&&!readBusy)void refreshTitle();return}routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;try{if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}const existing=await storage.get('world:'+current.worldId);if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));await loadWorld(current.worldId);void refreshTitle(true);if(open)await refreshFromCrack(true)}catch(e){report(e)}finally{routeBusy=false}}
  async function loadWorld(id){if(sendPreview&&w?.id!==id)sendPreview.departed=true;closeSheet(true);selection=null;roomSelection=null;rid='';screen='list';query='';w=await storage.get('world:'+id);if(!w)throw Error('RP를 찾을 수 없습니다.');V.normalizeCommunication(w);tab='modern';letterWriting.clear();if(w.settings.contextTokens===32000&&!w.settings.contextLimitSource&&!w.settings.model){w.settings.contextTokens=128000;w.settings.contextLimitSource='default';await storage.save(w)}const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);if(generation&&platform.current?.()?.worldId===id)void generation.prime(id);if(storage.prepareSend)await storage.prepareSend(w);await storage.set('active-world',id);render()}
  async function saveShared(keys){const target=w;sharedPrefs=await storage.savePreferences(target.settings,keys);if(w===target)C.Storage.applyPreferences(w,sharedPrefs)}
 
@@ -5357,15 +5366,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    }
   }
  }
- async function saveReceiveDraft(target,r,text,photo,draftEdit,{preview,beforeWrite,journal=true}){
+ async function saveReceiveDraft(target,r,text,photo,draftEdit,{preview,beforeWrite,journal=true,signal}){
   const key=target.id+':'+r.id,parallel=service.concurrentSupported();
   const snapshot=parallel?service.outgoingBasis(target,r):{...target,messagePhotos:{...target.messagePhotos}};
   const work={...r,messages:[...r.messages]};
   const m=V.appendPC(snapshot,work,text,photo,{id:preview?.message.id});
   const currentRoom=()=>open&&w===target&&screen==='chat'&&room()===r;
+  let writeStarted=false;
   const mayWrite=()=>{
    if(!beforeWrite())return false;
-   if(preview)preview.writing=true;
+   writeStarted=true;if(preview)preview.writing=true;
    return true;
   };
   let sentBasis;
@@ -5373,15 +5383,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    // Keep the draft recoverable until storage commits this exact message ID.
    if(r.draft===text&&text&&viewDraftBases.get(key)===draftEdit){
     const entry=currentRoom()?viewRecord(false):{key,record:viewCache.get(key)||{draft:text}};
-    if(entry.dirty?.draft)await persistView(entry);
-    await persistView({key,record:{...entry.record,draft:text},draftAction:{kind:'mark',id:m.id,text}});
+    if(entry.dirty?.draft)await C.abortable(persistView(entry),signal);
+    if(!beforeWrite())return;
+    await C.abortable(persistView({key,record:{...entry.record,draft:text},draftAction:{kind:'mark',id:m.id,text}}),signal);
    }
    if(!beforeWrite())return;
    if(parallel){
-    sentBasis=await service.saveOutgoing(target,r,snapshot,work,m,{},mayWrite);
+    sentBasis=await service.saveOutgoing(target,r,snapshot,work,m,{},mayWrite,signal);
     if(!sentBasis)return;
    }else if(journal&&storage.saveSend){
-    if(!await storage.saveSend(snapshot,work,m,{},null,mayWrite))return;
+    if(!await storage.saveSend(snapshot,work,m,{},null,mayWrite,signal))return;
     target.rev=snapshot.rev;
    }else{
     snapshot.rooms=target.rooms.map(x=>x===r?work:x);
@@ -5390,7 +5401,8 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     target.rev=snapshot.rev;
    }
   }catch(e){
-   if(currentRoom())try{await saveView(false)}catch{/* Keep the typed draft on screen even when draft storage is unavailable. */}
+   if(!writeStarted&&signal?.aborted&&(e.code==='abort'||e.name==='AbortError'))return;
+   if(currentRoom())try{await C.abortable(saveView(false),signal)}catch{/* Keep the typed draft on screen even when draft storage is unavailable. */}
    throw e;
   }
   if(preview)preview.committed=true;
@@ -5405,12 +5417,13 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    if(input&&input!==composingInput&&input.value===text&&r.draft===''&&viewDraftBases.get(key)===draftEdit)input.value='';
    refreshReplyView(key);
   }
-  if(text)try{await persistView({key,record:viewCache.get(key)||{draft:text},draftAction:{kind:'clear',id:m.id,text}});}catch(e){report(e);}
-  if(currentRoom())try{await saveView(false)}catch(e){report(e);}
+  // The clear and view save remain in their own ordered queue, even if the reply is cancelled.
+  if(text)try{await C.abortable(persistView({key,record:viewCache.get(key)||{draft:text},draftAction:{kind:'clear',id:m.id,text}}),signal);}catch(e){if(!signal?.aborted||e.code!=='abort')report(e);}
+  if(currentRoom())try{await C.abortable(saveView(false),signal)}catch(e){if(!signal?.aborted||e.code!=='abort')report(e);}
   return sentBasis;
  }
  function rerollBar(r){const c=E.comparison(r);if(!c||r.identityArchive||selection||activeReveal()||busy())return '';return `<div class="reroll-compare"><div class="row reroll-controls">${button('‹','reroll-version',String(c.selected-1),'secondary',c.selected===0)}<span class="muted">답변 ${c.selected+1} / ${c.versions.length}</span>${button('›','reroll-version',String(c.selected+1),'secondary',c.selected===c.versions.length-1)}${button('이 버전으로 확정하기','confirm-reroll','','primary')}</div></div>`;}
- const waitingForReply=()=>!!(open&&screen==='chat'&&room()&&windowKey()===replyRequestRoom&&!replyCancelled);
+ const waitingForReply=()=>!!(open&&screen==='chat'&&room()&&windowKey()===replyRequestRoom&&!replyOperation?.controller.signal.aborted);
  const typingRow=(waiting=false)=>`<div class="typing-row" ${waiting?'data-reply-wait':''} aria-label="${media().typing}"><span class="typing-dots"><i></i><i></i><i></i></span></div>`;
  function syncReplyTyping(scroll=true){
   const thread=$('.thread');if(!thread)return;
@@ -6112,16 +6125,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function searchSheet(chat=false){showSheet(chat?'이 방 메시지 검색':'RP 원문 검색',`<div class="stack"><div class="row">${field('search-query','','인물명 · 별칭 · 사건')}${button('검색',chat?'do-chat-search':'do-source-search','','primary')}</div><div id="search-results"></div></div>`,'',chat?'chat-search':'source-search')}
 
  service.onprogress=(text,id,kind)=>{if(id&&id!==w?.id)return;if(kind==='memory'&&service.appendJobs.has(id)){paintMemoryProgress();return;}progress=text;paintMemoryProgress();syncReplyTyping();if(sheetKind==='roomopts'&&$('#archive-progress')&&service.replyRooms.get(w.id)===rid)$('#archive-progress').textContent=text;if(screen==='chat'&&room())updateReplyStatus(room());};
- let replyCancelled=false;
+ let replyOperation=null;
  async function reply(r,reroll=false,text=null,photo=null,receiveDraft=false){
   const worldId=w.id,key=revealKey(r),owned=service.concurrentSupported(),draftEdit=viewDraftBases.get(key);
   const confirmed={...w};
   if(replyBusy())throw Error('AI 요청이 진행 중입니다.');
   if(platform.kind==='crack'&&platform.current()?.worldId!==worldId)throw Error('RP가 변경되어 답장 요청을 중단했습니다.');
-  const request={arrived:false};
+  const request={worldId,arrived:false,controller:new AbortController()};
   const preview=text!==null&&!receiveDraft&&!reroll&&V.medium(r.medium)==='modern'
    ?{key,text,photo,draftEdit,message:V.appendPC(w,r,text,photo,{preview:true})}:null;
-  inFlight=true;replyCancelled=false;replyRequestRoom=key;sendPreview=preview;
+  inFlight=true;replyOperation=request;replyRequestRoom=key;sendPreview=preview;
   try{
    if(r.failed){clearTimeout(toastTimer);$('.toast').hidden=true;}
    if(preview)appendSentUI(r,preview.message,preview);
@@ -6129,7 +6142,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    const run=()=>replyOwned(r,reroll,text,photo,receiveDraft,owned,draftEdit,preview,worldId,request,confirmed);
    return await (owned?service.withReply(worldId,run):run());
   }finally{
-   sendPreview=null;replyRequestRoom='';inFlight=false;progress='';
+   sendPreview=null;replyRequestRoom='';replyOperation=null;inFlight=false;progress='';
    if(w){
     C.Storage.applyPreferences(w,sharedPrefs);
     if(open)host.dataset.fontSize=w.settings.fontSize||'normal';
@@ -6143,26 +6156,26 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   }
  }
  async function replyOwned(r,reroll,text,photo,receiveDraft,owned,draftEdit,preview,worldId,request,confirmed){
-  const roomId=r.id;
+  const roomId=r.id,{controller}=request,signal=controller.signal;
   const moved=()=>w?.id!==worldId||preview?.departed||platform.kind==='crack'&&platform.current()?.worldId!==worldId;
   let started=false,sentBasis;
   try{
    if(moved())throw Error('RP가 변경되어 답장 요청을 중단했습니다.');
-   if(replyCancelled)return;
+   if(signal.aborted)return;
    const checkReplyRoom=()=>{
     if(moved()||!w.rooms.includes(r))throw Error('RP 또는 대화방이 변경되어 답장 요청을 중단했습니다.');
-    return !replyCancelled;
+    return !signal.aborted;
    };
    if(!checkReplyRoom())return;
    if(receiveDraft||text!==null){
     const target=w;
-    const save=()=>checkReplyRoom()?saveReceiveDraft(target,r,text,photo,draftEdit,{preview,beforeWrite:checkReplyRoom,journal:receiveDraft||owned}):undefined;
+    const save=()=>checkReplyRoom()?saveReceiveDraft(target,r,text,photo,draftEdit,{preview,beforeWrite:checkReplyRoom,journal:receiveDraft||owned,signal}):undefined;
     sentBasis=owned?await save():await service.withReply(worldId,save);
    }
-   if(replyCancelled||moved()||!w.rooms.includes(r))return;
+   if(signal.aborted||moved()||!w.rooms.includes(r))return;
    started=true;const target=w;
-   const check=V.clone(r);if(reroll){const ids=new Set(V.rerollTargets(check,reroll,w).map(m=>m.id));check.messages=check.messages.filter(m=>!ids.has(m.id));for(const id of ids)V.archiveSourceChanged(check,id);}const backlog=V.roomHistoryPlan(check).backlog;const allowArchiveCatchup=!!backlog&&window.confirm('밀린 누적 기억을 먼저 정리합니다. 추가 AI 요청이 필요할 수 있습니다. 계속할까요?');if(backlog&&!allowArchiveCatchup){started=false;toast('밀린 기억 정리를 취소했습니다. 대화방 상세에서 정리할 수 있습니다.');return;}const wasFailed=!!r.failed;const output=await service.generate(target,r,{reroll,allowArchiveCatchup,owned,sentBasis,confirmed,isCancelled:()=>replyCancelled||moved()});if(moved())return;if(wasFailed){clearTimeout(toastTimer);$('.toast').hidden=true;}request.arrived=true;animateReply(worldId,roomId,output);
-  }catch(e){if(!started&&replyCancelled&&e.code==='abort')return;if(started&&!moved()&&!owned){const current=w.rooms.find(x=>x.id===roomId);if(current&&!current.failed){current.failed={message:e.message,kind:reroll?'reroll':'reply',...(reroll?{rerollMode:reroll}:{})};try{await storage.save(w)}catch{}}}throw e}
+   const check=V.clone(r);if(reroll){const ids=new Set(V.rerollTargets(check,reroll,w).map(m=>m.id));check.messages=check.messages.filter(m=>!ids.has(m.id));for(const id of ids)V.archiveSourceChanged(check,id);}const backlog=V.roomHistoryPlan(check).backlog;const allowArchiveCatchup=!!backlog&&window.confirm('밀린 누적 기억을 먼저 정리합니다. 추가 AI 요청이 필요할 수 있습니다. 계속할까요?');if(backlog&&!allowArchiveCatchup){started=false;toast('밀린 기억 정리를 취소했습니다. 대화방 상세에서 정리할 수 있습니다.');return;}const wasFailed=!!r.failed;const output=await service.generate(target,r,{reroll,allowArchiveCatchup,owned,sentBasis,confirmed,controller,isCancelled:()=>signal.aborted||moved()});if(moved())return;if(wasFailed){clearTimeout(toastTimer);$('.toast').hidden=true;}request.arrived=true;animateReply(worldId,roomId,output);
+  }catch(e){if(signal.aborted&&(e.code==='abort'||e.name==='AbortError'))return;if(started&&!moved()&&!owned){const current=w.rooms.find(x=>x.id===roomId);if(current&&!current.failed){current.failed={message:e.message,kind:reroll?'reroll':'reply',...(reroll?{rerollMode:reroll}:{})};try{await storage.save(w)}catch{}}}throw e}
  }
  async function dispatch(act,arg=''){
   if(roomMutation)throw Error('데이터 변경 중입니다. 잠시 후 다시 시도하세요.');
@@ -6325,11 +6338,12 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'confirm-reroll':{const r=room(),old=r.rerollCompare;if(E.confirmReroll(r)){try{await storage.save(w)}catch(e){r.rerollCompare=old;throw e}render({bottom:true});}break;}
    case'reroll':case'reroll-single':if(arg&&room().messages.at(-1)?.id!==arg)throw Error('마지막 메시지가 변경되었어요.');closeSheet();await reply(room(),act==='reroll-single'?'single':true);break;
    case'pause':if(inFlight&&service.busy.get(w.id)!=='memory'){
-    replyCancelled=true;service.pauseReply(w.id);syncReplyTyping();
+    replyOperation?.controller.abort();if(!replyOperation||service.busy.get(replyOperation.worldId)==='reply')service.pauseReply(replyOperation?.worldId||w.id);syncReplyTyping();
     if(sendPreview&&!sendPreview.writing){
      const preview=sendPreview;
      sendPreview=null;refreshReplyView(preview.key,{restoreDraft:preview});
     }
+    if(screen==='chat'&&room())updateReplyControls();
    }else service.pause(w.id);if(service.busy.get(w.id)==='memory'){autoAttempts.set(w.id,autoKey(w));paintMemoryProgress();refreshVisibleControls()}toast(service.busy.get(w.id)==='memory'?'현재 구간 완료 후 정지합니다. 완료한 구간은 저장됩니다.':'요청을 취소합니다. 이미 서버에서 처리한 사용량은 취소되지 않을 수 있습니다.');break;
    case'bottom':{replyNotice=false;syncReplyNotice();chatMarkup=null;const thread=$('.thread');if(thread)thread.scrollTop=thread.scrollHeight;break;}
    case'load-earlier':loadEarlier();break;
