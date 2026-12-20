@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.39
+// @version      0.2.40
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.39";
+const RPMBuildVersion="0.2.40";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -439,7 +439,7 @@ const clone=x=>structuredClone(x), uniq=a=>[...new Set(a)], fail=s=>{throw Error
 const MEDIA={modern:{label:"메신저",title:"메시지",room:"대화방",item:"메시지",send:"보내기",reply:"답장",typing:"상대방이 입력 중",inject:"대화 주입하기",settings:"메신저 설정"},letter:{label:"편지",title:"편지함",room:"편지함",item:"편지",send:"편지 보내기",reply:"답장",typing:"답장 작성 중",inject:"편지 주입하기",settings:"편지 설정"}};
 const medium=x=>['letter','fantasy','joseon'].includes(x)?'letter':'modern';const labels=x=>MEDIA[medium(x)];
 const paper=x=>x==='hanji'||x==='joseon'?'hanji':'cream';
-function normalizeCommunication(w){const s=w.settings,prior=s.communicationMode;delete s.memoryBuildMode;s.letterPaper=paper(s.letterPaper||prior);s.communicationMode=medium(prior);s.letterLength=letterLength(s.letterLength);s.letterFont=['sans','serif'].includes(s.letterFont)?s.letterFont:'serif';s.fontSize=['small','normal','large','xlarge'].includes(s.fontSize)?s.fontSize:'normal';if(s.autoWhen!=='rp'){s.autoWhen='off';s.autoConsent=false;s.autoUpdate=0;}s.autoAll=false;for(const r of allRooms(w)){r.medium=medium(r.medium??s.communicationMode);r.letterLength=letterLength(r.letterLength||s.letterLength);r.pov=fixedPov(w,r)}return w;}
+function normalizeCommunication(w){normalizeRoomReferences(w);const s=w.settings,prior=s.communicationMode;delete s.memoryBuildMode;s.letterPaper=paper(s.letterPaper||prior);s.communicationMode=medium(prior);s.letterLength=letterLength(s.letterLength);s.letterFont=['sans','serif'].includes(s.letterFont)?s.letterFont:'serif';s.fontSize=['small','normal','large','xlarge'].includes(s.fontSize)?s.fontSize:'normal';if(s.autoWhen!=='rp'){s.autoWhen='off';s.autoConsent=false;s.autoUpdate=0;}s.autoAll=false;for(const r of allRooms(w)){r.medium=medium(r.medium??s.communicationMode);r.letterLength=letterLength(r.letterLength||s.letterLength);r.pov=fixedPov(w,r)}return w;}
 const letterLength=x=>x==="short"?"short":"long";
 const autoReady=w=>!!w?.settings?.autoConsent&&w.settings.autoWhen==="rp"&&Number(w.settings.autoUpdate)>0&&!!w.settings.model&&w.memory.source.through!==null&&w.invalidFrom===null&&observedPendingTurns(w)>=w.settings.autoUpdate;
 function controlledActor(w,r){if(r.mode!=="participate")return null;const id=r.controlledId||w.memory.actors.find(a=>a.role==='PC'&&r.members.includes(a.id))?.id;return r.members.includes(id)?historicalActor(w,r,id):null;}
@@ -576,7 +576,40 @@ function observedPendingTurns(w){
  return w.turns.filter(t=>t.n>=from).length+Math.max(0,observed-Math.max(stored,from-1));
 }
 function turnLabel(turns){if(!turns.length)return '0턴';return turns[0].n===0&&!turns[0].pc?`${turns.at(-1).n}턴 + 도입부(0턴)`:`${turns.length}턴`}
-function allRooms(w){return [...w.rooms,...(w.trash||[]).map(x=>x.room)]}
+// Persisted empty slots contain no conversation to protect or restore.
+// Remove only absent/empty references; never discard an incomplete nonempty room.
+function normalizeRoomReferences(w){
+ const record=x=>Object.prototype.toString.call(x)==='[object Object]';
+ const blank=x=>x==null||record(x)&&Object.keys(x).length===0;
+ const compact=(rows,isBlank)=>{
+  let kept=null;
+  for(let i=0;i<rows.length;i++){
+   const row=rows[i];
+   if(isBlank(row)){if(!kept)kept=rows.slice(0,i);}
+   else if(kept)kept.push(row);
+  }
+  return kept||rows;
+ };
+ if(!Array.isArray(w.rooms)||w.trash!=null&&!Array.isArray(w.trash))fail('대화방 저장 형식을 확인해 주세요. 기존 기록은 유지됩니다.');
+ const rooms=compact(w.rooms,blank);
+ const trash=w.trash==null?[]:compact(w.trash,x=>{
+  if(blank(x))return true;
+  if(!blank(x.room))return false;
+  // A timestamp alone is not a recoverable conversation. Preserve unknown fields.
+  if(record(x)&&Object.keys(x).every(k=>k==='room'||k==='deletedAt')&&(x.deletedAt==null||typeof x.deletedAt==='string'))return true;
+  fail('휴지통의 대화방 참조를 확인해 주세요. 기존 기록은 유지됩니다.');
+ });
+ if(rooms!==w.rooms)w.rooms=rooms;
+ if(w.trash!=null&&trash!==w.trash)w.trash=trash;
+ return w;
+}
+function allRooms(w){
+ const rooms=[];
+ for(let i=0;i<w.rooms.length;i++)rooms.push(w.rooms[i]);
+ const trash=w.trash||[];
+ for(let i=0;i<trash.length;i++)rooms.push(trash[i].room);
+ return rooms;
+}
 // An identity reset clears the active AI catalog, not historical message references.
 function historicalActor(w,r,id){return r?.identityArchive?.find(a=>a.id===id)||w.memory.actors.find(a=>a.id===id);}
 function resetMemory(w,{resetActors=false,discardProtection=false}={}){if(C.Guard?.hasManual(w.memory)&&!discardProtection)C.Guard.fail('protected_edit_conflict','수동 보호/정정 기록이 있는 기억은 초기화 전에 보호 정보의 처리 방식을 확인해야 합니다. 기존 기록은 유지됩니다.');const m=emptyMemory();if(resetActors){
@@ -1649,7 +1682,7 @@ function roomTranscript(w,r){
  return heading.join('\n');
 }
 function colorTokens(hex,dark=false){if(!/^#[0-9a-fA-F]{6}$/.test(hex))fail('HEX는 #RRGGBB 형식입니다.');const lum=h=>{let a=h.slice(1).match(/../g).map(n=>parseInt(n,16)/255).map(n=>n<=.04045?n/12.92:((n+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]},contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05),ink=contrast(hex,'#ffffff')>=contrast(hex,'#111111')?'#ffffff':'#111111',bg=dark?'#14171d':'#ffffff';let link=hex,step=0;while(contrast(link,bg)<4.5&&step++<100){link='#'+link.slice(1).match(/../g).map(n=>Math.round(parseInt(n,16)*.9+(dark?255:0)*.1).toString(16).padStart(2,'0')).join('')}return{accent:hex,ink,link,contrast:contrast(hex,ink),linkContrast:contrast(link,bg)}}
-Object.assign(C,{V2:{GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,resetMemory,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
+Object.assign(C,{V2:{GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,normalizeRoomReferences,resetMemory,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
 if(typeof module!=='undefined'){module.exports=C.V2;require('./memory-evolution.js');require('./memory-guard.js');}
 })(RPMContext);
 
@@ -2102,7 +2135,7 @@ class Storage{
  // A fold barrier prevents a stale tab from appending against a replaced base.
  journalKey(id){return 'send-journal:'+id}
  async readWorld(id){const key='world:'+id;for(let attempt=0;attempt<3;attempt++){
-  const base=await this.rawGet(key),j=await this.rawGet(this.journalKey(id));if(!base||!j)return {world:base,journal:null};
+  const base=await this.rawGet(key),j=await this.rawGet(this.journalKey(id));if(base)V.normalizeRoomReferences(base);if(!base||!j)return {world:base,journal:null};
   if(j.baseRev!==base.rev){if(j.folding&&base.rev>j.rev)return{world:base,journal:null};continue;}
   if(j.schema!==1||!Array.isArray(j.entries)||j.sourceHash!==base.sourceHash||!Number.isSafeInteger(j.rev)||j.rev!==j.baseRev+j.entries.length)throw Error('연속 전송 저장 기록을 확인할 수 없습니다. 기존 기록은 유지됩니다.');
   for(const x of j.entries){const r=base.rooms.find(r=>r.id===x.roomId);if(!r||r.messages.at(-1)?.id!==(x.anchor??undefined)||r.messages.some(m=>m.id===x.message.id))throw Error('연속 전송 저장 기록과 대화방이 일치하지 않습니다. 기존 기록은 유지됩니다.');r.messages.push(x.message);r.pendingIds=x.pendingIds;r.lastActivityAt=x.lastActivityAt;r.draft='';delete r.rerollCompare;if(x.photo){base.messagePhotos||={};base.messagePhotos[x.message.id]=x.photo;}}
@@ -3408,6 +3441,7 @@ async function memorySignature(w,working,group,source,guide,input,b=false){
   baseHash:await fingerprint(working),requestHash:await V.hash(guide+'\n'+input),provider:w.settings.provider,model:w.settings.model,effort:w.settings.memoryEffort||'medium'};
 }
 async function finalMemoryWorld(w,working,migratedOverrides,runId){
+ V.normalizeRoomReferences(w);
  if(V.allRooms(w).some(r=>!r.identityArchive&&r.members.some(id=>!working.actors.some(a=>a.id===id))))throw Error('기존 대화방 인물 ID가 누락되었습니다. 체크포인트를 보존했습니다.');
  const final=V.clone(w);
  final.history.push({memory:V.clone(w.memory),sourceHash:w.sourceHash,reason:'기억 갱신',editEpoch:w.memoryEditEpoch||0});
@@ -3451,7 +3485,7 @@ async function savedItemJob(w,row,pending){
   error:'',failurePhase:null,phase:null,phaseAt:null,lastReceivedAt:null,requestId:null,eta:null,pauseRequested:false,stopRequested:false};
 }
 // Copy only at final promotion; keep active room object identities for existing UI references.
-function adoptFinal(w,next){const old=new Map(V.allRooms(w).map(r=>[r.id,r]));const adopt=r=>{const found=old.get(r.id);if(!found)return r;for(const k of Object.keys(found))if(!(k in r))delete found[k];return Object.assign(found,r);};next.rooms=next.rooms.map(adopt);next.trash=(next.trash||[]).map(x=>({...x,room:adopt(x.room)}));Object.assign(w,next);}
+function adoptFinal(w,next){V.normalizeRoomReferences(w);V.normalizeRoomReferences(next);const old=new Map(V.allRooms(w).map(r=>[r.id,r]));const adopt=r=>{const found=old.get(r.id);if(!found)return r;for(const k of Object.keys(found))if(!(k in r))delete found[k];return Object.assign(found,r);};next.rooms=next.rooms.map(adopt);next.trash=(next.trash||[]).map(x=>({...x,room:adopt(x.room)}));Object.assign(w,next);}
 
 const blockingStage=stage=>['paused','stopped','failed','interrupted','elsewhere'].includes(stage);
 // Stop locally even if provider authentication or a transport ignores cancellation.
