@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.53
+// @version      0.2.54
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.53";
+const RPMBuildVersion="0.2.54";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -659,48 +659,14 @@ function resetMemory(w,{resetActors=false,discardProtection=false}={}){if(C.Guar
  for(const r of allRooms(w)){if(!r.identityArchive){r.identityArchive=r.members.map(id=>{const a=w.memory.actors.find(x=>x.id===id);if(!a)fail('기존 대화방의 인물 참조를 확인할 수 없습니다.');return snapshot(a)})}}
  // Confirmed injections remain source evidence, and their IDs cannot be reassigned to unrelated people.
  const reserved=new Map((w.identityResetSourceActors||[]).map(a=>[a.id,a]));for(const record of w.injections||[])for(const id of record.participants||[]){const a=w.memory.actors.find(x=>x.id===id);if(a&&!reserved.has(id))reserved.set(id,{id,name:a.name,role:a.role})}w.identityResetSourceActors=[...reserved.values()];
- w.actorOverrides={};w.avatars={};delete w.actorNameEdits;
+ w.actorOverrides={};w.avatars={};
  }else m.actors=w.memory.actors.map(({id,name,role,aliases,language})=>({id,name,role,aliases:clone(aliases),language:clone(language),profile:'',speech:''}));w.memory=m;w.history=[];w.checkpoints=[];delete w.memoryRecovery;delete w.lastRecoveryAction;w.invalidFrom=null;w.canonPendingFrom=null;delete w.builtTurnBeforeAppend;w.repairChange=null;w.memoryInvalid={experiences:[],current:[]};w.scopeEpoch=(w.scopeEpoch||0)+1;w.memoryEditEpoch=(w.memoryEditEpoch||0)+1;return w;}
 function identityKey(a){return a.role+'|'+String(a.name).normalize('NFKC').trim().toLowerCase();}
-// Keep user-confirmed renames on the local RP, outside model memory, aliases and prompts.
-function rememberActorRename(w,before,after){
- const rows=w.actorNameEdits||[],prior=rows.find(x=>x.id===before.id&&identityKey(x)===identityKey(before));
- const previous=uniq([...(prior?.previous||[]),before.name]).filter(n=>n!==after.name);
- w.actorNameEdits=[...rows.filter(x=>x.id!==before.id),{id:after.id,role:after.role,name:after.name,previous}];
- // An existing reserved ID still belongs to the same actor after this explicit edit.
- if(w.identityResetSourceActors)w.identityResetSourceActors=w.identityResetSourceActors.map(a=>
-  a.id===before.id&&identityKey(a)===identityKey(before)?{...a,name:after.name}:a);
-}
-// Called only on a validated copy of this RP's backup. Never infer an ID from a name.
-function alignBackupNames(w,actors,memory=null){
- const edited=new Set();
- for(const edit of w.actorNameEdits){
-  const now=w.memory.actors.find(a=>a.id===edit.id),old=actors.find(a=>a.id===edit.id);
-  if(!now||!old||identityKey(now)!==identityKey(edit))continue;
-  // Equal names on different IDs are legitimate. Match only the stored ID and role.
-  if(old.role!==now.role||old.name!==now.name&&!edit.previous.includes(old.name))continue;
-  old.name=now.name;
-  edited.add(now.id);
- }
- if(!memory||!edited.size||!C.Guard.hasManual(memory))return;
- // Only reconcile the name locks for matching IDs. All other protections still go through protectImport.
- const nameLock=r=>r.target.collection==='actors'&&r.target.field==='name'&&edited.has(r.target.id);
- const saved=C.Guard.manual(memory),local=C.Guard.manual(w.memory);
- const other=locks=>locks.filter(r=>!nameLock(r));
- if(C.Guard.eq(other(saved.locks),other(local.locks)))saved.locks=clone(local.locks);
- else saved.locks=other(saved.locks);
-}
 function guardResetIdentity(w,m){for(const a of w.identityResetSourceActors||[]){const found=m.actors.find(b=>b.id===a.id);if(found&&identityKey(found)!==identityKey(a))fail('과거 확정 주입의 인물 ID를 다른 인물에 재사용할 수 없습니다. 새 인물에는 다른 ID를 지정하세요.');}return m;}
 function reconnectArchivedRooms(w){
  const archived=allRooms(w).filter(r=>r?.identityArchive);
  const oldByKey=new Map();for(const r of archived)for(const a of r.identityArchive){const key=identityKey(a);if(!oldByKey.has(key))oldByKey.set(key,new Set());oldByKey.get(key).add(a.id)}
- for(const r of archived){const map=new Map();for(const a of r.identityArchive){const key=identityKey(a),matches=w.memory.actors.filter(b=>identityKey(b)===key);if(matches.length===1&&oldByKey.get(key)?.size===1){
-   // Never redirect an archived participant to another ID just because a name was edited.
-   const to=matches[0].id;
-   if(to!==a.id&&w.actorNameEdits?.some(e=>e.id===a.id||e.id===to||
-    e.role===a.role&&e.previous.some(name=>identityKey({role:e.role,name})===key)))continue;
-   map.set(a.id,to);
-  }}if(map.size!==r.members.length||new Set(map.values()).size!==map.size)continue;
+ for(const r of archived){const map=new Map();for(const a of r.identityArchive){const key=identityKey(a),matches=w.memory.actors.filter(b=>identityKey(b)===key);if(matches.length===1&&oldByKey.get(key)?.size===1)map.set(a.id,matches[0].id)}if(map.size!==r.members.length||new Set(map.values()).size!==map.size)continue;
  // Do not silently change the participant scope of previously injected evidence.
  if((w.injections||[]).some(x=>(x.roomId===r.id||(x.messageIds||[]).some(id=>r.messages.some(m=>m.id===id)))&&(x.participants||[]).some(id=>map.has(id)&&map.get(id)!==id)))continue;
  if(r.identityArchive.some(a=>(w.identityResetSourceActors||[]).some(b=>b.id===a.id)&&map.get(a.id)!==a.id))continue;
@@ -1808,19 +1774,15 @@ async function restoreSelected(current,file,requested,{other=false}={}){
  if(!turns.length&&(!parts.includes('source')||parts.includes('conversations')||!Object.hasOwn(b.source||{},'proof')))fail('현재 RP 원문을 먼저 가져와 주세요.');
  if(parts.includes('conversations')&&!prefixMatches(b.proof,proof))fail('백업의 전체 원문 범위가 현재 RP와 일치하지 않습니다. 대화 복원을 중단했어요.');
  const oldSourceHash=next.sourceHash;next.injections=cleanInjectionRecords(b.injections,turns,current.id,next.injections);turns=await reparseBackupTurns(turns,next.injections);next.turns=turns;next.sourceHash=await hash(turns.map(t=>t.id+':'+t.hash).join('\n'));if(oldSourceHash!==next.sourceHash){next.sourceRevision=(next.sourceRevision||0)+1;next.scopeEpoch=(next.scopeEpoch||0)+1;if(!restoredPlatform){next.platformCache=[];delete next.pendingReroll;delete next.pendingSource;}}
- if(parts.includes('memory')){const section=b.memory;if(!section?.data)fail('기억 데이터가 없습니다.');const candidates=[section.data,...(section.checkpoints||[]),...(b.legacyCheckpoints||[])].filter(m=>m?.source?.through!=null).sort((a,b)=>b.source.through-a.source.through);let chosen=null;for(const m of candidates){const through=m.source.through;if(!prefixMatches(b.proof,proof,through))continue;const expected=await source(turns.filter(t=>t.n<=through),next.id);if(m.source.digest!==expected.digest||m.source.from!==expected.from)continue;const candidate=clone(m);candidate.source=expected;try{validateMemory(candidate,turns,expected)}catch{continue}
-   if(!cross&&current.actorNameEdits?.length)alignBackupNames(current,candidate.actors,candidate);
-   try{guardResetIdentity(next,candidate);chosen=candidate;break}catch{}}
-  if(!chosen){if(section.data.source.through===null&&!cross){chosen=clone(section.data);if(current.actorNameEdits?.length){C.Guard.validateManual(chosen,turns);alignBackupNames(current,chosen.actors,chosen);}if(chosen.experiences.length||chosen.current.length||chosen.quotes.length)fail('미구축 기억 형식 오류');}else fail('현재 원문과 일치하는 유효한 기억 또는 체크포인트가 없습니다.');}
+ if(parts.includes('memory')){const section=b.memory;if(!section?.data)fail('기억 데이터가 없습니다.');const candidates=[section.data,...(section.checkpoints||[]),...(b.legacyCheckpoints||[])].filter(m=>m?.source?.through!=null).sort((a,b)=>b.source.through-a.source.through);let chosen=null;for(const m of candidates){const through=m.source.through;if(!prefixMatches(b.proof,proof,through))continue;const expected=await source(turns.filter(t=>t.n<=through),next.id);if(m.source.digest!==expected.digest||m.source.from!==expected.from)continue;const candidate=clone(m);candidate.source=expected;try{validateMemory(candidate,turns,expected);guardResetIdentity(next,candidate);chosen=candidate;break}catch{}}
+  if(!chosen){if(section.data.source.through===null&&!cross){chosen=clone(section.data);if(chosen.experiences.length||chosen.current.length||chosen.quotes.length)fail('미구축 기억 형식 오류');}else fail('현재 원문과 일치하는 유효한 기억 또는 체크포인트가 없습니다.');}
   const priorActors=next.memory.actors;for(const a of chosen.actors){const old=priorActors.find(x=>x.id===a.id);if(old&&identityKey(old)!==identityKey(a))fail('기존 인물 ID가 다른 인물을 가리킵니다. 자동 복원을 중단했습니다.');}
   for(const r of allRooms(next))if(!r.identityArchive&&r.members.some(id=>!chosen.actors.some(a=>a.id===id)))r.identityArchive=r.members.map(id=>identitySnapshot(next,r,id));
   C.Guard.protectImport(current.memory,chosen,next.turns,{cross});if(chosen.source.through!==null)validateMemory(chosen,next.turns,await source(next.turns.filter(t=>t.n<=chosen.source.through),next.id));next.memory=chosen;next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.history=[];next.checkpoints=[];next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};next.scopeEpoch=(next.scopeEpoch||0)+1;next.actorOverrides=Object.fromEntries(Object.entries(next.actorOverrides).filter(([id])=>chosen.actors.some(a=>a.id===id)));next.avatars=Object.fromEntries(Object.entries(next.avatars).filter(([id])=>chosen.actors.some(a=>a.id===id)));reconnectArchivedRooms(next);rememberCheckpoint(next,chosen);if(chosen.source.through!==section.data.source.through)warnings.push('일치하는 이전 체크포인트까지만 복원됩니다.');
  }else if(next.memory.source.through!==null&&next.invalidFrom===null){const expected=await source(turns.filter(t=>t.n<=next.memory.source.through),next.id);validateMemory(next.memory,turns,expected);}
  if(parts.includes('conversations')){const c=b.conversations;if(!c||!Array.isArray(c.rooms)||!Array.isArray(c.trash)||!Array.isArray(c.identities)||!c.messagePhotos||!c.actorOverrides||!c.avatars)fail('대화 백업 구조 오류');if(Object.hasOwn(c,'injectionFormat')){if(!C.validInjectionFormat(c.injectionFormat))fail('백업 대화 주입 형식 오류');if(!cross)next.settings.injectionFormat=clone(c.injectionFormat);}
   if(Object.hasOwn(c,'translation')){if(typeof c.translation!=='boolean')fail('백업 번역 표시 형식 오류');if(!cross)next.settings.translation=c.translation;}
-  const restored=clone(c),incoming=allRooms(restored,true);
-  if(!cross&&current.actorNameEdits?.length)alignBackupNames(current,restored.identities);
-  for(const r of incoming){if(!r.identityArchive&&r.members.some(id=>{const a=restored.identities.find(x=>x.id===id),now=next.memory.actors.find(x=>x.id===id);return !a||!now||identityKey(a)!==identityKey(now)})){r.identityArchive=r.members.map(id=>{const a=restored.identities.find(x=>x.id===id);if(!a)fail('백업 인물 정보 누락');return{...a,displayName:restored.actorOverrides[id]?.name||a.name,...(restored.avatars[id]?{avatar:restored.avatars[id]}:{})};});}}
+  const restored=clone(c),incoming=allRooms(restored,true);for(const r of incoming){if(!r.identityArchive&&r.members.some(id=>{const a=restored.identities.find(x=>x.id===id),now=next.memory.actors.find(x=>x.id===id);return !a||!now||identityKey(a)!==identityKey(now)})){r.identityArchive=r.members.map(id=>{const a=restored.identities.find(x=>x.id===id);if(!a)fail('백업 인물 정보 누락');return{...a,displayName:restored.actorOverrides[id]?.name||a.name,...(restored.avatars[id]?{avatar:restored.avatars[id]}:{})};});}}
   if(cross){const present=new Map(allRooms(next).map(r=>[r.id,r]));for(const r of incoming)if(present.has(r.id)&&JSON.stringify(present.get(r.id))!==JSON.stringify(r))fail('같은 대화방 ID의 다른 기록이 있습니다. 기존 데이터를 덮어쓰지 않았습니다.');next.rooms.push(...restored.rooms.filter(r=>!present.has(r.id)));next.trash.push(...restored.trash.filter(x=>!present.has(x.room.id)));}else{next.rooms=restored.rooms;next.trash=restored.trash;next.messagePhotos={};}
   for(const [id,uri] of Object.entries(restored.messagePhotos)){if(next.messagePhotos[id]&&next.messagePhotos[id]!==uri&&cross)fail('첨부 사진 ID 충돌');next.messagePhotos[id]=uri;}
   for(const a of restored.identities){const now=next.memory.actors.find(x=>x.id===a.id);if(!now||identityKey(a)!==identityKey(now))continue;if(restored.avatars[a.id]&&(!cross||!next.avatars[a.id]))next.avatars[a.id]=restored.avatars[a.id];if(restored.actorOverrides[a.id]&&(!cross||!next.actorOverrides[a.id])){const o=restored.actorOverrides[a.id];if(C.Guard.hasManual(next.memory)&&Object.keys(o).some(k=>k!=='name'&&!C.Guard.eq(o[k],now[k])))C.Guard.fail('protected_edit_conflict','보호된 기억과 대화 백업의 기존 인물 설정이 충돌합니다.');next.actorOverrides[a.id]=C.Guard.hasManual(next.memory)?(o.name?{name:o.name}:{}):o;}}reconnectArchivedRooms(next);
@@ -1842,7 +1804,7 @@ function roomTranscript(w,r){
  return heading.join('\n');
 }
 function colorTokens(hex,dark=false){if(!/^#[0-9a-fA-F]{6}$/.test(hex))fail('HEX는 #RRGGBB 형식입니다.');const lum=h=>{let a=h.slice(1).match(/../g).map(n=>parseInt(n,16)/255).map(n=>n<=.04045?n/12.92:((n+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]},contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05),ink=contrast(hex,'#ffffff')>=contrast(hex,'#111111')?'#ffffff':'#111111',bg=dark?'#14171d':'#ffffff';let link=hex,step=0;while(contrast(link,bg)<4.5&&step++<100){link='#'+link.slice(1).match(/../g).map(n=>Math.round(parseInt(n,16)*.9+(dark?255:0)*.1).toString(16).padStart(2,'0')).join('')}return{accent:hex,ink,link,contrast:contrast(hex,ink),linkContrast:contrast(link,bg)}}
-Object.assign(C,{V2:{GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,sceneClock,sceneClockFromSource,sceneClockNeedsRecovery,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,normalizeRoomReferences,cloneWorld,resetMemory,rememberActorRename,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
+Object.assign(C,{V2:{GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,sceneClock,sceneClockFromSource,sceneClockNeedsRecovery,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,normalizeRoomReferences,cloneWorld,resetMemory,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
 if(typeof module!=='undefined'){module.exports=C.V2;require('./memory-evolution.js');require('./memory-guard.js');}
 })(RPMContext);
 
@@ -4900,15 +4862,6 @@ function apply(m,w,op){
  const write=(t,value,lock)=>{const before=read(m,t);if(!eq(before,value))G.edit(m,t,value,w.turns,{locked:lock??locked(m,t)});else if(lock!==undefined&&locked(m,t)!==lock)G.setLock(m,t,lock,w.turns);};
  if(op.kind==='actor'){
   const a=m.actors.find(a=>a.id===op.id);if(!a)throw Error('인물을 찾을 수 없습니다.');
-  if(Object.hasOwn(op,'name')){
-   const name=typeof op.name==='string'?op.name.trim():'';
-   if(!name)throw Error('정식 인물명을 입력해 주세요.');
-   const target={collection:'actors',id:a.id,field:'name'};
-   // The old name is for local backup matching only, never for the AI correction list.
-   if(name!==a.name)G.edit(m,target,name,w.turns,{locked:op.locks?.name??true,recordRemoval:false});
-   else if(op.locks?.name!==undefined&&locked(m,target)!==op.locks.name&&
-    (locked(m,target)||w.actorNameEdits?.some(row=>row.id===a.id)))G.setLock(m,target,op.locks.name,w.turns);
-  }
   for(const f of actorFields)if(Object.hasOwn(op,f))write({collection:'actors',id:a.id,field:f},op[f],op.locks?.[f]);
   if(op.aliases){const values=[...new Set(op.aliases)];for(const k of new Set([...a.aliases,...values]))if(a.aliases.includes(k)!==values.includes(k))write({collection:'actors',id:a.id,field:'alias',key:k},values.includes(k));}
   if(op.language)for(const k of ['original','translation','format'])if(Object.hasOwn(op.language,k))write({collection:'actors',id:a.id,field:'language.'+k},op.language[k]);
@@ -4941,11 +4894,6 @@ async function prepare(w,s,ops,{displayName,actorId}={}){
  if(displayName!==undefined){if(!displayName.trim()||!w.memory.actors.some(a=>a.id===actorId))throw Error('표시 이름과 인물을 확인하세요.');if(displayName.trim()!==(w.actorOverrides[actorId]?.name||w.memory.actors.find(a=>a.id===actorId).name))next.actorOverrides[actorId]={...(next.actorOverrides[actorId]||{}),name:displayName.trim()};}
  try{G.validateManual(next.memory,w.turns);if(next.memory.source.through!==null)V.validateMemory(next.memory,w.turns,await V.source(w.turns.filter(t=>t.n<=next.memory.source.through),w.id));V.retention(w.memory,next.memory);}catch(e){if(e.code==='protected_edit_conflict')e.message+=' 기존 잠금·정정의 근거와 충돌해 저장하지 않았습니다. 본문과 인지 보호를 확인하거나 취소하세요.';throw e;}
  assertCurrent(w,s);if(eq(next.memory,w.memory)&&eq(next.actorOverrides,w.actorOverrides))return null;
- for(const op of ops)if(op.kind==='actor'&&Object.hasOwn(op,'name')){
-  const before=w.memory.actors.find(a=>a.id===op.id),after=next.memory.actors.find(a=>a.id===op.id);
-  if(before.name===after.name)continue;
-  V.rememberActorRename(next,before,after);
- }
  next.history.push({memory:clone(w.memory),reason:'수동 인물·기억 수정',sourceHash:w.sourceHash,editEpoch:w.memoryEditEpoch||0});next.memoryEditEpoch=(w.memoryEditEpoch||0)+1;next.scopeEpoch=(w.scopeEpoch||0)+1;V.rememberCheckpoint(next,next.memory);return next;
 }
 async function commit({world,stamp:s,ops,storage,service,isCurrent=()=>true,...prefs}){
@@ -6059,7 +6007,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const a=m.actors.find(a=>a.id===d.owner),row=d.kind==='relation'?a?.relations?.find(r=>r.targetId===d.key):d.kind==='form'?a?.addressForms?.find(r=>C.Guard.eq(ME.formKey(r),d.key)):d.kind==='quote'?m.quotes[d.index]:['experiences','current'].includes(d.kind)?m[d.kind].find(r=>r.id===d.id):null;
   if(!row)throw Error('현재 기억에서 항목을 찾을 수 없습니다.');return{...d,row};
  }
- const actorFieldLabels={name:'정식 인물명',profile:'프로필 · 성격',character:'캐릭터성 (기존 기억)',speech:'말투',aliases:'식별용 별칭',language:'언어',display:'메신저용 애칭'};
+ const actorFieldLabels={profile:'프로필 · 성격',character:'캐릭터성 (기존 기억)',speech:'말투',aliases:'식별용 별칭',language:'언어',display:'메신저용 애칭'};
  function actorTextFields(a,m){const legacy=Object.hasOwn(a,'character')||[...C.Guard.manual(m).locks,...C.Guard.manual(m).removed].some(x=>x.target.collection==='actors'&&x.target.id===a.id&&x.target.field==='character');return legacy?['profile','character','speech']:['profile','speech'];}
  function languageLabel(value){const v=String(value||'').trim(),key=v.toLowerCase();if(!v)return '';if(C.koreanLanguage(v))return '한국어';const common={en:'영어',eng:'영어',english:'영어',ja:'일본어',jpn:'일본어',japanese:'일본어',zh:'중국어',chinese:'중국어'};if(common[key])return common[key];if(/^[a-z]{2,3}(?:-[a-z]{2,4})?$/i.test(v))try{return new Intl.DisplayNames(['ko'],{type:'language',fallback:'none'}).of(v)||v}catch{}return v;}
  function languageDescription(language){return (languageLabel(language.original)||'미확인')+(language.translation?' → '+languageLabel(language.translation):' · 번역 없음 / 미확인');}
@@ -6074,8 +6022,8 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  function actorFieldText(a,f){return f==='language'?languageDescription(a.language):f==='aliases'?a.aliases.join(', '):a[f]||'';}
  function basicDetail(f){const a=V.canonicalActor(w.memory.actors.find(a=>a.id===hubId),w.actorOverrides[hubId]||{},w.memory);if(!Object.hasOwn(actorFieldLabels,f)||f==='display')throw Error('기본 정보 항목을 확인하세요.');showSheet(actorFieldLabels[f],`<div class="stack">${para(actorFieldLabels[f],actorFieldText(a,f))}</div>`,button('수정하기','edit-actor-field',f,'primary',busy()||readBusy),'actor-basic-detail');}
- function editActorField(f){const id=hubId,a=w.memory.actors.find(x=>x.id===id),m=V.clone(w.memory);if(!a||!Object.hasOwn(actorFieldLabels,f))throw Error('편집할 인물을 확인하세요.');C.Guard.legacyOverrides(w,m);const effective=m.actors.find(a=>a.id===id);beginEdit('actor-field',{id,field:f,language:effective.language,itemKey:editorItem(f,id)});let content=f==='name'?`<label>정식 인물명${field('actor-official-name',a.name)}</label><p class="muted">AI가 인식하는 인물의 이름을 변경합니다. 기존 대화와 RP 원문은 변경되지 않습니다.</p>${lockInput('actor-lock-name',ME.locked(m,{collection:'actors',id,field:f})||!w.actorNameEdits?.some(x=>x.id===id),'기억 갱신 시 수정한 이름 유지')}`:f==='display'?`<label>메신저용 애칭${field('actor-name',w.actorOverrides[id]?.name||a.name)}</label><p class="muted">정식 인물명과 RP에서 부르는 호칭은 변경하지 않습니다.</p>`:f==='language'?languageInputs(effective):f==='aliases'?`<label>식별용 별칭 (쉼표로 구분)${field('actor-aliases',effective.aliases.join(', '))}</label>`:`<label>${actorFieldLabels[f]}${area('actor-'+f,effective[f]||'')}</label>${lockInput('actor-lock-'+f,ME.locked(m,{collection:'actors',id,field:f}))}`;showPage(actorFieldLabels[f],`<div class="stack editor-fields">${content}</div>`,editFooter('save-actor-field',id),'actor-field');}
- async function saveActorField(id){const d=editDraft;if(d?.kind!=='actor-field'||d.id!==id)throw Error('인물 편집을 다시 열어 주세요.');const f=d.field,op={kind:'actor',id};if(f==='display'){await commitEditor([],{actorId:id,displayName:$('#actor-name').value});return;}if(f==='name'){op.name=$('#actor-official-name').value.trim();op.locks={name:$('#actor-lock-name').checked};}else if(f==='language')op.language=readLanguage();else if(f==='aliases')op.aliases=$('#actor-aliases').value.split(',').map(x=>x.trim()).filter(Boolean);else{op[f]=$('#actor-'+f).value;op.locks={[f]:$('#actor-lock-'+f).checked};}await commitEditor([op]);}
+ function editActorField(f){const id=hubId,a=w.memory.actors.find(x=>x.id===id),m=V.clone(w.memory);if(!a||!Object.hasOwn(actorFieldLabels,f))throw Error('편집할 인물을 확인하세요.');C.Guard.legacyOverrides(w,m);const effective=m.actors.find(a=>a.id===id);beginEdit('actor-field',{id,field:f,language:effective.language,itemKey:editorItem(f,id)});let content=f==='display'?`<label>메신저용 애칭${field('actor-name',w.actorOverrides[id]?.name||a.name)}</label><p class="muted">정식 인물명과 RP에서 부르는 호칭은 변경하지 않습니다.</p>`:f==='language'?languageInputs(effective):f==='aliases'?`<label>식별용 별칭 (쉼표로 구분)${field('actor-aliases',effective.aliases.join(', '))}</label>`:`<label>${actorFieldLabels[f]}${area('actor-'+f,effective[f]||'')}</label>${lockInput('actor-lock-'+f,ME.locked(m,{collection:'actors',id,field:f}))}`;showPage(actorFieldLabels[f],`<div class="stack editor-fields">${content}</div>`,editFooter('save-actor-field',id),'actor-field');}
+ async function saveActorField(id){const d=editDraft;if(d?.kind!=='actor-field'||d.id!==id)throw Error('인물 편집을 다시 열어 주세요.');const f=d.field,op={kind:'actor',id};if(f==='display'){await commitEditor([],{actorId:id,displayName:$('#actor-name').value});return;}if(f==='language')op.language=readLanguage();else if(f==='aliases')op.aliases=$('#actor-aliases').value.split(',').map(x=>x.trim()).filter(Boolean);else{op[f]=$('#actor-'+f).value;op.locks={[f]:$('#actor-lock-'+f).checked};}await commitEditor([op]);}
  function actorsSheet(){
   showPage('인물과 프로필',`<div class="stack"><label class="searchbox">${svg('search')}${field('hub-actor-search',actorSearches.get(w.id)||'','이름 · 애칭 · 식별용 별칭 검색')}</label>
     <div class="settings-group" id="hub-actor-list"></div></div>`,'','actors');
@@ -6111,7 +6059,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(tab==='basic'){
    toolbar.innerHTML='';selects.refresh(overlay);
    const effective=V.canonicalActor(a,w.actorOverrides[a.id]||{},m);
-   body.innerHTML=`<div class="settings-group">${['name',...actorTextFields(effective,m),'aliases','language'].map(f=>`<article class="editor-list-item" data-editor-item="${escape(editorItem(f,a.id))}">
+   body.innerHTML=`<div class="settings-group">${[...actorTextFields(effective,m),'aliases','language'].map(f=>`<article class="editor-list-item" data-editor-item="${escape(editorItem(f,a.id))}">
      <div class="grow"><h3>${actorFieldLabels[f]}</h3><p class="editor-summary muted">${escape(actorFieldText(effective,f)||'기록 없음')}</p></div>
      ${addControls(button('보기','actor-basic-detail',f,'editor-view'),'edit-actor-field',f)}</article>`).join('')}</div>`;
    return;
