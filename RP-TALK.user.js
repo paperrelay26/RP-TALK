@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.58
+// @version      0.2.59
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.58";
+const RPMBuildVersion="0.2.59";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2280,7 +2280,13 @@ class Storage{
   base.rev=j.rev;return{world:base,journal:j,held};
  }throw Error('다른 버전 또는 탭의 저장 기록이 충돌했습니다. 기존 기록은 유지됩니다.');}
  async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;return this.rawGet(key)}
- async prepareSend(w){return this.lock('world:'+w.id,async()=>{const {world,journal}=await this.readWorld(w.id);if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');if(!journal||journal.folding)await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});})}
+ async prepareSend(w){return this.lock('world:'+w.id,async()=>{
+  const {world,journal}=await this.readWorld(w.id);
+  if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash){
+   throw Object.assign(Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.'),{code:'send_journal_world_changed'});
+  }
+  if(!journal||journal.folding)await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});
+ })}
  async snapshotWorld(id,sent=null,signal){return this.lock('world:'+id,async()=>{
   if(sent?.world.id===id){
    const journal=await C.abortable(this.rawGet(this.journalKey(id)),signal);
@@ -5524,8 +5530,40 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true})}catch(e){if(sameWorld())readError=e.message||String(e);throw e}finally{service.diagnostics?.sourceRead(target.id,performance.now()-readAt);readBusy=false;readProgress='';readJob=null;readJobWorldId=null;refreshVisibleControls();updateReadUI();if(sheetKind==='connection'&&!busy())loadModels().catch(report)}})();readJob=job;return job;
  }
  async function refreshTitle(force=false){const target=w,current=platform.current?.();if(!target||current?.worldId!==target.id||!platform.roomTitle||titleBusy||document.visibilityState==='hidden')return;const prev=titleAttempts.get(target.id),hint=document.title;if(!force&&prev&&prev.hint===hint&&Date.now()-prev.at<30000)return;titleAttempts.set(target.id,{at:Date.now(),hint});titleBusy=true;try{const title=await platform.roomTitle(target.id);if(title&&w===target&&platform.current?.()?.worldId===target.id&&await storage.renameWorld(target,title)){const label=$('.world-label');if(label)label.textContent=title+' ⌄';if(open&&screen==='settings'&&sheetKind==='')render();}}catch{/* Title lookup failure must not block launcher, source retrieval or AI. */}finally{titleBusy=false}}
- async function followRoute(){const current=platform.current?.();if(!current||routeBusy||roomMutation)return;if(current.worldId===w?.id){if(!busy()&&!readBusy)void refreshTitle();return}routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;try{if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}const existing=await storage.get('world:'+current.worldId);if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));await loadWorld(current.worldId);void refreshTitle(true);if(open)await refreshFromCrack(true)}catch(e){report(e)}finally{routeBusy=false}}
- async function loadWorld(id){if(sendPreview&&w?.id!==id)sendPreview.departed=true;closeSheet(true);selection=null;roomSelection=null;rid='';screen='list';query='';w=await storage.get('world:'+id);if(!w)throw Error('RP를 찾을 수 없습니다.');V.normalizeCommunication(w);tab='modern';letterWriting.clear();if(w.settings.contextTokens===32000&&!w.settings.contextLimitSource&&!w.settings.model){w.settings.contextTokens=128000;w.settings.contextLimitSource='default';await storage.save(w)}const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);if(generation&&platform.current?.()?.worldId===id)void generation.prime(id);if(storage.prepareSend)await storage.prepareSend(w);await storage.set('active-world',id);render()}
+ async function followRoute(startup=null){
+  const current=platform.current?.();if(!current||routeBusy||roomMutation)return;
+  if(current.worldId===w?.id){if(!busy()&&!readBusy)void refreshTitle();return}
+  routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
+  try{
+   if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}
+   // Reuse the startup read only for the RP that is still active.
+   const seed=startup?.seed;
+   const existing=seed?.id===current.worldId?seed:await storage.get('world:'+current.worldId);
+   if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));
+   await loadWorld(current.worldId,startup?existing:null);
+   void refreshTitle(true);if(open)await refreshFromCrack(true)
+  }catch(e){report(e)}finally{routeBusy=false}
+ }
+ async function loadWorld(id,startupWorld=null,primeGeneration=true){
+  if(sendPreview&&w?.id!==id)sendPreview.departed=true;
+  closeSheet(true);selection=null;roomSelection=null;rid='';screen='list';query='';
+  w=startupWorld??await storage.get('world:'+id);if(!w)throw Error('RP를 찾을 수 없습니다.');
+  V.normalizeCommunication(w);tab='modern';letterWriting.clear();
+  if(w.settings.contextTokens===32000&&!w.settings.contextLimitSource&&!w.settings.model){
+   if(startupWorld)return loadWorld(id);
+   w.settings.contextTokens=128000;w.settings.contextLimitSource='default';await storage.save(w)
+  }
+  const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;
+  sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);
+  if(primeGeneration&&generation&&platform.current?.()?.worldId===id)void generation.prime(id);
+  if(storage.prepareSend){
+   try{await storage.prepareSend(w)}catch(e){
+    if(startupWorld&&e?.code==='send_journal_world_changed'&&platform.current?.()?.worldId===id)return loadWorld(id,null,false);
+    throw e;
+   }
+  }
+  await storage.set('active-world',id);render()
+ }
  async function saveShared(keys){const target=w;sharedPrefs=await storage.savePreferences(target.settings,keys);if(w===target)C.Storage.applyPreferences(w,sharedPrefs)}
 
  function capture(){if(!w)return;cancelSentScroll();if(screen==='chat'&&room())finishReveal(revealKey(room()),false);const s=$('.view-scroll');if(s)scrollPositions.set(w.id+':'+screen+':'+rid,s.scrollTop);if(screen==='chat'&&room()){room().draft=composeDraft(room());clearTimeout(draftTimer);saveView(true).catch(report)}}
@@ -7142,7 +7180,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    startupStep('대화방 불러오기');V.normalizeCommunication(seed);
    startupStep('공통 설정 읽기');sharedPrefs=await storage.preferences(seed)
   }
-  startupStep('화면 시작');await followRoute();}else{if(!worlds.length){const first=V.makeWorld('파일 시험 RP');await storage.add(first);worlds=[{id:first.id,name:first.name}]}await loadWorld(worlds.some(x=>x.id===active)?active:worlds[0].id)}if(platform.kind==='crack'){if(!externalLauncher)await followRoute();routeTimer=setInterval(()=>followRoute(),800);autoTimer=setInterval(()=>autoTick(),30000)}memoryTimer=setInterval(()=>{if(open){if(service.memoryState(w?.id)?.active)paintMemoryProgress();paintGenerationNotice();}},1000);
+  startupStep('화면 시작');await followRoute({seed});}else{if(!worlds.length){const first=V.makeWorld('파일 시험 RP');await storage.add(first);worlds=[{id:first.id,name:first.name}]}await loadWorld(worlds.some(x=>x.id===active)?active:worlds[0].id)}if(platform.kind==='crack'){if(!externalLauncher)await followRoute();routeTimer=setInterval(()=>followRoute(),800);autoTimer=setInterval(()=>autoTick(),30000)}memoryTimer=setInterval(()=>{if(open){if(service.memoryState(w?.id)?.active)paintMemoryProgress();paintGenerationNotice();}},1000);
  if(local)await dispatch('open');
  return{open:()=>dispatch('open').catch(report),close:()=>dispatch('hide'),isOpen:()=>open,memoryStatus:()=>service.memoryState(w?.id),launcherTheme:()=>V.colorTokens(appearance.accent,host.dataset.theme==='dark'),dispose:()=>{disposed=true;selects.dispose();unsubscribeGeneration?.();clearTimeout(generationResumeTimer);generation?.dispose();cancelSentScroll();for(const key of revelations.keys())finishReveal(key,false);clearInterval(routeTimer);clearInterval(autoTimer);clearInterval(memoryTimer);clearTimeout(draftTimer);cancelAnimationFrame(viewportFrame);open=false;window.removeEventListener('pagehide',flushDraft);document.removeEventListener('visibilitychange',flushWhenHidden);clearTimeout(toastTimer);clearPress();window.visualViewport?.removeEventListener('resize',viewport);window.visualViewport?.removeEventListener('scroll',viewport);window.removeEventListener('resize',viewport);root.innerHTML=''}};
 }
