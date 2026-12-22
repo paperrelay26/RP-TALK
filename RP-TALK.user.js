@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.59
+// @version      0.2.59.1
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.59";
+const RPMBuildVersion="0.2.59.1";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -637,6 +637,15 @@ function normalizeRoomReferences(w,hold=null){
 }
 // Clean only local data, never a backup being checked for import.
 function cloneWorld(w){return clone(normalizeRoomReferences({...w}));}
+function cloneForSourceUpdate(w,replacesCache){
+ const snapshots=w.snapshots||[];
+ // Parsed turns and, on platform reads, the cache will be replaced. Historical
+ // bodies are immutable strings, so only the snapshot metadata needs cloning.
+ const metadata=snapshots.map(s=>typeof s?.raw==='string'?{...s,raw:''}:s);
+ const next=cloneWorld({...w,turns:[],snapshots:metadata,...(replacesCache?{platformCache:[]}:{})});
+ for(const [i,s] of snapshots.entries())if(typeof s?.raw==='string')next.snapshots[i].raw=s.raw;
+ return next;
+}
 function allRooms(w,fromBackup=false){
  const rooms=[];
  const add=r=>{
@@ -796,7 +805,7 @@ function reconcile(w,parsed){
   }
  }
  const changed=diff!==null&&old.some(t=>t.n>=diff);
- const appendCanon=changed&&w.invalidFrom===null&&(canonAppendOnly(old,next)||completedUsers(w,parsed,previous,current));const x=cloneWorld(w);x.turns=next;x.sourceHash=parsed.hash;if(parsed.cache){x.platformCache=parsed.cache;if(parsed.pendingReroll)x.pendingReroll=parsed.pendingReroll;else delete x.pendingReroll;}else delete x.pendingReroll;
+ const appendCanon=changed&&w.invalidFrom===null&&(canonAppendOnly(old,next)||completedUsers(w,parsed,previous,current));const x=cloneForSourceUpdate(w,!!parsed.cache);x.turns=next;x.sourceHash=parsed.hash;if(parsed.cache){x.platformCache=parsed.cache;if(parsed.pendingReroll)x.pendingReroll=parsed.pendingReroll;else delete x.pendingReroll;}else delete x.pendingReroll;
  if(parsed.pendingSource)x.pendingSource=parsed.pendingSource;else delete x.pendingSource;
  // Preserve the last confirmed clock before a source edit removes its header. No extra write.
  if(changed&&w.memory.source.through!=null&&diff<=w.memory.source.through&&clockBoundary(w)>w.memory.source.through){x.confirmedSceneClock={digest:w.memory.source.digest,through:w.memory.source.through,value:sceneClock(w)};}
@@ -2705,7 +2714,14 @@ class GenerationWatch{
   if(this.sockets.has(socket))return this.sockets.get(socket).id;
   const id=++this.socketSequence;
   const onmessage=e=>{try{this.incoming(socket,e.data);}catch{this.record('observer-error',{socket:id});}};
-  const onclose=()=>{for(const [worldId,r] of this.requests)if(r.socket===socket){r.status='uncertain';r.reason='connection-closed';this.clearTimer(r.timer);this.emit(worldId,'uncertain');}};
+  const onclose=()=>{
+   socket.removeEventListener('message',onmessage);
+   socket.removeEventListener('close',onclose);
+   this.sockets.delete(socket);
+   for(const [worldId,r] of this.requests)if(r.socket===socket){
+    r.socket=null;r.status='uncertain';r.reason='connection-closed';this.clearTimer(r.timer);this.emit(worldId,'uncertain');
+   }
+  };
   socket.addEventListener('message',onmessage);socket.addEventListener('close',onclose);this.sockets.set(socket,{id,onmessage,onclose});return id;
  }
  install(WebSocketClass){
@@ -2734,7 +2750,7 @@ class GenerationWatch{
  outgoing(socket,data){
   const p=packet(data);if(p?.type!=='2'||!['send','reroll'].includes(p.values[0]))return null;
   const payload=p.values[1],chatId=payload?.chatId;if(typeof chatId!=='string'||!chatId)return null;
-  const worldId='crack:'+chatId;if(this.currentWorld()!==worldId)return null;
+  const worldId='crack:'+chatId;if(this.currentWorld()!==worldId||socket.readyState>=2)return null;
   const socketId=this.attach(socket),previous=this.requests.get(worldId),kind=p.values[0];
   if(previous)this.clearTimer(previous.timer);
   const baseline=previous?.baseline||this.snapshots.get(worldId)||null;
@@ -2886,7 +2902,7 @@ class GenerationWatch{
  }
  remove(worldId,token,reason){const r=this.requests.get(worldId);if(!r||r.token!==token)return false;this.clearTimer(r.timer);this.requests.delete(worldId);this.record('released',{worldId,token,reason});this.emit(worldId,reason);return true;}
  release(worldId,token){return this.remove(worldId,token,'manual');}
- dispose(){this.disposed=true;try{this.uninstall?.();}catch{}for(const r of this.requests.values())this.clearTimer(r.timer);for(const [socket,h] of this.sockets){socket.removeEventListener('message',h.onmessage);socket.removeEventListener('close',h.onclose);}this.listeners.clear();this.sockets.clear();this.requests.clear();}
+ dispose(){this.disposed=true;try{this.uninstall?.();}catch{}for(const r of this.requests.values())this.clearTimer(r.timer);for(const [socket,h] of this.sockets){socket.removeEventListener('message',h.onmessage);socket.removeEventListener('close',h.onclose);}this.listeners.clear();this.sockets.clear();this.requests.clear();this.snapshots.clear();}
 }
 C.GenerationWatch=GenerationWatch;
 if(typeof module!=='undefined')module.exports={GenerationWatch,packet,snapshot};
@@ -5562,7 +5578,9 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     throw e;
    }
   }
-  await storage.set('active-world',id);render()
+  await storage.set('active-world',id);
+  // The launcher can finish initialization before its first panel render.
+  if(open||!externalLauncher||main.firstElementChild)render();
  }
  async function saveShared(keys){const target=w;sharedPrefs=await storage.savePreferences(target.settings,keys);if(w===target)C.Storage.applyPreferences(w,sharedPrefs)}
 
