@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.2.59.1
+// @version      0.3.0
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAACxLAAAsSwGlPZapAAAGlElEQVR4nNVbe2wURRjfEvEvUTHE/wX/4h8lN1ssElFijCFGeQtGJWlM4820lEcxPijlIRhBJFFJlIhggOILFaGCUZ6CCOVpKYjKo9DO7PVKe732rr1r7z7zbW1te+3tzuzd7fWXfMnldmd2fzPfN/M9ZjUtzch7VdzvoXwmobxMp3ynTsUZQvk1wkSjzngUBX/jf+Y1xssJ48sI4zOwrTYUQbxc15l4X2e8Smc8rjMBaoJteRWhYr3OONGyGblFDXcTxksIE5fUCScXQkU1PmNCvn+Eli14ZOHN+3QqVnSpdHqIJwxE17OWT/TWjHSROuTkevnLOhX1mSI+gEbcJswo1spgWEapj6O+B3XGj7tFPEGoOOYp8o3JCHmd1U3TqWhynXSCWfAgYWJO+piXwTCdig1uE7VhFutTbhJjyy7eifuz2+TsDwLf4SmA4SkjrzNR4TYpBZPYm4JBgBzCxOduk3EwCOWOzEEfAjZvKVSsUyKfWyhmuf7yKRIPNeZKkfcU+cbojAfcfvHUCQ8QrzHaJn3ISaeTM3GBAZOX+AYUvJau5xIqjiI3S/o6M15J1UMnLTagdGsA9pwIw9+1HRCJxsEKeA/e+8OJMCzd0gSTFqVyUPg868CGCb/TB00tq4dvj4WgLWJN2ArhSBx2/RqC55bVO9cCxn0PFV+/d9ABIEysdPKAR4sN+Gx/K0Q7nRPvj0hHHD79sQUmzHemEZhsSRLPC+WQFmfo8s0opBuXaqLwbGm9owhywHwCYbxEtdO5q/3gD8QgU6gPxGDOar+TtWDRAIsfr1K194bmzJHvBg44PltRC6oHyuGBtM0vMODKrfSr/WD4p65DeeskRbXjes0+JjDlOyk/2ApuY8eBVucuMmH8oordxzKv+QnojAHMXiW/HhAmzpnkMfeukrr++UwbZAv2V7apLIRxT0HdKA2LFrKNp7zpy4rZ760FT7/hk9cCL5+O9r9ctuGGXUHINqz7qllhHeClmlmukmx4vLodsg1H/2hXWQe2o/t7WrZhoNWe/qOZxJN4xbF4lwwGbGvX1BpbYgrrgDiFJnBDptGTr/lsvdAH3wXhsYUGTC7xwZeHQwnXN+9rMaNFFIwf+mPnoZDZFvv48Ht7JochtZQGUH5NQ99YptGslX7LFzl4ru+qnFso+sQJlVciCf2e/ivSc/1yTdRs0/v64QvWu8705dKeoR/zfhGZRi+ssR6Aj/e2JLTD+D6Z84L/dWP3b+GE65/sbbF8Lr6b1ABQ0S49AOh/W+Hkn31nOG++gBtGR8/1izeiML7XDONvjPK6cV10mG1694Fak3INoKJd2gSeKDHADr4+EoKZK/0wd43fNIn+qPg9bHpwKBUn/9eObhw412a2xT6+OZq4hgyExxdLxwV+6UUQxWjshGwDhsiyPIi5CCpsg4fOZ48b3I1fzqq4w+KUplLzW7EtANmGVdsD8gNAxTbNPLwk2RD323YbGd5MATPJ6DPIDwBfihowQ0F14ItD9hamTAAXSRUOOqubphwOY0SYDVqAqfdnliqkxiiPmeGwk3wg5v7dxke7g2qzT8VZxymxTRXW3lk6gc7R+CIV1Ufha3tnhIlKJ5iJcQs36zvhqdcVFr4eDah92HFaHGt4bmWDp7zlqDhS7bgwkjdfpKUEZoXDF9rVtjyrwsiEfP8ImdLY829bR4WpRFNLzHR2+ofJKSuNIfDIq92OlmxqSvrCGN3dDjrPnPLbneZKj4kTZ7Pebfu8VBsME701I+0efR0sMdocikHxxkbzHpytF99pgI27g+aCef5qBG75O82BCYYSBWcZQ2HM72H8n/9eg+MZ7zv73PAUNN6jJQOhIt9OZ1t/SkxjYdZGySnJkBDKX9KsATl49taqsy3/DUAwHIN9p8Iwb22D6wSTkmfiiK0jMnYPSWFREstj6o5IBoWKJolDUl1QqRhlq5gVIBUQ81OVIU6e8nc1Z0dl+ZYhTH6H45PjngIYPiQPS1O+J2UnxieVwR0645vdJmVbqNiWMvL9tsd1rpNLKjzeZfM2tzsV5BbWTc3kF2ISKt+sUzFbywSI1xiNZ2+zhjwTR3ILxQOaG5/NEcZ97n42xwvSqvJWwLO35re+kiU2h8QbMKqzDGwyibHUdxcmGlROnNkXXuWhfCE+S8tmkKLacbhjEMrPY/pZmTDlMTzOhgnMhBzeUIGnoG4U+uJYhUHPjFBRqTN+1TQZLM1TEekyH/O/Sjy3g/di0aInb59G/At6Shmt4uk42gAAAABJRU5ErkJggg==
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.2.59.1";
+const RPMBuildVersion="0.3.0";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -509,7 +509,7 @@ async function ingest(raw,worldId,injections=[]){
   const block=canonical.slice(marks[i].index+marks[i][0].length,marks[i+1]?.index??canonical.length),u=block.match(/^\[USER\]\s*$/m),a=block.match(/^\[CHARACTER\]\s*$/m);
   const pcRaw=u?block.slice(u.index+u[0].length,a.index):'',aiRaw=block.slice(a.index+a[0].length),pc=splitMetadata(pcRaw),ai=splitMetadata(aiRaw,injections);
   const t={...parsed[i],id:`${worldId}:turn:${parsed[i].n}`,pc:pc.body,ai:ai.body,raw:{pc:pcRaw,ai:aiRaw},metadata:[...pc.metadata,...ai.metadata]};
-  t.hash=await hash(JSON.stringify([t.id,t.pc,t.ai,t.date])); turns.push(t);
+  t.hash=''; turns.push(t);
  }
  await attachCanonical(turns,injections);
  return {turns,snapshot:{raw,hash:await hash(raw),prefix:canonical.slice(0,marks[0].index)},hash:await hash(turns.map(x=>x.id+':'+x.hash).join('\n'))};
@@ -746,11 +746,278 @@ async function buildPlan(w,render=null){
  if(C.Guard.hasManual(w.memory)){C.Guard.applyProtected(w.memory,working,w.turns);}
  return {working,through,repair,remaining:blocked?[]:available.filter(t=>t.n>through),restored:invalid&&!repair&&through===last,blocked};
 }
+// A confirmed source belongs to an active memory, not the latest collection.
+// The body is stored once, in the existing snapshot array. The final slot is
+// collection metadata for legacy readers; it is never the confirmed body.
+const confirmedCache=new WeakMap();
+const sameSource=(a,b)=>!!a&&!!b&&a.worldId===b.worldId&&a.from===b.from&&a.through===b.through&&a.digest===b.digest;
+function sourceAdoption(w){
+ const history=w.history||[],adopted=history.filter(h=>['기억 갱신','기억 가져오기'].includes(h.reason)).length;
+ // Legacy restores also adopt memory, but clear history instead of adding a
+ // finalization marker. Ordinary manual edits increment both values below.
+ const importedEpoch=(w.memoryEditEpoch||0)-history.filter(h=>h.reason==='수동 인물·기억 수정').length;
+ return JSON.stringify([w.lastMemoryFinal?.runId??null,adopted,importedEpoch]);
+}
+function confirmedSnapshot(w){return (w.snapshots||[]).find(s=>s?.confirmed?.version===1&&s.confirmed.adoption===sourceAdoption(w)&&sameSource(s.confirmed.source,w.memory?.source))||null;}
+function latestSourceSnapshot(w){return w.snapshots?.at(-1);}
+function installConfirmed(w,snapshot){
+ if(snapshot.confirmed.adoption!==sourceAdoption(w))snapshot={...snapshot,confirmed:{...snapshot.confirmed,adoption:sourceAdoption(w)}};
+ const last=latestSourceSnapshot(w),latest=last?.latest?last:{kind:last?.kind,hash:last?.hash||'',raw:'',latest:true};
+ w.snapshots=[snapshot,latest];return snapshot;
+}
+// `latest` without a body: this is the current source and its text is already in turns/platformCache.
+const marker=s=>({kind:s.kind,hash:s.hash,raw:'',latest:true}),isMarker=s=>!!s?.latest&&!s.raw;
+const bodies=w=>(w.snapshots||[]).filter(s=>s?.raw).length;
+const olderBodies=w=>(w.snapshots||[]).slice(0,-1).some(s=>s?.raw);
+const confirmedLimit=w=>Math.min(w.invalidFrom??Infinity,w.canonPendingFrom??Infinity);
+// Stored flags only: no change reaches the built range, so the current platform source is the confirmed source.
+function currentIsConfirmed(w){
+ const tail=latestSourceSnapshot(w),through=w.memory?.source?.through;
+ return through!=null&&confirmedLimit(w)>through&&tail?.kind==='platform'&&!!w.platformCache?.length&&(isMarker(tail)||tail.raw===JSON.stringify(w.platformCache));
+}
+// Needed only before older bodies are dropped.
+async function currentMatchesMemory(w){
+ const prefix=confirmedPrefix(w.turns,w.memory);
+ return prefix.length>0&&sameSource(await source(prefix,w.id),w.memory.source);
+}
+// Two versions of one RP that differ, at most, in how the same source evidence is stored.
+const sameEvidence=(a,b)=>a.sourceHash===b.sourceHash&&(a.sourceRevision||0)===(b.sourceRevision||0)&&latestSourceSnapshot(a)?.hash===latestSourceSnapshot(b)?.hash&&
+ (a.memory?.source?.through==null||(a.invalidFrom??null)===(b.invalidFrom??null)&&(a.canonPendingFrom??null)===(b.canonPendingFrom??null)&&sameSource(a.memory.source,b.memory?.source)&&sourceAdoption(a)===sourceAdoption(b));
+const sameCopies=(a,b)=>a.snapshots?.length===b.snapshots?.length&&a.snapshots.every((s,i)=>s?.hash===b.snapshots[i]?.hash&&!!s?.raw===!!b.snapshots[i]?.raw);
+// A copy of the RP taken before the cleanup is being saved after it. The compact form is kept only
+// when it holds the evidence of this very memory, or differs just by the redundant tail body.
+function keepsCompacted(w,old){
+ if(!old||old===w||old.snapshots===w.snapshots||bodies(old)>=bodies(w)||!sameEvidence(w,old))return false;
+ if(w.memory?.source?.through==null||confirmedSnapshot(old)||currentIsConfirmed(old))return true;
+ return old.snapshots?.length===w.snapshots.length&&old.snapshots.every((s,i)=>i===w.snapshots.length-1?isMarker(s):s?.hash===w.snapshots[i]?.hash&&!!s?.raw===!!w.snapshots[i]?.raw);
+}
+async function readConfirmed(w,snapshot=confirmedSnapshot(w)){
+ if(!snapshot?.confirmed||!sameSource(snapshot.confirmed.source,w.memory?.source))return null;
+ const hit=confirmedCache.get(snapshot);if(hit)return hit;
+ try{
+  const {layout,injections=[]}=snapshot.confirmed;if(!Array.isArray(layout)||typeof snapshot.raw!=='string'||snapshot.hash!==await hash(snapshot.raw))return null;
+  const rows=snapshot.kind==='platform'?JSON.parse(snapshot.raw):null;
+  const turns=layout.map(({body,...meta})=>{
+   const raw=rows?{pc:body.pc==null?'':C.normalizePlatformMessage(rows[body.pc]).text,ai:body.ai==null?'':C.normalizePlatformMessage(rows[body.ai]).text}:
+    {pc:snapshot.raw.slice(...body.pc),ai:snapshot.raw.slice(...body.ai)};
+   const pc=splitMetadata(raw.pc),ai=splitMetadata(raw.ai,injections,meta.messageIds?.ai||null);
+   return {...meta,pc:pc.body,ai:ai.body,raw,metadata:[...pc.metadata,...ai.metadata]};
+  });
+  await attachCanonical(turns,injections);
+  if(turns.some((t,i)=>t.hash!==layout[i].hash))return null;
+  const sourceTurns=turns.filter(t=>t.n>=w.memory.source.from&&t.n<=w.memory.source.through);
+  if(!sourceTurns.length||!sameSource(await source(sourceTurns,w.id),w.memory.source))return null;
+  confirmedCache.set(snapshot,turns);return turns;
+ }catch{return null;}
+}
+async function packConfirmed(w,turns,storedRows=w.platformCache||[]){
+ if(w.memory?.source?.through==null||!turns.length)return null;
+ const prefix=turns.filter(t=>t.n>=w.memory.source.from&&t.n<=w.memory.source.through);
+ if(!prefix.length||!sameSource(await source(prefix,w.id),w.memory.source))return null;
+ const used=new Set(turns.flatMap(t=>(t.metadata||[]).map(m=>m.recordId||m.raw?.match(/RP-MESSENGER:([a-zA-Z0-9-]+):BEGIN/)?.[1]).filter(Boolean)));
+ const injections=clone((w.injections||[]).filter(r=>used.has(r.id)));
+ const cache=new Map(storedRows.map(row=>{const n=C.normalizePlatformMessage(row);return[n.id,n];}));
+ const platform=turns.every(t=>{const last=cache.get(t.messageIds?.ai||t.messageIds?.pc);return t.messageIds&&last?.turnId===t.turnId&&last?.parentTurnId===t.parentTurnId&&['pc','ai'].every(k=>!t.messageIds[k]||cache.get(t.messageIds[k])?.text===t.raw?.[k]);});
+ const layout=[],rows=[];let raw='';
+ for(const t of turns){
+  const {pc,ai,raw:original,metadata,canonical,canonSpans,...meta}=t,body={};
+  if(platform){for(const k of ['pc','ai']){const row=cache.get(t.messageIds[k]);body[k]=row?rows.length:null;if(row)rows.push(row.raw);}}
+  else{
+   raw+=`===== TURN ${t.n} =====\n${t.date?'[RP 시각] '+t.date+'\n':''}[USER]\n`;
+   body.pc=[raw.length,raw.length+String(original?.pc??pc).length];raw+=String(original?.pc??pc)+'\n[CHARACTER]\n';
+   body.ai=[raw.length,raw.length+String(original?.ai??ai).length];raw+=String(original?.ai??ai)+'\n\n';
+  }
+  layout.push({...clone(meta),body});
+ }
+ if(platform)raw=JSON.stringify(rows);
+ const snapshot={raw,hash:await hash(raw),...(platform?{kind:'platform'}:{}),confirmed:{version:1,key:C.id(),adoption:sourceAdoption(w),source:clone(w.memory.source),clock:sceneClockFromSource(prefix),layout,injections}};
+ // Validate the packed representation before any old body can be removed: decode it the way
+ // readConfirmed does and compare turn by turn, without keeping a second set of turns.
+ try{
+  const stored=platform?JSON.parse(raw):null,norm=x=>String(x).replace(/\r\n?/g,'\n').trim();
+  const text=(body,k)=>stored?body[k]==null?'':C.normalizePlatformMessage(stored[body[k]]).text:raw.slice(...body[k]);
+  const decoded=layout.map(({body,...meta})=>{
+   const original={pc:text(body,'pc'),ai:text(body,'ai')},pc=splitMetadata(original.pc),ai=splitMetadata(original.ai,injections,meta.messageIds?.ai||null);
+   return {...meta,pc:pc.body,ai:ai.body,raw:original,metadata:[...pc.metadata,...ai.metadata]};
+  });
+  await attachCanonical(decoded,injections);
+  if(decoded.some((t,i)=>t.hash!==layout[i].hash||norm(t.raw.pc)!==norm(turns[i].raw?.pc??turns[i].pc)||norm(t.raw.ai)!==norm(turns[i].raw?.ai??turns[i].ai)))return null;
+ }catch{return null;}
+ return snapshot;
+}
+async function captureConfirmed(w,turns=w.turns,{trim=true}={}){
+ if(turns===w.turns&&currentIsConfirmed(w)&&(!olderBodies(w)||await currentMatchesMemory(w))){w.snapshots=[marker(latestSourceSnapshot(w))];return w.snapshots[0];}
+ const selected=trim?turns.filter(t=>t.n>=w.memory.source.from&&t.n<=w.memory.source.through):turns;
+ const packed=await packConfirmed(w,selected);if(packed)installConfirmed(w,packed);return packed;
+}
+// RPs whose evidence body could not be determined. Kept for this run only, never stored.
+const unresolvedEvidence=new Map();
+const evidenceKey=w=>JSON.stringify([w.memory.source,sourceAdoption(w),w.invalidFrom??null,w.canonPendingFrom??null,confirmedLimit(w)>w.memory.source.through?w.sourceHash:null,w.confirmedSceneClock??null,Object.keys(w.builtTurnBeforeAppend||{}).length,(w.injections||[]).map(r=>[r.id,r.state]),(w.snapshots||[]).filter(s=>s?.raw&&!s.latest).map(s=>s.hash)]);
+// `examined` receives, per stored body that could be read, whether it matches the memory digest.
+async function findConfirmed(w,examined=null){
+ if(w.memory?.source?.through==null)return null;
+ const retained=confirmedSnapshot(w);if(retained&&await readConfirmed(w,retained))return retained;
+ const key=evidenceKey(w);if(unresolvedEvidence.get(w.id)===key)return null;
+ const boundary=Math.min(w.invalidFrom??Infinity,w.canonPendingFrom??Infinity),until=w.memory.source.through;
+ if(boundary>until){const packed=await packConfirmed(w,w.turns);if(packed)return packed;}
+ const candidates=[];
+ if(w.invalidFrom==null&&w.canonPendingFrom!=null&&Object.keys(w.builtTurnBeforeAppend||{}).length)
+  candidates.push({turns:w.turns.map(t=>w.builtTurnBeforeAppend[t.n]||t)});
+ for(const snap of (w.snapshots||[])){
+  if(!snap?.raw||snap.latest||snap.confirmed&&snap.confirmed.adoption!==sourceAdoption(w))continue;
+  try{
+   // A previously bound source can be reused only with its own memory source.
+   const rows=snap.kind==='platform'?JSON.parse(snap.raw):null;
+   const parsed=snap.confirmed?await readConfirmed(w,snap):rows?
+    (await C.parsePlatformSource(rows.map(C.normalizePlatformMessage),w.id,w.injections,w.turns)).turns:
+    (await ingest(snap.raw,w.id,w.injections)).turns;
+   if(parsed)candidates.push({turns:parsed,rows,snap});
+  }catch{} // An unreadable historical copy does not disable any user operation.
+ }
+ const matches=new Map(),clock=retainedClock(w);
+ for(const {turns,rows,snap} of candidates){
+  const prefix=turns.filter(t=>t.n>=w.memory.source.from&&t.n<=until);
+  if(!prefix.length)continue;
+  const matching=sameSource(await source(prefix,w.id),w.memory.source);if(snap)examined?.set(snap,matching);
+  if(!matching)continue;
+  if(clock&&sceneClockFromSource(prefix)!==clock.value)continue;
+  const key=JSON.stringify(prefix.map(t=>[t.n,t.id,t.date,t.messageIds,t.turnId,t.parentTurnId,t.raw?.pc??t.pc,t.raw?.ai??t.ai]));if(!matches.has(key)||rows&&!matches.get(key).rows)matches.set(key,{turns:prefix,rows});
+ }
+ // Ambiguous legacy versions postpone cleanup only. Existing readers still work.
+ const match=matches.size===1?[...matches.values()][0]:null,packed=match&&await packConfirmed(w,match.turns,match.rows||w.platformCache||[]);
+ if(!packed)unresolvedEvidence.set(w.id,key);
+ return packed||null;
+}
+async function compactConfirmed(w){
+ // One body or none: nothing worth a separate write. The next source save or build drops it.
+ if(bodies(w)<=1)return null;
+ if(currentIsConfirmed(w)&&await currentMatchesMemory(w))return {...w,snapshots:[marker(latestSourceSnapshot(w))]};
+ const examined=new Map(),snap=await findConfirmed(w,examined);
+ if(snap){const next={...w};installConfirmed(next,snap);return next;}
+ // The evidence body is unclear, so every older body stays. Only the tail may go: it repeats
+ // platformCache character for character and was read and found not to be this memory's source.
+ const tail=latestSourceSnapshot(w);
+ if(examined.get(tail)!==false||tail.kind!=='platform'||tail.confirmed||!w.platformCache?.length||tail.raw!==JSON.stringify(w.platformCache))return null;
+ const next={...w,snapshots:[...w.snapshots.slice(0,-1),marker(tail)]};
+ unresolvedEvidence.set(w.id,evidenceKey(next));return next;
+}
+async function compactUnbuiltTxt(w){
+ const snaps=w.snapshots||[],tail=snaps.at(-1);
+ if(snaps.some(s=>s?.kind==='platform'))return null;
+ if(w.memory.source.through!==null||w.memory.source.digest||w.memory.actors?.length||w.memoryEditEpoch||w.restoreCommit||
+    w.lastMemoryFinal||w.lastMemoryCommit||w.lastRecoveryAction||w.confirmedSceneClock||Object.keys(w.builtTurnBeforeAppend||{}).length||w.checkpoints?.length||w.memoryRecovery?.length||w.identityResetSourceActors?.length||
+    w.history?.some(h=>h.memory?.source?.through!=null||h.memory?.actors?.length)||w.rooms?.length||w.trash?.length||Object.keys(w.messagePhotos||{}).length||
+    w.invalidFrom!=null||w.canonPendingFrom!=null||w.pendingReroll||w.pendingSource||w.injections?.length||
+    snaps.some(s=>s?.confirmed||typeof s?.raw!=='string'||!s.hash||s.kind!=null&&!['platform','txt'].includes(s.kind))||
+    !tail?.raw||!w.turns.length||tail.kind!=='platform'&&!snaps.slice(0,-1).some(s=>s.raw))return null;
+ // Verify the latest material against the still-retained current turns and cache.
+ if(await hash(tail.raw)!==tail.hash)return null;
+ let parsed;
+ if(tail.kind==='platform'){
+  if(JSON.stringify(w.platformCache)!==tail.raw)return null;
+  parsed=await C.parsePlatformSource(w.platformCache.map(C.normalizePlatformMessage),w.id,w.injections,w.turns,-1);
+ }else parsed=await ingest(tail.raw,w.id,w.injections);
+ if(parsed.hash!==w.sourceHash||!C.Guard.eq(parsed.turns,w.turns)||parsed.pendingSource||parsed.pendingReroll)return null;
+ // Keep metadata and the exact latest TXT (including its prefix); platform cache
+ // is the byte-identical latest body. Old unbound bodies are redundant here.
+ return snaps.map((s,i)=>i===snaps.length-1?(tail.kind==='platform'?{...s,raw:'',latest:true}:s):{...s,raw:''});
+}
+async function compactUnbuilt(w){
+ const snaps=w.snapshots||[],tail=snaps.at(-1);
+ const usedMemory=m=>!m||m.source?.through!=null||!!m.source?.digest||!!m.world||
+   m.actors?.length||m.experiences?.length||m.current?.length||m.quotes?.length||
+   Object.keys(m.memoryMeta||{}).some(k=>!['dataVersion','guideVersion'].includes(k)&&(Array.isArray(m.memoryMeta[k])?m.memoryMeta[k].length:k==='manual'?(m.memoryMeta.manual?.locks?.length||m.memoryMeta.manual?.removed?.length):!!m.memoryMeta[k]));
+ if(!w.id.startsWith('crack:')||usedMemory(w.memory)||w.memoryEditEpoch||w.restoreCommit||
+    w.lastMemoryFinal||w.lastMemoryCommit||w.lastRecoveryAction||w.confirmedSceneClock||Object.keys(w.builtTurnBeforeAppend||{}).length||w.checkpoints?.length||w.memoryRecovery?.length||w.identityResetSourceActors?.length||
+    w.history?.some(h=>h.reason!=='원문 변경'||usedMemory(h.memory))||w.rooms?.length||w.trash?.length||Object.keys(w.messagePhotos||{}).length||
+    Object.keys(w.avatars||{}).length||Object.keys(w.actorOverrides||{}).length||Object.keys(w.drafts||{}).length||
+    w.invalidFrom!=null||w.canonPendingFrom!=null||w.injections?.length||w.memoryInvalid?.experiences?.length||w.memoryInvalid?.current?.length||
+    snaps.some(s=>s?.confirmed||s?.kind!=='platform')||
+    !(w.turns?.length||w.platformCache?.length||snaps.length))return null;
+ // Only the platform is the durable source here; a TXT or unknown provenance
+ // is preserved even if its earlier body has already been compacted.
+ // Verify stored turn bodies directly against saved platform messages. No
+ // network, full parser, per-turn hashes, or duplicate original serialization.
+ let cache=w.platformCache;
+ if(!cache?.length&&tail?.raw)cache=JSON.parse(tail.raw);
+ if(w.turns?.length){
+  if(!cache?.length)return null;
+  const rows=platformRows(cache);
+  for(const t of w.turns){
+   const pc=t.raw?.pc??t.pc,ai=t.raw?.ai??t.ai;
+   const matches=(id,role,body)=>id?rows.get(id)?.role===role&&rows.get(id)?.text===body:body==='';
+   if(!matches(t.messageIds?.pc,'user',pc)||!matches(t.messageIds?.ai,'assistant',ai))return null;
+  }
+ }
+ // Source-only observation metadata is not a memory/recovery record. Reset
+ // the basis to that of a fresh collection while keeping revision monotonic.
+ const next={...w,turns:[],platformCache:[],snapshots:[],sourceHash:'',sourceRevision:(w.sourceRevision||0)+1,history:[],repairChange:null};
+ delete next.pendingReroll;delete next.pendingSource;delete next.syncStats;
+ return next;
+}
+async function reconcileConfirmed(w,parsed){
+ if(!confirmedSnapshot(w)&&currentIsConfirmed(w)){
+  const next=reconcile(w,parsed),platform=parsed.snapshot.kind==='platform',tail=latestSourceSnapshot(w),older=w.snapshots.slice(0,-1);
+  // Replies and changes in the unbuilt tail end here: no copy, no parse, no digest.
+  if(platform&&confirmedLimit(next)>w.memory.source.through){next.snapshots=[...older,marker(parsed.snapshot)];return next;}
+  // This save changes the confirmed range, so its previous text is stored in the same save.
+  const kept=await packConfirmed(w,confirmedPrefix(w.turns,w.memory)),latest=platform?marker(parsed.snapshot):parsed.snapshot;
+  // A shape that cannot be packed keeps every previous body in its original form.
+  next.snapshots=kept?[kept,latest]:[...older,isMarker(tail)?{raw:JSON.stringify(w.platformCache),hash:tail.hash,kind:'platform'}:tail,latest];
+  return next;
+ }
+ // When opening required no cleanup, bind the prior active source in the
+ // already-required collection save, before replacing the latest source.
+ const snap=confirmedSnapshot(w)||await findConfirmed(w);
+ if(!snap)return reconcile(w,parsed);
+ const prior={...w};installConfirmed(prior,snap);return reconcile(prior,parsed);
+}
+
+// Volatile source observations never become fields on a persisted world.
+// Eligibility selects the existing save path; it never refuses a user action.
+class SourceObservation{
+ constructor(){this.clear();}
+ clear(){this.record=null;}
+ basis(w){return JSON.stringify([w.id,w.sourceHash,w.sourceRevision||0,w.memory.source,sourceAdoption(w),w.restoreCommit,w.invalidFrom,w.canonPendingFrom,w.pendingReroll,w.pendingSource,w.injections,w.snapshots?.at(-1)?.hash]);}
+ current(w){if(this.record&&this.record.base!==this.basis(w))this.clear();return this.record;}
+ view(w){const r=this.current(w);return r?{...w,...r.fields}:w;}
+ // After the stored copies were compacted, the observation must not keep the removed bodies alive.
+ rebind(w){const r=this.current(w);if(r&&isMarker(latestSourceSnapshot(w)))r.fields.snapshots=[...w.snapshots.slice(0,-1),marker(r.parsed.snapshot)];}
+ async take(w,parsed,base){
+  if(base!==this.basis(w)||w.memory.source.through==null||w.invalidFrom!=null||w.canonPendingFrom!=null)return false;
+  const prior=this.view(w),old=prior.turns,next=parsed.turns;
+  if(prior.pendingReroll||prior.pendingSource||parsed.pendingReroll||parsed.pendingSource||!next||next.length<old.length)return false;
+  const current=parsed.snapshot?.kind==='platform'?platformRows(parsed.cache):null,previous=current?platformRows(prior.platformCache):null;
+  if(!current)return false;
+  // Reuse the source reconciler's exact row comparison and unfinished USER completion rule.
+  const same=old.every((t,i)=>sameStoredTurn(t,next[i],previous,current));
+  if(!same){
+   if(!completedUsers(prior,parsed,previous,current))return false;
+   const through=Math.max(w.memory.source.through,...(w.checkpoints||[]).map(c=>c.through??-1));
+   if(old.some((t,i)=>t.n<=through&&!sameStoredTurn(t,next[i],previous,current)))return false;
+  }
+  const value=reconcile(w,parsed,true);
+  if(base!==this.basis(w))return false;
+  if(value.invalidFrom!==w.invalidFrom||value.canonPendingFrom!==w.canonPendingFrom||JSON.stringify(value.injections)!==JSON.stringify(w.injections))return false;
+  const fields=Object.fromEntries(['turns','sourceHash','sourceRevision','platformCache','snapshots','pendingReroll','pendingSource','syncStats'].map(k=>[k,value[k]]));
+  this.record={base,parsed,fields};return true;
+ }
+}
+
 function unchangedSource(w,parsed){
  if(!parsed?.snapshot||parsed.hash!==w.sourceHash||parsed.snapshot.hash!==w.snapshots?.at(-1)?.hash||JSON.stringify(parsed.pendingReroll)!==JSON.stringify(w.pendingReroll)||JSON.stringify(parsed.pendingSource)!==JSON.stringify(w.pendingSource))return false;
  // Hashes alone do not prove that the current injection state is unchanged.
  for(const r of w.injections){if(!r.block||!r.targetId||!['active','detached','removed-manual'].includes(r.state))continue;const t=parsed.turns.find(t=>t.messageIds?.ai===r.targetId||t.metadata?.some(m=>m.recordId===r.id));const active=!!t?.raw?.ai.includes(r.block);if(active!==(r.state==='active'))return false;}
  return true;
+}
+function unchangedBuildPrefix(w,parsed){
+ if(!parsed?.snapshot||!parsed.stats?.complete||JSON.stringify(parsed.pendingReroll)!==JSON.stringify(w.pendingReroll)||JSON.stringify(parsed.pendingSource)!==JSON.stringify(w.pendingSource)||parsed.turns.length<w.turns.length)return false;
+ const previous=platformRows(w.platformCache),current=platformRows(parsed.cache);
+ if(!previous||!current)return false;
+ if(!w.turns.every((t,i)=>sameStoredTurn(t,parsed.turns[i],previous,current)&&C.Guard.eq(t,parsed.turns[i])))return false;
+ const rows=[...previous.values()],fresh=[...current.values()];
+ if(!rows.every((row,i)=>fresh[i]?.id===row.id&&messageLineage(row,fresh[i])))return false;
+ return fresh.length>rows.length;
 }
 function messageLineage(a,b){
  return a.role===b.role&&a.text===b.text&&a.turnId===b.turnId&&a.parentTurnId===b.parentTurnId;
@@ -794,7 +1061,7 @@ function completedUsers(w,parsed,previous,current){
  }
  return added;
 }
-function reconcile(w,parsed){
+function reconcile(w,parsed,observationOnly=false){
  const old=w.turns||[],next=parsed.turns,observed=parsed.observedTurns||next;
  const current=parsed.snapshot?.kind==='platform'?platformRows(parsed.cache):null,previous=current?platformRows(w.platformCache):null;
  const comparable=parsed.pendingReroll||parsed.pendingSource?observed:next;
@@ -805,11 +1072,21 @@ function reconcile(w,parsed){
   }
  }
  const changed=diff!==null&&old.some(t=>t.n>=diff);
- const appendCanon=changed&&w.invalidFrom===null&&(canonAppendOnly(old,next)||completedUsers(w,parsed,previous,current));const x=cloneForSourceUpdate(w,!!parsed.cache);x.turns=next;x.sourceHash=parsed.hash;if(parsed.cache){x.platformCache=parsed.cache;if(parsed.pendingReroll)x.pendingReroll=parsed.pendingReroll;else delete x.pendingReroll;}else delete x.pendingReroll;
+ const appendCanon=changed&&w.invalidFrom===null&&(canonAppendOnly(old,next)||completedUsers(w,parsed,previous,current));
+ // Only the volatile observation caller may share unchanged state. The append
+ // paths below assign root fields and may change injection state, but cannot
+ // mutate confirmed memory, history, room entries or checkpoint contents.
+ // All actual saves and uncertain/changed confirmed ranges keep the full clone.
+ const observeAppend=observationOnly&&(!changed||appendCanon&&diff>Math.max(w.memory.source.through,...(w.checkpoints||[]).map(c=>c.through??-1)));
+ const x=observeAppend?{...w,injections:w.injections.map(r=>({...r}))}:cloneForSourceUpdate(w,!!parsed.cache);x.turns=next;x.sourceHash=parsed.hash;if(parsed.cache){x.platformCache=parsed.cache;if(parsed.pendingReroll)x.pendingReroll=parsed.pendingReroll;else delete x.pendingReroll;}else delete x.pendingReroll;
  if(parsed.pendingSource)x.pendingSource=parsed.pendingSource;else delete x.pendingSource;
  // Preserve the last confirmed clock before a source edit removes its header. No extra write.
  if(changed&&w.memory.source.through!=null&&diff<=w.memory.source.through&&clockBoundary(w)>w.memory.source.through){x.confirmedSceneClock={digest:w.memory.source.digest,through:w.memory.source.through,value:sceneClock(w)};}
- if(parsed.stats)x.syncStats=parsed.stats;x.snapshots=[...(x.snapshots||[])];if(x.snapshots.at(-1)?.hash!==parsed.snapshot.hash){if(!changed&&x.snapshots.length)x.snapshots[x.snapshots.length-1]=parsed.snapshot;else x.snapshots.push(parsed.snapshot);}
+ if(parsed.stats)x.syncStats=parsed.stats;
+ const retained=confirmedSnapshot(w);
+ if(retained)x.snapshots=[retained,marker(parsed.snapshot)];
+ else if(w.memory?.source?.through!=null&&parsed.snapshot.kind==='platform'&&isMarker(latestSourceSnapshot(w)))x.snapshots=[...w.snapshots.slice(0,-1),marker(parsed.snapshot)];
+ else{x.snapshots=[...(x.snapshots||[])];if(x.snapshots.at(-1)?.hash!==parsed.snapshot.hash){if(!changed&&x.snapshots.length)x.snapshots[x.snapshots.length-1]=parsed.snapshot;else x.snapshots.push(parsed.snapshot);}}
  for(const r of x.injections){if(!r.block||!r.targetId||!['active','detached','removed-manual'].includes(r.state))continue;const target=next.find(t=>t.messageIds?.ai===r.targetId||t.metadata?.some(m=>m.recordId===r.id));
   const observedTarget=current?.get(r.targetId);
   if(target?.raw?.ai.includes(r.block)){if(r.state!=='active')r.state='active';}
@@ -1659,6 +1936,7 @@ const clockBoundary=w=>Math.min(w.invalidFrom??Infinity,w.canonPendingFrom??Infi
 const retainedClock=w=>w.memory?.source?.digest&&w.confirmedSceneClock?.digest===w.memory.source.digest&&w.confirmedSceneClock.through===w.memory.source.through&&typeof w.confirmedSceneClock.value==='string'&&(!w.confirmedSceneClock.value||C.messageStamp(w.confirmedSceneClock.value))?w.confirmedSceneClock:null;
 function sceneClockNeedsRecovery(w){return w.memory?.source?.through!=null&&clockBoundary(w)<=w.memory.source.through&&!retainedClock(w);}
 function sceneClock(w){
+ const confirmed=confirmedSnapshot(w);if(confirmed&&typeof confirmed.confirmed.clock==='string')return confirmed.confirmed.clock;
  const through=w.memory?.source?.through??Infinity,changedFrom=clockBoundary(w),prior=retainedClock(w);
  if(changedFrom<=through&&prior)return prior.value;
  return sceneClockFromSource(w.turns||[],through,changedFrom);
@@ -1704,7 +1982,8 @@ function invalidateSummary(r){r.archiveHistory=(r.archiveHistory||[]).map(a=>({.
 function lastBatch(r){const last=r.messages.at(-1);if(!last?.batchId||last.senderId===r.controlledId)return[];let i=r.messages.length-1;while(i>0&&r.messages[i-1].batchId===last.batchId)i--;return r.messages.slice(i);}
 function rerollTargets(r,mode,w=null){const batch=lastBatch(r);if(mode!=='single')return batch;if(batch.length)return batch.slice(-1);const last=r.messages.at(-1);return w&&last&&last.senderId!==controlledActor(w,r)?.id&&r.members.includes(last.senderId)&&w.memory.actors.some(a=>a.id===last.senderId&&a.role==='NPC')?[last]:[];}
 function backup(w,appearance){return{schema:BACKUP,worldId:w.id,world:cloneWorld(w),appearance:clone(appearance)}}
-async function validateBackup(b,currentId){
+// `checkOnly` runs every check but returns the validated world itself instead of a copy.
+async function validateBackup(b,currentId,checkOnly=false){
  if(!b||b.schema!==BACKUP||b.worldId!==currentId||b.world?.id!==currentId)fail('백업 스키마 또는 현재 RP ID 불일치');
  const w=b.world;if(!Number.isInteger(w.rev)||!Array.isArray(w.history)||!Array.isArray(w.checkpoints)||!Array.isArray(w.injections)||!w.actorOverrides)fail('백업 버전 또는 이력 구조 오류');if(!Array.isArray(w.turns)||!Array.isArray(w.rooms)||!Array.isArray(w.snapshots)||!w.settings||!w.avatars)fail('백업 구조 오류');
  if(Object.hasOwn(w.settings,'injectionFormat')&&!C.validInjectionFormat(w.settings.injectionFormat))fail('백업 대화 주입 형식 오류');
@@ -1714,7 +1993,7 @@ async function validateBackup(b,currentId){
  if(w.trash!==undefined&&(!Array.isArray(w.trash)||w.trash.some(x=>!x?.room||typeof x.deletedAt!=='string')))fail('휴지통 구조 오류');const ids=new Set(w.memory.actors.map(a=>a.id)),rooms=new Set();for(const r of allRooms(w,true)){if(r.identityArchive!==undefined&&(!Array.isArray(r.identityArchive)||r.identityArchive.length!==r.members.length||new Set(r.identityArchive.map(a=>a.id)).size!==r.members.length||r.identityArchive.some(a=>!a||!r.members.includes(a.id)||typeof a.name!=='string'||!a.name||!['PC','NPC'].includes(a.role)||typeof a.displayName!=='string'||a.avatar!==undefined&&(!/^data:image\/(jpeg|png|webp);base64,[a-zA-Z0-9+/=]+$/.test(a.avatar)||a.avatar.length>2000000))))fail('보관 대화방 인물 참조 오류');if(r.controlledId&&(r.mode!=='participate'||!r.members.includes(r.controlledId)||historicalActor(w,r,r.controlledId)?.role!=='NPC'||r.members.some(id=>historicalActor(w,r,id)?.role==='PC')))fail('직접 참여 인물 오류');if(rooms.has(r.id)||!Array.isArray(r.members)||r.members.some(x=>!historicalActor(w,r,x))||!Array.isArray(r.messages)||!['observe','participate'].includes(r.mode))fail('백업 대화방 참조 오류');rooms.add(r.id);if(r.referenceIds!==undefined&&(!Array.isArray(r.referenceIds)||r.referenceIds.some(id=>typeof id!=='string'||!id||id===r.id)||new Set(r.referenceIds).size!==r.referenceIds.length))fail('백업 기억 연결 구조 오류');if(r.continuationSourceId!==undefined&&!r.referenceIds?.includes(r.continuationSourceId))fail('백업 이어가기 연결 오류');const ms=new Set();for(const m of r.messages){if(ms.has(m.id)||!r.members.includes(m.senderId)||typeof m.original!=='string'||typeof m.translation!=='string')fail('백업 메시지 참조 오류');if(m.photo&&((historicalActor(w,r,m.senderId)?.role!=='PC'&&!(r.mode==='participate'&&medium(r.medium??w.settings.communicationMode)==='modern'&&r.controlledId===m.senderId&&historicalActor(w,r,m.senderId)?.role==='NPC'))||typeof m.photoDescription!=='string'||typeof m.caption!=='string'||!imageURI(w.messagePhotos?.[m.id])))fail('백업 첨부 사진 참조 오류');ms.add(m.id)}if(r.pendingIds!==undefined&&(!Array.isArray(r.pendingIds)||r.pendingIds.some(id=>!ms.has(id))))fail('백업 답장 대기 메시지 오류');}
  for(const uri of Object.values(w.messagePhotos||{}))if(!imageURI(uri))fail('백업 첨부 사진 형식 오류');
  for(const [id,override] of Object.entries(w.actorOverrides)){if(!ids.has(id)||Object.keys(override).some(k=>!['name','aliases','language','speech'].includes(k)))fail('인물 수정 설정 오류');if(override.name!==undefined&&typeof override.name!=='string'||override.speech!==undefined&&typeof override.speech!=='string'||override.aliases!==undefined&&(!Array.isArray(override.aliases)||override.aliases.some(x=>typeof x!=='string')))fail('인물 수정 형식 오류')}
- for(const [id,uri] of Object.entries(w.avatars))if(!ids.has(id)||!/^data:image\/(jpeg|png|webp);base64,[a-zA-Z0-9+/=]+$/.test(uri)||uri.length>2000000)fail('백업 사진 형식 오류');return clone(w);
+ for(const [id,uri] of Object.entries(w.avatars))if(!ids.has(id)||!/^data:image\/(jpeg|png|webp);base64,[a-zA-Z0-9+/=]+$/.test(uri)||uri.length>2000000)fail('백업 사진 형식 오류');return checkOnly?w:clone(w);
 }
 // Selected backups contain only the requested logical data; raw proof is ID-independent.
 const PARTIAL_BACKUP='rp-messenger-backup/3',BACKUP_PARTS=['memory','conversations','source'];
@@ -1744,9 +2023,47 @@ async function readBackupReroll(section,worldId,turns,injections){
     JSON.stringify(parsed.cache)!==JSON.stringify(messages))fail('리롤 원문과 채택 원문이 일치하지 않습니다.');
  return parsed;
 }
+// F-2: only a proven exact prefix may replace the historical backup body.
+function confirmedPrefix(turns,memory){return turns.filter(t=>t.n>=memory.source.from&&t.n<=memory.source.through);}
+async function exactConfirmedBackup(w,b){
+ const latest=b.source&&confirmedPrefix(b.source.turns,w.memory);
+ // The current turns carry the evidence themselves when they decode to the same confirmed prefix.
+ const refer=async(prefix,clock)=>{
+  if(!latest||!C.Guard.eq(latest,prefix)||!C.Guard.eq(await reparseBackupTurns(latest,b.injections),prefix))return false;
+  b.source.confirmedRef={version:1,source:clone(w.memory.source),hash:await hash(JSON.stringify(latest)),clock};return true;
+ };
+ if(currentIsConfirmed(w)&&(!olderBodies(w)||await currentMatchesMemory(w))){
+  const prefix=confirmedPrefix(w.turns,w.memory);
+  if(await refer(prefix,sceneClockFromSource(prefix)))return;
+  const packed=await packConfirmed(w,prefix);
+  if(packed){if(b.source)b.source.confirmed=packed;else b.memory.confirmed=packed;return;}
+ }
+ const found=await findConfirmed(w);if(!found)return;
+ const decoded=await readConfirmed(w,found);if(!decoded)return;
+ const prefix=confirmedPrefix(decoded,w.memory);
+ // Never guess or duplicate the unbuilt tail: repack only when the stored copy is longer.
+ const snapshot=decoded.length===prefix.length?found:await packConfirmed({...w,injections:found.confirmed.injections||[]},prefix,found.kind==='platform'?JSON.parse(found.raw):[]);
+ if(!snapshot||await refer(prefix,snapshot.confirmed.clock))return;
+ if(b.source)b.source.confirmed=clone(snapshot);else b.memory.confirmed=clone(snapshot);
+}
+async function backupConfirmed(b,next,memory){
+ const snap=b.memory?.confirmed??b.source?.confirmed,ref=b.source?.confirmedRef;
+ if(snap&&ref)fail('확정 원문 근거가 중복되었습니다.');
+ const owner={...next,id:b.worldId,memory};
+ if(ref){
+  if(ref.version!==1||!sameSource(ref.source,memory.source)||!Array.isArray(b.source?.turns))fail('확정 원문 참조 오류');
+  const prefix=confirmedPrefix(b.source.turns,memory);
+  if(!prefix.length||prefix[0].n!==memory.source.from||prefix.at(-1).n!==memory.source.through||ref.hash!==await hash(JSON.stringify(prefix))||ref.clock!==sceneClockFromSource(prefix))fail('확정 원문 참조 검증 실패');
+  const pack=async()=>await packConfirmed({...owner,injections:b.injections||[]},prefix,[])||fail('확정 원문 참조 검증 실패');
+  return {pack,turns:prefix};
+ }
+ if(snap){const turns=await readConfirmed(owner,snap);if(!turns)fail('확정 원문 사본 검증 실패');return {pack:()=>clone(snap),turns:confirmedPrefix(turns,memory)};}
+ return null;
+}
+function conversationBackup(w){const local=normalizeRoomReferences({...w});const rooms=clone(local.rooms),trash=clone(local.trash||[]);for(const r of [...rooms,...trash.map(x=>x.room)]){r.medium=medium(r.medium??w.settings.communicationMode);r.letterLength=letterLength(r.letterLength||w.settings.letterLength);r.pov=fixedPov(w,r);}return {rooms,trash,avatars:clone(w.avatars),actorOverrides:clone(w.actorOverrides),messagePhotos:clone(w.messagePhotos||{}),...(C.validInjectionFormat(w.settings.injectionFormat)?{injectionFormat:clone(w.settings.injectionFormat)}:{}),...(typeof w.settings.translation==='boolean'?{translation:w.settings.translation}:{}),identities:w.memory.actors.map(a=>({id:a.id,name:a.name,role:a.role}))};}
 async function selectedBackup(w,parts,{includeRerolls=true}={}){const names=BACKUP_PARTS.filter(k=>parts.includes(k));if(!names.length)fail('백업할 항목을 선택하세요.');const b={schema:PARTIAL_BACKUP,worldId:w.id,name:w.name,parts:names,proof:await rawProof(w.turns),injections:w.injections.filter(r=>r.block&&Array.isArray(r.messageSnapshots)&&w.turns.some(t=>(t.raw?.ai??t.ai).includes(r.block))).map(compactInjection)};
  if(names.includes('memory')){b.memory={data:clone(w.memory),invalidFrom:w.invalidFrom,canonPendingFrom:w.canonPendingFrom,checkpoints:[]};const seen=new Set([w.memory.source.digest]);for(const c of w.checkpoints||[]){const m=c.memory;if(m?.source?.through==null||seen.has(m.source.digest))continue;try{const prefix=w.turns.filter(t=>t.n<=m.source.through);if(!prefix.length||prefix.at(-1).n!==m.source.through)continue;const expected=await source(prefix,w.id);validateMemory(m,prefix,expected);b.memory.checkpoints.push(clone(m));seen.add(m.source.digest);}catch{}}}
- if(names.includes('conversations')){const local=normalizeRoomReferences({...w});b.conversations={rooms:clone(local.rooms),trash:clone(local.trash||[]),avatars:clone(w.avatars),actorOverrides:clone(w.actorOverrides),messagePhotos:clone(w.messagePhotos||{}),...(C.validInjectionFormat(w.settings.injectionFormat)?{injectionFormat:clone(w.settings.injectionFormat)}:{}),...(typeof w.settings.translation==='boolean'?{translation:w.settings.translation}:{}),identities:w.memory.actors.map(a=>({id:a.id,name:a.name,role:a.role}))};}
+ if(names.includes('conversations'))b.conversations=conversationBackup(w);
  if(names.includes('source')){
   const cut=sourceBuildLimit(w);
   let turns=w.turns;
@@ -1757,14 +2074,31 @@ async function selectedBackup(w,parts,{includeRerolls=true}={}){const names=BACK
   b.source={turns:clone(turns),proof:turns===w.turns?clone(b.proof):await rawProof(turns)};
   if(cut!==Infinity&&includeRerolls)b.source.reroll=await backupReroll(w);
  }
+ if(names.includes('memory')&&w.memory.source.through!==null)await exactConfirmedBackup(w,b);
  return b;}
 function prefixMatches(proof,actual,through=Infinity){const expected=proof.filter(t=>t.n<=through),target=actual.filter(t=>t.n<=through);return expected.length>0&&target.length>=expected.length&&expected.every((t,i)=>target[i]?.n===t.n&&target[i]?.hash===t.hash)&& (through===Infinity||expected.at(-1).n===through&&target.length===expected.length);}
 function cleanInjectionRecords(records,turns,id,existing=[]){const out=clone(existing);for(const r of records||[]){if(!r||typeof r.id!=='string'||typeof r.block!=='string'||!r.block.startsWith('\n\n')||!Array.isArray(r.participants)||!Array.isArray(r.messageIds)||!Array.isArray(r.messageSnapshots)||!r.messageIds.length||new Set(r.messageIds).size!==r.messageIds.length||r.messageSnapshots.length!==r.messageIds.length||r.messageSnapshots.some(m=>!r.messageIds.includes(m.id)||!r.participants.includes(m.senderId)||typeof m.original!=='string'||typeof m.translation!=='string'))fail('백업 주입 기록 형식 오류');const matches=turns.filter(t=>(t.raw?.ai??t.ai).includes(r.block));if(matches.length>1)fail('같은 주입 블록이 여러 턴에 있어 연결할 수 없습니다.');const t=matches[0];if(t&&(t.raw?.ai??t.ai).split(r.block).length!==2)fail('중복 주입 블록을 확인하세요.');const previous=out.find(x=>x.id===r.id);if(previous&&JSON.stringify([previous.block,previous.participants,previous.messageSnapshots])!==JSON.stringify([r.block,r.participants,r.messageSnapshots]))fail('기존 주입 기록과 충돌합니다.');if(!t&&!previous)continue;if(t){const mapped={...r,worldId:id,targetId:t.messageIds?.ai||t.id,state:'active'};if(previous)Object.assign(previous,mapped);else out.push(mapped);}}
  return out;}
 async function reparseBackupTurns(turns,records){const next=turns.map(t=>{const raw=t.raw||{pc:t.pc,ai:t.ai},pc=splitMetadata(raw.pc),ai=splitMetadata(raw.ai,records,t.messageIds?.ai||null);return{...t,pc:pc.body,ai:ai.body,raw,metadata:[...pc.metadata,...ai.metadata]};});return attachCanonical(next,records);}
+// Preserve injection identity recognition for rooms already imported in test.8–11.
+function importedMessageOrigin(id){try{if(!id.startsWith('import:'))return null;const a=JSON.parse(id.slice(7));return (a.length===3||a.length===4)&&a[1]==='message'?a[2]:null;}catch{return null;}}
+function injectedMessageIds(w,r,except=null){
+ const records=w.injections.filter(x=>x.state==='active'&&x.id!==except),ids=new Set(records.flatMap(x=>x.messageIds));
+ // Independently copied messages must not bypass the existing evidence check.
+ for(const m of r?.messages||[]){
+  let origin=importedMessageOrigin(m.id);
+  while(origin&&origin!==m.id){
+   if(records.some(x=>x.messageSnapshots?.some(a=>a.id===origin&&a.senderId===m.senderId&&a.original===m.original&&a.translation===m.translation&&a.date===m.date))){ids.add(m.id);break;}
+   const prior=importedMessageOrigin(origin);if(!prior||prior===origin)break;origin=prior;
+  }
+ }
+ return ids;
+}
+// The snapshot names exactly these platform rows, with or without repeating their text.
+async function repeatsPlatform(snapshot,cache){const rows=JSON.stringify(cache);return (isMarker(snapshot)||snapshot.raw===rows)&&snapshot.hash===await hash(rows);}
 async function restoreSelected(current,file,requested,{other=false}={}){
  let b=file,legacyPlatform=null;if(b?.schema===BACKUP){const old=await validateBackup(b,b.worldId),snapshot=old.snapshots.at(-1);
-  if(snapshot?.kind==='platform'&&Array.isArray(old.platformCache)&&snapshot.raw===JSON.stringify(old.platformCache)&&snapshot.hash===await hash(snapshot.raw))legacyPlatform={snapshot,cache:old.platformCache};
+  if(snapshot?.kind==='platform'&&Array.isArray(old.platformCache)&&await repeatsPlatform(snapshot,old.platformCache))legacyPlatform={snapshot,cache:old.platformCache};
   b=await selectedBackup(old,BACKUP_PARTS);b.legacyCheckpoints=[old.memory,...old.checkpoints.map(c=>c.memory),...old.history.map(h=>h.memory)].filter(m=>m?.source?.through!=null);}
  if(!b||b.schema!==PARTIAL_BACKUP||typeof b.worldId!=='string'||!Array.isArray(b.parts)||!Array.isArray(b.proof)||b.proof.some((t,i)=>!Number.isInteger(t.n)||i&&t.n<=b.proof[i-1].n||!/^\w{64}$/.test(t.hash)))fail('선택 백업 형식 오류');if(/"(?:apiKey|access_token|refresh_token|id_token|pairToken|credentials)"\s*:/.test(JSON.stringify(b)))fail('인증 정보가 포함된 백업은 가져올 수 없습니다.');const cross=b.worldId!==current.id;if(cross&&!other)fail('다른 RP는 다른 방 데이터 가져오기를 이용하세요.');if(other&&!cross)fail('같은 RP는 일반 복원을 이용하세요.');const parts=BACKUP_PARTS.filter(k=>requested.includes(k)&&b.parts.includes(k));if(!parts.length)fail('복원할 항목을 선택하세요.');if(cross&&parts.includes('source'))fail('다른 RP의 원문은 현재 RP에 덮어쓰지 않습니다.');const next=cloneWorld(current);let turns=next.turns,proof=await rawProof(turns);const warnings=[];
  let restoredPlatform=false;
@@ -1790,10 +2124,36 @@ async function restoreSelected(current,file,requested,{other=false}={}){
  if(parts.includes('conversations')&&!prefixMatches(b.proof,proof))fail('백업의 전체 원문 범위가 현재 RP와 일치하지 않습니다. 대화 복원을 중단했어요.');
  const oldSourceHash=next.sourceHash;next.injections=cleanInjectionRecords(b.injections,turns,current.id,next.injections);turns=await reparseBackupTurns(turns,next.injections);next.turns=turns;next.sourceHash=await hash(turns.map(t=>t.id+':'+t.hash).join('\n'));if(oldSourceHash!==next.sourceHash){next.sourceRevision=(next.sourceRevision||0)+1;next.scopeEpoch=(next.scopeEpoch||0)+1;if(!restoredPlatform){next.platformCache=[];delete next.pendingReroll;delete next.pendingSource;}}
  if(parts.includes('memory')){const section=b.memory;if(!section?.data)fail('기억 데이터가 없습니다.');const candidates=[section.data,...(section.checkpoints||[]),...(b.legacyCheckpoints||[])].filter(m=>m?.source?.through!=null).sort((a,b)=>b.source.through-a.source.through);let chosen=null;for(const m of candidates){const through=m.source.through;if(!prefixMatches(b.proof,proof,through))continue;const expected=await source(turns.filter(t=>t.n<=through),next.id);if(m.source.digest!==expected.digest||m.source.from!==expected.from)continue;const candidate=clone(m);candidate.source=expected;try{validateMemory(candidate,turns,expected);guardResetIdentity(next,candidate);chosen=candidate;break}catch{}}
+  let historical=null,packHistorical=null;
+  const evidence=await backupConfirmed(b,next,section.data);
+  if(evidence&&!cross&&prefixMatches(b.proof,proof)){
+   const candidate=clone(section.data);historical=evidence.turns;packHistorical=evidence.pack;
+   validateMemory(candidate,historical,candidate.source);guardResetIdentity(next,candidate);chosen=candidate;
+  }
   if(!chosen){if(section.data.source.through===null&&!cross){chosen=clone(section.data);if(chosen.experiences.length||chosen.current.length||chosen.quotes.length)fail('미구축 기억 형식 오류');}else fail('현재 원문과 일치하는 유효한 기억 또는 체크포인트가 없습니다.');}
   const priorActors=next.memory.actors;for(const a of chosen.actors){const old=priorActors.find(x=>x.id===a.id);if(old&&identityKey(old)!==identityKey(a))fail('기존 인물 ID가 다른 인물을 가리킵니다. 자동 복원을 중단했습니다.');}
   for(const r of allRooms(next))if(!r.identityArchive&&r.members.some(id=>!chosen.actors.some(a=>a.id===id)))r.identityArchive=r.members.map(id=>identitySnapshot(next,r,id));
-  C.Guard.protectImport(current.memory,chosen,next.turns,{cross});if(chosen.source.through!==null)validateMemory(chosen,next.turns,await source(next.turns.filter(t=>t.n<=chosen.source.through),next.id));next.memory=chosen;next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.history=[];next.checkpoints=[];next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};next.scopeEpoch=(next.scopeEpoch||0)+1;next.actorOverrides=Object.fromEntries(Object.entries(next.actorOverrides).filter(([id])=>chosen.actors.some(a=>a.id===id)));next.avatars=Object.fromEntries(Object.entries(next.avatars).filter(([id])=>chosen.actors.some(a=>a.id===id)));reconnectArchivedRooms(next);rememberCheckpoint(next,chosen);if(chosen.source.through!==section.data.source.through)warnings.push('일치하는 이전 체크포인트까지만 복원됩니다.');
+  C.Guard.protectImport(current.memory,chosen,historical||next.turns,{cross});if(chosen.source.through!==null)validateMemory(chosen,historical||next.turns,historical?chosen.source:await source(next.turns.filter(t=>t.n<=chosen.source.through),next.id));next.memory=chosen;next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.history=[];next.checkpoints=[];next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};next.scopeEpoch=(next.scopeEpoch||0)+1;next.actorOverrides=Object.fromEntries(Object.entries(next.actorOverrides).filter(([id])=>chosen.actors.some(a=>a.id===id)));next.avatars=Object.fromEntries(Object.entries(next.avatars).filter(([id])=>chosen.actors.some(a=>a.id===id)));reconnectArchivedRooms(next);rememberCheckpoint(next,chosen);if(historical){
+   // F-3: derive barriers from retained confirmed evidence and actual current source,
+   // not from the archived invalid/canonical flags.
+   const currentPrefix=confirmedPrefix(next.turns,chosen),prior=confirmedPrefix(historical,chosen);
+   const diff=prior.findIndex((t,i)=>!currentPrefix[i]||!C.Guard.eq(t,currentPrefix[i]));
+   // An identical range needs no copy. Otherwise the archived evidence is installed as before.
+   if(diff===-1&&currentIsConfirmed(next))next.snapshots=[marker(latestSourceSnapshot(next))];
+   else installConfirmed(next,await packHistorical());
+   if(diff!==-1){
+    const n=prior[diff].n;
+    if(currentPrefix.length===prior.length&&canonAppendOnly(prior,currentPrefix)&&prior.every((t,i)=>{
+      const v=currentPrefix[i];return t.id===v.id&&t.n===v.n&&t.date===v.date&&t.pc===v.pc&&t.raw?.pc===v.raw?.pc&&t.turnId===v.turnId&&t.parentTurnId===v.parentTurnId&&C.Guard.eq(t.messageIds,v.messageIds)&&String(v.raw?.ai??v.ai).startsWith(String(t.raw?.ai??t.ai));
+    })){
+     next.canonPendingFrom=n;next.builtTurnBeforeAppend=Object.fromEntries(prior.slice(diff).map(t=>[t.n,clone(t)]));
+    }else{
+     next.invalidFrom=n;
+     next.memoryInvalid={experiences:chosen.experiences.filter(e=>e.turns.some(t=>t>=n)).map(e=>e.id),current:chosen.current.filter(e=>e.turns.some(t=>t>=n)).map(e=>e.id)};
+    }
+   }
+  }else if(chosen.source.through!==null)await captureConfirmed(next);
+  if(chosen.source.through!==section.data.source.through)warnings.push('일치하는 이전 체크포인트까지만 복원됩니다.');
  }else if(next.memory.source.through!==null&&next.invalidFrom===null){const expected=await source(turns.filter(t=>t.n<=next.memory.source.through),next.id);validateMemory(next.memory,turns,expected);}
  if(parts.includes('conversations')){const c=b.conversations;if(!c||!Array.isArray(c.rooms)||!Array.isArray(c.trash)||!Array.isArray(c.identities)||!c.messagePhotos||!c.actorOverrides||!c.avatars)fail('대화 백업 구조 오류');if(Object.hasOwn(c,'injectionFormat')){if(!C.validInjectionFormat(c.injectionFormat))fail('백업 대화 주입 형식 오류');if(!cross)next.settings.injectionFormat=clone(c.injectionFormat);}
   if(Object.hasOwn(c,'translation')){if(typeof c.translation!=='boolean')fail('백업 번역 표시 형식 오류');if(!cross)next.settings.translation=c.translation;}
@@ -1804,7 +2164,7 @@ async function restoreSelected(current,file,requested,{other=false}={}){
  }
  // Injections retain their original participant IDs; do not guess or remap unknown canonical knowledge.
  if(parts.includes('memory')&&next.turns.some(t=>(t.canonical||[]).some(m=>m.knownBy.some(id=>!next.memory.actors.some(a=>a.id===id)))))fail('정사 주입 인물 ID가 기억과 일치하지 않습니다.');
- await validateBackup({schema:BACKUP,worldId:next.id,world:next},next.id);return{world:next,parts,warnings,through:next.memory.source.through,remaining:pendingTurns(next),cross};
+ await validateBackup({schema:BACKUP,worldId:next.id,world:next},next.id,true);return{world:next,parts,warnings,through:next.memory.source.through,remaining:pendingTurns(next),cross};
 }
 function roomTranscript(w,r){
  const label=id=>historicalActor(w,r,id)?.name||id;
@@ -1819,7 +2179,7 @@ function roomTranscript(w,r){
  return heading.join('\n');
 }
 function colorTokens(hex,dark=false){if(!/^#[0-9a-fA-F]{6}$/.test(hex))fail('HEX는 #RRGGBB 형식입니다.');const lum=h=>{let a=h.slice(1).match(/../g).map(n=>parseInt(n,16)/255).map(n=>n<=.04045?n/12.92:((n+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]},contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05),ink=contrast(hex,'#ffffff')>=contrast(hex,'#111111')?'#ffffff':'#111111',bg=dark?'#14171d':'#ffffff';let link=hex,step=0;while(contrast(link,bg)<4.5&&step++<100){link='#'+link.slice(1).match(/../g).map(n=>Math.round(parseInt(n,16)*.9+(dark?255:0)*.1).toString(16).padStart(2,'0')).join('')}return{accent:hex,ink,link,contrast:contrast(hex,ink),linkContrast:contrast(link,bg)}}
-Object.assign(C,{V2:{GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,sceneClock,sceneClockFromSource,sceneClockNeedsRecovery,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,normalizeRoomReferences,cloneWorld,resetMemory,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
+Object.assign(C,{V2:{unchangedBuildPrefix,injectedMessageIds,SourceObservation,sameSource,confirmedSnapshot,readConfirmed,captureConfirmed,findConfirmed,compactConfirmed,currentIsConfirmed,bodies,sameEvidence,sameCopies,keepsCompacted,compactUnbuilt,compactUnbuiltTxt,installConfirmed,reconcileConfirmed,GUIDE_SETTINGS_KEY,GUIDE_GROUPS,GUIDE_DEFAULTS,sharedReplyText,editableMemoryGuide,memoryInstructions,commonGuides,rpGuides,resolveGuides,applyRPGuideChanges,SCHEMA,BACKUP,MEDIA,medium,labels,paper,normalizeCommunication,letterLength,autoReady,fixedPov,rpDateFromTurn,dateHint,sceneClock,sceneClockFromSource,sceneClockNeedsRecovery,memoryTurnText,longSource,pendingIds,pendingReplyAvailable,photoText,imageURI,setPhotoDescription,roomOrder,appendPC,controlledActor,relationshipIds,roomRecall,contextQuery,followup,activeArchive,roomHistoryPlan,REPLY_BUDGETS,replyQuoteCap,roomMessage,nearestWhole,referenceRooms,linkedRecall,setArchiveText,restoreArchiveText,archiveSourceChanged,canonicalActor,normalizeDialogue,OBSERVE_GUIDE,clone,hash,splitMetadata,attachCanonical,quoteVisible,ingest,source,emptyMemory,migrateMemory,prepareMemoryImport,validateMemory,retention,reconcile,unchangedSource,pendingTurns,buildableTurns,sourceBuildBlocked,observedPendingTurns,turnLabel,allRooms,normalizeRoomReferences,cloneWorld,resetMemory,historicalActor,guardResetIdentity,reconnectArchivedRooms,rememberCheckpoint,trashRoom,restoreRoom,purgeRoom,resetConversations,trashRooms,repairSeed,buildPlan,REPAIR_GUIDE,canonAppendOnly,speakerMemory,guardedTurn,payload,planContext,timeCue,eventDateMatch,mentionedActors,dialoguePayload,measure,MEMORY_GUIDE,SELF_REVIEW,INTERNAL_REVIEW,INTERNAL_EXECUTION,EXTERNAL_START_HERE,GENERATION_GUIDE,DIALOGUE_GUIDE,format,exportPack,makeWorld,makeRoom,messageDate,nextMessageDate,parseRPDate,invalidateSummary,lastBatch,rerollTargets,backup,validateBackup,PARTIAL_BACKUP,BACKUP_PARTS,rawProof,selectedBackup,restoreSelected,roomTranscript,colorTokens}});
 if(typeof module!=='undefined'){module.exports=C.V2;require('./memory-evolution.js');require('./memory-guard.js');}
 })(RPMContext);
 
@@ -2258,7 +2618,7 @@ function preferencesOf(settings){const defaults=V.makeWorld('').settings;return 
 function applyPreferences(w,prefs){if(prefs)Object.assign(w.settings,preferencesOf(prefs));return w;}
 function emptyTestWorld(w){return !!w&&!w.id.startsWith('crack:')&&w.name==='파일 시험 RP'&&!(w.turns?.length||w.memory?.source?.through!=null||w.memory?.actors?.length||w.rooms?.length||w.trash?.length||w.history?.length||w.checkpoints?.length||w.injections?.length||w.snapshots?.length||Object.keys(w.actorOverrides||{}).length||Object.keys(w.avatars||{}).length||Object.keys(w.messagePhotos||{}).length||Object.keys(w.drafts||{}).length||w.settings?.memoryGuide||w.settings?.generateGuide||Object.keys(w.settings?.guideOverrides||{}).length);}
 class Storage{
- constructor(gm=null){this.gm=gm;this.db=null;this.channel=null;this.listeners=[]}
+ constructor(gm=null){this.gm=gm;this.db=null;this.channel=null;this.listeners=[];this.unconfirmedUnbuilt=new WeakSet();this.settled=new WeakMap()}
  async open(){
   if(!this.gm)this.db=await new Promise((ok,no)=>{const q=indexedDB.open('rp-messenger-independent-v2',1);q.onupgradeneeded=()=>q.result.createObjectStore('records');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
   if(typeof BroadcastChannel!=='undefined'){this.channel=new BroadcastChannel('rp-messenger-independent-v2');this.channel.onmessage=e=>this.listeners.forEach(f=>f(e.data))}
@@ -2271,8 +2631,8 @@ class Storage{
  // The world record stays a complete base snapshot. The journal is replayed on every load.
  // A fold barrier prevents a stale tab from appending against a replaced base.
  journalKey(id){return 'send-journal:'+id}
- async readWorld(id){const key='world:'+id;for(let attempt=0;attempt<3;attempt++){
-  const base=await this.rawGet(key),j=await this.rawGet(this.journalKey(id));
+ async readWorldData(id,read=null){const key='world:'+id;for(let attempt=0;attempt<3;attempt++){
+  const base=await (read?read(key):this.rawGet(key)),j=await (read?read(this.journalKey(id)):this.rawGet(this.journalKey(id)));
   // Keep unreadable room entries out of the app view. All writes use the latest locked read, never a UI cache.
   let held;
   if(base){
@@ -2288,14 +2648,196 @@ class Storage{
   for(const x of j.entries){const r=base.rooms.find(r=>r.id===x.roomId);if(!r||r.messages.at(-1)?.id!==(x.anchor??undefined)||r.messages.some(m=>m.id===x.message.id))throw Error('연속 전송 저장 기록과 대화방이 일치하지 않습니다. 기존 기록은 유지됩니다.');r.messages.push(x.message);r.pendingIds=x.pendingIds;r.lastActivityAt=x.lastActivityAt;r.draft='';delete r.rerollCompare;if(x.photo){base.messagePhotos||={};base.messagePhotos[x.message.id]=x.photo;}}
   base.rev=j.rev;return{world:base,journal:j,held};
  }throw Error('다른 버전 또는 탭의 저장 기록이 충돌했습니다. 기존 기록은 유지됩니다.');}
+ // Restore commits use one temporary record per RP. The old before-restore key
+ // is untouched until the new world has durably committed its token.
+ restoreKey(id){return 'restore-journal:'+id;}
+ // `committed`: this restore already knows that the new world is stored, so nothing is read back.
+ async recoverRestoreLocked(id,record=undefined,committed=false){
+  const pending=record===undefined?await this.rawGet(this.restoreKey(id)):record;
+  if(!pending)return;
+  if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
+  if(committed)await this.rawSet('before-restore:'+id,pending.before);
+  else{
+   const current=await this.rawGet('world:'+id);
+   if(current?.restoreCommit===pending.token){
+    const previous=await this.rawGet('before-restore:'+id);
+    if(!C.Guard.eq(previous,pending.before))await this.rawSet('before-restore:'+id,pending.before);
+   }
+  }
+  // No matching world commit: the prior world and before-restore were never replaced.
+  await this.rawSet(this.restoreKey(id),null);
+ }
+ // Inspect the existing restore slot under the world lock; no new durable record.
+ async restoreArchiveLocked(id){
+  const pending=await this.rawGet(this.restoreKey(id)),previous=await this.rawGet('before-restore:'+id);
+  if(!pending)return {before:previous,archivePending:false,cleanupPending:false,canReplace:true};
+  if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
+  const {world}=await this.readWorldData(id);
+  if(world?.restoreCommit!==pending.token)return {before:previous,archivePending:false,cleanupPending:true,canReplace:true};
+  const published=C.Guard.eq(previous,pending.before);
+  return {before:pending.before,archivePending:!published,cleanupPending:published,canReplace:published};
+ }
+ async beforeRestore(id){return this.lock('world:'+id,async()=>{await this.retryRestoreLocked(id);return this.restoreArchiveLocked(id);});}
+ async retryRestoreLocked(id){
+  try{await this.recoverRestoreLocked(id);this.restoreRecoveryError=null;}
+  catch(error){this.restoreRecoveryError=error;} // Keep the temporary record for retry.
+ }
+ async readWorldLocked(id){await this.retryRestoreLocked(id);return this.readWorldData(id);}
+ async readWorld(id){
+  const pending=await this.rawGet(this.restoreKey(id));
+  if(pending)await this.lock('world:'+id,()=>this.retryRestoreLocked(id));
+  return this.readWorldData(id);
+ }
+ // Only backend read failures are retryable here; journal/token validation stays authoritative.
+ // `known`: the body that confirmed a lost acknowledgement; it replaces only the first body read.
+ async readRestoredWorld(id,token,prior=null,known=null){
+  for(let attempt=0;attempt<2;attempt++){
+   let readError=false;
+   try{
+    const {world}=await this.readWorldData(id,async key=>{
+     if(known&&key==='world:'+id){const body=known;known=null;return body;}
+     try{return await this.rawGet(key);}catch(error){readError=true;throw error;}
+    });
+    if(world?.restoreCommit!==token){if(prior&&world&&world.rev===prior.rev&&world.sourceHash===prior.sourceHash&&world.restoreCommit===prior.restoreCommit&&(!prior.world||C.Guard.eq(world,prior.world)))return null;throw Error('복원 본체의 저장 결과를 확인할 수 없습니다. 기존 자료는 유지됩니다.');}
+    return world;
+   }catch(error){
+    if(!readError)throw error;
+    if(attempt===0)continue;
+    throw Object.assign(Error('복원 저장 이후 현재 자료를 확인하지 못했어요. 읽기가 가능해지면 같은 화면에서 다시 확인합니다.',{cause:error}),{code:'restore_read_pending'});
+   }
+  }
+ }
+ async restoreWorld(id,expectedRev,makeNext,stage=null,onApplied=null){
+  return this.lock('world:'+id,async()=>{
+   // Reuse the slot only when its before-data is published or its world never committed.
+   try{await this.recoverRestoreLocked(id);}
+   catch(error){
+    let previous;try{previous=await this.restoreArchiveLocked(id);}catch{throw error;}
+    if(!previous.canReplace)throw Error('복원 전 자료 보관을 완료하지 못해 새 복원을 적용하지 않았어요. 이전 임시 자료는 유지됩니다. '+(error.message||String(error)));
+   }
+   const {world:current,journal,held}=await this.readWorldData(id);
+   if(!current||current.rev!==expectedRev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');
+   const next=await makeNext(current);
+   if(stage)await stage(next);
+   let before=current;
+   if(held){before={...current};for(const list of ['rooms','trash'])if(held[list].length){before[list]=(current[list]||[]).slice();for(const {row,index}of held[list])before[list].splice(index,0,row);}}
+   const token=crypto.randomUUID(),pending={schema:1,worldId:id,token,before};
+   await this.rawSet(this.restoreKey(id),pending);
+   const target={...next,rev:current.rev,restoreCommit:token};
+   let stored=null;
+   try{await this.writeWorld(target,current,journal,null,held);}
+   catch(error){
+    // A manager may commit and then lose the acknowledgement. Inspect the token.
+    try{stored=await this.rawGet('world:'+id);}catch(readError){
+     const pendingError=Object.assign(Error('복원 본체 저장 결과를 확인하지 못했어요. 읽기가 가능해지면 같은 화면에서 다시 확인합니다.',{cause:readError}),{code:'restore_read_pending',restoreRead:{id,token,prior:{rev:current.rev,sourceHash:current.sourceHash,restoreCommit:current.restoreCommit,world:current},status:{unknown:true,error}}});
+     throw pendingError;
+    }
+    if(stored?.restoreCommit!==token){try{await this.rawSet(this.restoreKey(id),null);}catch{}throw error;}
+   }
+   let status={archivePending:false,cleanupPending:false};
+   try{await this.recoverRestoreLocked(id,pending,true);this.restoreRecoveryError=null;}
+   catch(error){
+    this.restoreRecoveryError=error;
+    try{
+     const state=await this.restoreArchiveLocked(id);
+     status={archivePending:state.archivePending,cleanupPending:state.cleanupPending,error};
+     if(!state.archivePending&&!state.cleanupPending&&C.Guard.eq(state.before,pending.before)){status={archivePending:false,cleanupPending:false};this.restoreRecoveryError=null;}
+    }catch{status={unknown:true,error};}
+   }
+   // Acknowledged save: the world just written is the restored world. Lost acknowledgement:
+   // validate the stored world as before, starting from the body that confirmed the token.
+   let saved=target;
+   if(stored)try{saved=await this.readRestoredWorld(id,token,null,stored);}
+   catch(error){if(error.code==='restore_read_pending')error.restoreRead={id,token,status};throw error;}
+   if(onApplied)onApplied(saved,status);
+   else if(status.error)throw status.error;
+   return saved;
+  });
+ }
+
  async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;return this.rawGet(key)}
- async prepareSend(w){return this.lock('world:'+w.id,async()=>{
-  const {world,journal}=await this.readWorld(w.id);
+ async prepareSend(w,{compact=false,unbuilt=compact,confirmed=compact}={}){return this.lock('world:'+w.id,async()=>{
+  let {world,journal,held}=await this.readWorldLocked(w.id);
+  const recovering=this.unconfirmedUnbuilt.has(w);
+  const adopt=next=>{Object.assign(w,next);for(const k of ['pendingReroll','pendingSource','syncStats'])if(!Object.hasOwn(next,k))delete w[k];};
+  if(compact&&world&&(world.rev!==w.rev||world.sourceHash!==w.sourceHash)){if(recovering)adopt(world);else Object.assign(w,world);}
   if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash){
    throw Object.assign(Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.'),{code:'send_journal_world_changed'});
   }
-  if(!journal||journal.folding)await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});
+  if(recovering)this.unconfirmedUnbuilt.delete(w);
+  let unusedSave=false;
+  if(compact){
+   let next=null;try{if(confirmed&&world.memory.source.through!==null)next=await V.compactConfirmed(world);}catch{} // Cleanup uncertainty never blocks use.
+   if(!next&&unbuilt&&!recovering&&world.memory.source.through===null&&!held?.rooms?.length&&!held?.trash?.length&&!journal?.entries?.length){
+    let cleared=null;
+    try{
+     cleared=await V.compactUnbuilt(world);
+     if(cleared&&(await this.rawGet('memory-job:'+w.id)||await this.rawGet('memory-recovery:'+w.id)||
+        await this.rawGet('injection-journal:'+w.id)||await this.rawGet(this.restoreKey(w.id))))cleared=null;
+    }catch(error){this.cleanupError=error;cleared=null;}
+    if(!cleared&&world.snapshots?.length&&world.snapshots.every(s=>s?.kind!=='platform')){
+     try{
+      const snapshots=await V.compactUnbuiltTxt(world);
+      if(snapshots&&!await this.rawGet('memory-job:'+w.id)&&!await this.rawGet('memory-recovery:'+w.id)&&
+         !await this.rawGet('injection-journal:'+w.id)&&!await this.rawGet(this.restoreKey(w.id))){
+       const base=await this.rawGet('world:'+w.id);
+       if(base&&C.Guard.eq(base.snapshots,world.snapshots)&&base.sourceHash===world.sourceHash){
+        try{await this.rawSet('world:'+w.id,{...base,snapshots});this.cleanupError=null;world.snapshots=snapshots;w.snapshots=snapshots;}
+        catch(error){
+         this.cleanupError=error;
+         try{const saved=await this.rawGet('world:'+w.id);if(saved&&saved.rev===base.rev&&C.Guard.eq(saved.snapshots,snapshots)){world.snapshots=snapshots;w.snapshots=snapshots;}}
+         catch{world.snapshots=snapshots;w.snapshots=snapshots;}
+        }
+       }
+      }
+     }catch(error){this.cleanupError=error;}
+    }
+    if(cleared){
+     unusedSave=true;
+     // The source basis changes, unlike snapshot-only compaction. Reuse the
+     // ordinary full-write revision and empty-journal folding protocol.
+     try{await this.writeWorld(cleared,world,journal,null,held);adopt(cleared);world=cleared;if(journal)journal={...journal,folding:false};this.cleanupError=null;}
+     catch(error){
+      this.cleanupError=error;
+      try{({world,journal,held}=await this.readWorldLocked(w.id));adopt(world);}
+      catch{
+       // Unknown acknowledgement and unavailable confirmation: retain the
+       // old screen and automatically adopt verified state before using it.
+       // Never manufacture a journal on an unconfirmed source/revision.
+       this.unconfirmedUnbuilt.add(w);return;
+      }
+     }
+    }
+   }
+   if(next){
+    try{await this.writeWorld(next,world,journal,null,held);Object.assign(w,next);world=next;journal=null;}
+    catch(error){this.cleanupError=error;({world,journal,held}=await this.readWorldLocked(w.id));Object.assign(w,world);}
+   }
+  }
+  if(!journal||journal.folding){
+   try{await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});}
+   catch(error){if(!unusedSave&&!recovering)throw error;this.cleanupError=error;}
+  }
  })}
+ // Drop redundant source copies of a used RP once its launcher is ready. The search runs on the
+ // screen object without the lock; the write replaces only the copy list of the latest stored RP.
+ // The revision and the send journal stay as they are.
+ async settleConfirmed(w,current=()=>true){
+  const before=w?.snapshots;
+  if(w?.memory?.source?.through==null||this.settled.get(w)===before||V.bodies(w)<=1)return false;
+  let next=null;try{next=await V.compactConfirmed(w);}catch{} // Cleanup uncertainty never blocks use.
+  if(w.snapshots!==before)return false;
+  if(!next){this.settled.set(w,before);return false;}
+  return this.lock('world:'+w.id,async()=>{
+   if(!current()||w.snapshots!==before)return false;
+   const base=await this.rawGet('world:'+w.id);
+   // Something newer is stored: leave it. The screen object gets a new copy list when it adopts that RP.
+   this.settled.set(w,before);
+   if(!base||!V.sameEvidence(w,base)||!V.sameCopies(w,base))return false;
+   try{await this.rawSet('world:'+w.id,{...base,snapshots:next.snapshots});}catch(error){this.cleanupError=error;return false;}
+   w.snapshots=next.snapshots;this.settled.set(w,next.snapshots);return true;
+  });
+ }
  async snapshotWorld(id,sent=null,signal){return this.lock('world:'+id,async()=>{
   if(sent?.world.id===id){
    const journal=await C.abortable(this.rawGet(this.journalKey(id)),signal);
@@ -2304,14 +2846,14 @@ class Storage{
       Array.isArray(journal.entries)&&journal.rev===journal.baseRev+journal.entries.length&&
       journal.entries.at(-1)?.message?.id===sent.messageId)return sent.world;
   }
-  const {world}=await C.abortable(this.readWorld(id),signal);return world;
+  const {world}=await C.abortable(this.readWorldLocked(id),signal);return world;
  },signal);}
  async saveSend(w,r,m,stats={},rebase=null,beforeWrite=null,signal){return this.lock('world:'+w.id,async()=>{const k=this.journalKey(w.id),clock=()=>performance.now(),start=clock();let j=rebase&&!rebase.lazy?null:await C.abortable(this.rawGet(k),signal);if(!rebase||rebase.lazy)stats.journalReadMs=clock()-start;
   // Concurrent conversation: validate the exact pre-send room against the latest folded world.
   // Keep the durable small send journal, even when a memory checkpoint has advanced the revision.
   let latest=null;
-  if(rebase&&(!rebase.lazy||!j||j.folding||j.rev!==w.rev||j.sourceHash!==w.sourceHash)){const read=await C.abortable(this.readWorld(w.id),signal);stats.baseReadMs=clock()-start;latest=read.world;if(!latest)throw Error('RP를 찾을 수 없습니다.');await C.abortable(rebase.verify(latest),signal);j=read.journal?{...read.journal,folding:false}:{schema:1,baseRev:latest.rev,rev:latest.rev,sourceHash:latest.sourceHash,entries:[],folding:false};}
-  if(!j||j.folding){const t=clock(),{world,journal}=await C.abortable(this.readWorld(w.id),signal);stats.baseReadMs=clock()-t;if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');j=journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false};}
+  if(rebase&&(!rebase.lazy||!j||j.folding||j.rev!==w.rev||j.sourceHash!==w.sourceHash)){const read=await C.abortable(this.readWorldLocked(w.id),signal);stats.baseReadMs=clock()-start;latest=read.world;if(!latest)throw Error('RP를 찾을 수 없습니다.');await C.abortable(rebase.verify(latest),signal);j=read.journal?{...read.journal,folding:false}:{schema:1,baseRev:latest.rev,rev:latest.rev,sourceHash:latest.sourceHash,entries:[],folding:false};}
+  if(!j||j.folding){const t=clock(),{world,journal}=await C.abortable(this.readWorldLocked(w.id),signal);stats.baseReadMs=clock()-t;if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');j=journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false};}
   if(j.schema!==1||!Array.isArray(j.entries)||j.rev!==(latest||w).rev||j.sourceHash!==(latest||w).sourceHash||j.rev!==j.baseRev+j.entries.length)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');
   if(r.messages.at(-1)!==m)throw Error('발신 메시지가 변경되었습니다.');const entry={roomId:r.id,anchor:r.messages.at(-2)?.id??null,message:m,pendingIds:[...r.pendingIds],lastActivityAt:r.lastActivityAt,...(m.photo?{photo:w.messagePhotos[m.id]}:{})};const next={...j,rev:j.rev+1,entries:[...j.entries,entry]};const t=clock();if(signal?.aborted||beforeWrite?.()===false)return null;await this.rawSet(k,next);stats.journalWriteMs=clock()-t;stats.journalEntries=next.entries.length;w.rev=next.rev;
   if(latest){const live=latest.rooms.find(x=>x.id===entry.roomId);live.messages.push(structuredClone(entry.message));live.pendingIds=entry.pendingIds;live.lastActivityAt=entry.lastActivityAt;live.draft='';delete live.rerollCompare;if(entry.photo){latest.messagePhotos||={};latest.messagePhotos[entry.message.id]=entry.photo;}latest.rev=next.rev;rebase.committed(latest);}
@@ -2328,10 +2870,10 @@ class Storage{
  async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{const current=await this.get(PREFERENCES)||preferencesOf(settings),picked=preferencesOf(settings);for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];await this.set(PREFERENCES,current);return preferencesOf(current)})}
  async add(w){return this.lock('worlds',async()=>{const ids=await this.worlds();if(ids.some(x=>x.id===w.id))throw Error('같은 RP ID가 있습니다.');await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);return w})}
  async saveVerified(w,rev,sourceHash,stopped=()=>false){return this.save(w,{rev,sourceHash,stopped});}
- async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorld(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(old&&old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
+ async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorldLocked(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(old&&old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
  async updateWorld(id,change,stopped,committed){
   return this.lock('world:'+id,async()=>{
-   const {world,journal,held}=await this.readWorld(id);if(!world)throw Error('RP를 찾을 수 없습니다.');
+   const {world,journal,held}=await this.readWorldLocked(id);if(!world)throw Error('RP를 찾을 수 없습니다.');
    const rev=world.rev,next=await change(world);
    // A validated no-op still adopts the latest record without advancing its revision.
    if(next===null){if(stopped?.())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});committed?.(world,rev);return world;}
@@ -2345,6 +2887,7 @@ class Storage{
   // Never discard a durable journal before the new full snapshot is committed.
   if(journal)await this.rawSet(k,{...journal,folding:true});
   check();
+  if(V.keepsCompacted(w,old))w.snapshots=old.snapshots;
   const stored={...w,rev:nextRev};
   if(held)for(const list of ['rooms','trash']){
    if(!held[list].length)continue;
@@ -2536,7 +3079,7 @@ async function fromMessages(messages,worldId,injections=[],built=[],priorThrough
   if(!pcMessage&&!aiMessage||candidates&&!aiMessage&&n>priorThrough)continue;
   const m=aiMessage||pcMessage,rawPC=pcMessage?.text||'',rawAI=aiMessage?.text||'',pc=V.splitMetadata(rawPC),ai=V.splitMetadata(rawAI,injections,aiMessage?.id||null),match=rawAI.match(/\b(20\d{2})[.\-](\d{1,2})[.\-](\d{1,2})\.[^│\n]*?\b(\d{1,2}):(\d{2})/)||rawAI.match(/\[\s*│\s*(\d{4})[.\-](\d{1,2})[.\-](\d{1,2})\.[^│\n]*?\b(\d{1,2}):(\d{2})/),date=match?`${match[1]}-${match[2].padStart(2,'0')}-${match[3].padStart(2,'0')} ${match[4].padStart(2,'0')}:${match[5]}`:'';
   const t={n,id:worldId+':'+m.id,pc:pc.body,ai:ai.body,date,raw:{pc:rawPC,ai:rawAI},metadata:[...pc.metadata,...ai.metadata],messageIds:{pc:pcMessage?.id||null,ai:aiMessage?.id||null},turnId:m.turnId,parentTurnId:m.parentTurnId};
-  t.hash=await V.hash(JSON.stringify([t.id,t.pc,t.ai,t.date]));logical.push(t);
+  t.hash='';logical.push(t);
  }
  await V.attachCanonical(logical,injections);
  const cutoff=Math.min(firstPending??Infinity,firstUnresolved??Infinity);
@@ -2636,8 +3179,8 @@ class Injection{
   if(!this.adapter.canWrite)throw Error(this.adapter.reason);
   const prev=replaceId?w.injections.find(x=>x.id===replaceId&&x.state==='active'):null;
   if(replaceId&&!prev)throw Error('교체할 주입 기록이 없습니다.');
-  const dup=w.injections.filter(x=>x.state==='active'&&x.id!==replaceId).flatMap(x=>x.messageIds);
-  if(selected.some(id=>dup.includes(id)))throw Error('이미 주입한 메시지가 포함되어 있습니다.');
+  const dup=V.injectedMessageIds(w,r,replaceId);
+  if(selected.some(id=>dup.has(id)))throw Error('이미 주입한 메시지가 포함되어 있습니다.');
   if(!selected.length||selected.some(id=>!r.messages.some(m=>m.id===id)))throw Error('주입할 메시지를 확인하세요.');
   if(r.messages.some(m=>selected.includes(m.id)&&m.photo&&!m.photoDescription))throw Error('사진 설명을 입력한 뒤 주입하세요.');
   const current=await this.adapter.latest(w.id);if(current.worldId!==w.id||current.role!=='assistant')throw Error('현재 RP 또는 직전 AI 답변이 다릅니다.');
@@ -2690,9 +3233,17 @@ function snapshot(rows){
  return{top:list[0]||null,ai:ai||null,user:user||null,list};
 }
 class GenerationWatch{
- constructor({readLatest=null,currentWorld=()=>null,now=()=>Date.now(),setTimer=setTimeout,clearTimer=clearTimeout,quietMs=30000,readTimeoutMs=12000}={}){
-  this.reader=readLatest;this.currentWorld=currentWorld;this.now=now;this.setTimer=setTimer;this.clearTimer=clearTimer;this.quietMs=quietMs;this.readTimeoutMs=readTimeoutMs;
-  this.requests=new Map();this.snapshots=new Map();this.listeners=new Set();this.sockets=new Map();this.journal=[];this.sequence=0;this.socketSequence=0;this.installed=false;this.disposed=false;this.observed=0;
+ constructor({readLatest=null,currentWorld=()=>null,now=()=>Date.now(),setTimer=setTimeout,clearTimer=clearTimeout,quietMs=30000,readTimeoutMs=12000,watchWorld=undefined}={}){
+  this.reader=readLatest;this.currentWorld=currentWorld;this.now=now;this.setTimer=(fn,ms)=>setTimer(fn,ms);this.clearTimer=id=>clearTimer(id);this.quietMs=quietMs;this.readTimeoutMs=readTimeoutMs;
+  this.requests=new Map();this.snapshots=new Map();this.listeners=new Set();this.sockets=new Map();this.journal=[];this.sequence=0;this.socketSequence=0;this.installed=false;this.disposed=false;this.observed=0;this.watchWorld=watchWorld;this.watchEpoch=0;
+ }
+ allows(id){return !this.disposed&&this.currentWorld()===id&&(this.watchWorld===undefined||this.watchWorld===id);}
+ setWatchWorld(id){
+  if(this.watchWorld===id)return false;this.watchWorld=id;this.watchEpoch++;this.sequence++;
+  for(const [worldId,r] of this.requests)this.remove(worldId,r.token,'watch-disabled');
+  this.snapshots.clear();
+  for(const [socket,h] of this.sockets){socket.removeEventListener('message',h.onmessage);socket.removeEventListener('close',h.onclose);}
+  this.sockets.clear();return true;
  }
  record(type,data={}){this.journal.push({at:this.now(),type,...data});if(this.journal.length>100)this.journal.shift();}
  emit(worldId,reason){queueMicrotask(()=>{if(this.disposed)return;for(const fn of this.listeners)try{fn({worldId,reason,state:this.state(worldId)});}catch{}});}
@@ -2706,9 +3257,9 @@ class GenerationWatch{
   let timer;try{return await Promise.race([Promise.resolve().then(()=>this.reader(worldId)).then(snapshot),new Promise((_,reject)=>{timer=this.setTimer(()=>reject(Error('서버 조회 시간 초과')),this.readTimeoutMs);})]);}finally{this.clearTimer(timer);}
  }
  async prime(worldId){
-  if(!worldId||this.requests.has(worldId))return;
+  if(!worldId||!this.allows(worldId)||this.requests.has(worldId))return;
   const version=this.sequence;
-  try{const latest=await this.read(worldId);if(!this.disposed&&this.currentWorld()===worldId&&version===this.sequence&&!this.requests.has(worldId)){this.snapshots.set(worldId,latest);this.record('baseline',{worldId});}}catch{this.record('baseline-unavailable',{worldId});}
+  try{const latest=await this.read(worldId);if(this.allows(worldId)&&version===this.sequence&&!this.requests.has(worldId)){this.snapshots.set(worldId,latest);this.record('baseline',{worldId});}}catch{this.record('baseline-unavailable',{worldId});}
  }
  attach(socket){
   if(this.sockets.has(socket))return this.sockets.get(socket).id;
@@ -2748,9 +3299,10 @@ class GenerationWatch{
   try{proto.send=observedSend;if(proto.send!==observedSend)throw Error('not installed');this.installed=true;this.uninstall=()=>{if(proto.send===observedSend)proto.send=previous;};this.record('installed');return true;}catch{this.record('unavailable');return false;}
  }
  outgoing(socket,data){
+  if(!this.allows(this.currentWorld()))return null;
   const p=packet(data);if(p?.type!=='2'||!['send','reroll'].includes(p.values[0]))return null;
   const payload=p.values[1],chatId=payload?.chatId;if(typeof chatId!=='string'||!chatId)return null;
-  const worldId='crack:'+chatId;if(this.currentWorld()!==worldId||socket.readyState>=2)return null;
+  const worldId='crack:'+chatId;if(!this.allows(worldId)||socket.readyState>=2)return null;
   const socketId=this.attach(socket),previous=this.requests.get(worldId),kind=p.values[0];
   if(previous)this.clearTimer(previous.timer);
   const baseline=previous?.baseline||this.snapshots.get(worldId)||null;
@@ -2777,11 +3329,12 @@ class GenerationWatch{
   r.timer=this.setTimer(onQuiet,this.quietMs);
  }
  incoming(socket,data){
+  if(!this.requests.size||!this.allows(this.currentWorld()))return;
   const p=packet(data);if(!p)return;
   if(p.type==='3'){
    if(!p.ack)return;
    for(const [worldId,r] of this.requests){
-    if(r.socket!==socket||r.ack!==p.ack)continue;
+    if(r.socket!==socket||r.ack!==p.ack||!this.allows(worldId))continue;
     const response=p.values[0],ok=response&&response.error==null&&((typeof response.result==='string'&&response.result.toLowerCase()==='success')||(response.result==null&&response.success===true));
     r.acknowledged=!!ok;this.record('ack',{worldId,token:r.token,socket:r.socketId,ack:r.ack,ok:!!ok});
     if(!ok){r.status='uncertain';r.reason='ack-unconfirmed';this.clearTimer(r.timer);}this.emit(worldId,ok?'ack':'uncertain');
@@ -2789,7 +3342,7 @@ class GenerationWatch{
   }
   const [event,payload]=p.values,raw=payload?.data||payload,chatId=raw?.chatId??payload?.chatId;
   const explicit=typeof chatId==='string',worldId=explicit?'crack:'+chatId:this.currentWorld(),r=this.requests.get(worldId);
-  if(!r||r.socket!==socket||this.currentWorld()!==worldId)return;
+  if(!r||r.socket!==socket||!this.allows(worldId))return;
   if(event==='characterMessageGenerating'){
    r.status='waiting';r.reason='native-progress';this.waitForProgress(r);this.emit(worldId,'progress');return;
   }
@@ -2867,7 +3420,7 @@ class GenerationWatch{
  }
  token(worldId){return this.requests.get(worldId)?.token??null;}
  observe(worldId,rows,token,reason='confirmed-sync'){
-  if(this.disposed||this.currentWorld()!==worldId||this.token(worldId)!==token)return {released:false,stale:true};
+  if(!this.allows(worldId)||this.token(worldId)!==token)return {released:false,stale:true};
   const latest=snapshot(rows);this.snapshots.set(worldId,latest);
   const r=this.requests.get(worldId);
   if(!r)return {released:false};
@@ -2879,7 +3432,7 @@ class GenerationWatch{
  }
  async recheck(worldId,token=this.token(worldId)){
   const r=this.requests.get(worldId);
-  if(!r||r.token!==token||this.currentWorld()!==worldId)return{released:false,stale:true};
+  if(!r||r.token!==token||!this.allows(worldId))return{released:false,stale:true};
   if(r.reading)return r.reading;
   const task=(async()=>{
    try{
@@ -3738,6 +4291,7 @@ async function finalMemoryWorld(w,working,migratedOverrides,runId){
  final.memoryInvalid={experiences:[],current:[]};final.scopeEpoch=(w.scopeEpoch||0)+1;
  const memoryHash=await fingerprint(final.memory);
  final.lastMemoryFinal={runId,sourceHash:w.sourceHash,sourceRevision:w.sourceRevision||0,editEpoch:w.memoryEditEpoch||0,through:working.source.through,memoryHash};
+ await V.captureConfirmed(final);
  return final;
 }
 const ITEM_RECOVERY_GUIDE=`[오류 항목만 보완]
@@ -3773,6 +4327,7 @@ async function savedItemJob(w,row,pending){
 // Copy only at final promotion; keep active room object identities for existing UI references.
 function adoptFinal(w,next){V.normalizeRoomReferences(w);V.normalizeRoomReferences(next);const old=new Map(V.allRooms(w).map(r=>[r.id,r]));const adopt=r=>{const found=old.get(r.id);if(!found)return r;for(const k of Object.keys(found))if(!(k in r))delete found[k];return Object.assign(found,r);};next.rooms=next.rooms.map(adopt);next.trash=(next.trash||[]).map(x=>({...x,room:adopt(x.room)}));Object.assign(w,next);}
 
+const buildDisplayPlans=new WeakMap();
 const blockingStage=stage=>['paused','stopped','failed','interrupted','elsewhere'].includes(stage);
 const abortable=C.abortable;
 function jobError(e){const row=e?.rpmDiagnostic;const code=diagnosticCode(row?.code||e?.code);const message=({auth_lock_timeout:'AI 인증 잠금 대기 시간이 초과되었어요.',auth_processing_timeout:'AI 인증 처리 시간이 초과되었어요.',network:'AI 네트워크 연결에 실패했어요.',timeout:'AI 응답 시간이 초과되었어요.',reauth_required:'구독 인증을 다시 연결해야 해요.',pending_write:'완료 응답을 로컬에 저장하지 못했어요.',invalid_json:Object.hasOwn(R.jsonIssues,row?.jsonIssue)?R.jsonIssues[row.jsonIssue]:'완료 응답의 JSON 형식을 확인할 수 없어요.',proof_missing:'신규·변경 기억의 근거가 누락되었어요.',response_contract:'기억 응답 계약이 일치하지 않아요.',protected_edit_conflict:'수동 정정/잠금과 충돌하는 변경이 있어요.',stale_pending:'저장된 응답의 기준이 변경되었어요. 자동 적용하지 않습니다.',checkpoint_write:'구간 체크포인트를 저장하지 못했어요.',finalize_write:'완료한 기억의 최종 저장에 실패했어요.',pending_cleanup:'저장된 응답 정리에 실패했어요. 완료 구간은 유지됩니다.'})[code]||'기억 정리 중 오류가 발생했어요.';return message+(code?' ('+code+')':'')+' 완료한 구간은 보존됩니다.';}
@@ -3888,6 +4443,7 @@ class Service{
  }
  // Existing verified reply snapshot recovery is also available to PC clocks after an upgrade.
  async resolveSceneClock(w,signal){
+  if(V.confirmedSnapshot(w))return V.sceneClock(w);
   if(!V.sceneClockNeedsRecovery(w)||(!Object.keys(w.builtTurnBeforeAppend||{}).length&&(w.snapshots?.length||0)<2))return V.sceneClock(w);
   const index=await C.abortable(this.replyIndex(w),signal);
   return V.sceneClockFromSource(index.turns);
@@ -3913,6 +4469,7 @@ class Service{
   },()=>signal?.aborted,next=>adoptConversation(live,next));
  }
  memoryState(id){return this.memoryJobs.get(id)||null}
+ memoryDisplayPlan(id){const x=buildDisplayPlans.get(this)?.get(id);return x?.runId===this.memoryState(id)?.runId?x.kind:null;}
  memoryUpdate(id,patch){const old=this.memoryJobs.get(id)||{};const next={...old,...patch};if(patch.stage&&patch.stage!==old.stage){next.stageAt=Date.now();this.diagnostics?.step(id,patch.stage);}this.memoryJobs.set(id,next);this.onmemory(id,next);return next}
  // Small per-RP job journal. Writes are serialized, never a timer or prompt snapshot.
  persistJob(id){const j=this.memoryState(id);if(!j)return Promise.resolve();const row={...j};const next=(this.jobWrites.get(id)||Promise.resolve()).catch(()=>{}).then(()=>this.storage.set(jobKey(id),row));this.jobWrites.set(id,next);next.finally(()=>{if(this.jobWrites.get(id)===next)this.jobWrites.delete(id)}).catch(()=>{});return next}
@@ -3971,6 +4528,12 @@ class Service{
    return out;
   };
   if(!this.storage.tryLock)return read();const data=await this.storage.tryLock(jobKey(id),read);if(!data)throw Error('다른 탭에서 기억을 정리 중입니다.');return data;
+ }
+ async restoreResponseState(w){
+  const pending=await this.storage.get(recoveryKey(w.id));if(!pending)return 'none';
+  if(typeof pending.raw!=='string'||!pending.signature)return 'unknown';
+  if(pending.signature.worldId!==w.id||Number.isInteger(pending.signature.editEpoch)&&pending.signature.editEpoch!==(w.memoryEditEpoch||0)||pending.signature.sourceHash!==w.sourceHash)return 'stale';
+  return 'unknown';
  }
  async clearJob(id){if(this.busy.has(id)||this.memoryActive(id))throw Error('진행 중인 작업을 먼저 종료하세요.');const clear=async()=>{receivedInbox.get(this)?.delete(id);await (this.jobWrites.get(id)||Promise.resolve()).catch(()=>{});await this.storage.set(recoveryKey(id),null);await this.storage.set(jobKey(id),null);this.memoryJobs.delete(id);this.onmemory(id,null);return true;};if(!this.storage.tryLock)return clear();if(!await this.storage.tryLock(jobKey(id),clear))throw Error('다른 탭에서 기억을 정리 중입니다.');}
  // Rebuild the failed request locally, including settings and the latest compatible checkpoint.
@@ -4232,15 +4795,8 @@ class Service{
   let transition=null;
   if((await this.currentRecoveryEntries(w)).some(r=>r.workOnly)){
    const source=w.memory.source;
-   let activeTurns=null;
-   const candidates=[w.turns,...w.snapshots.slice().reverse().map(s=>s.raw).filter(raw=>typeof raw==='string'&&raw.trim())];
-   for(const data of candidates){
-    const turns=Array.isArray(data)?data:(await V.ingest(data,w.id,w.injections)).turns;
-    const prefix=turns.filter(t=>t.n<=source.through);
-    if(!prefix.length||!R.eq(await V.source(prefix,w.id),source))continue;
-    activeTurns=prefix;
-    break;
-   }
+   const confirmed=await V.findConfirmed(w),preserved=confirmed?await V.readConfirmed(w,confirmed):null;
+   const activeTurns=preserved?preserved.filter(t=>t.n>=source.from&&t.n<=source.through):null;
    transition={invalidFrom:w.invalidFrom,canonPendingFrom:w.canonPendingFrom,repairChange:w.repairChange,
     memoryInvalid:w.memoryInvalid,memory:w.memory,activeTurns,checkpoints:w.checkpoints};
   }
@@ -4270,6 +4826,7 @@ class Service{
     V.validateMemory(old,historical,source);
    }else if(!R.eq(old,current.memory))throw localFailure('stale_pending','이전 활성 기억의 기준 원문이 백업에 없어요.');
    w.memory=V.clone(old);w.invalidFrom=transition.invalidFrom;w.canonPendingFrom=transition.canonPendingFrom;
+   if(transition.activeTurns?.length)await V.captureConfirmed(w,transition.activeTurns);
    w.repairChange=V.clone(transition.repairChange);w.memoryInvalid=V.clone(transition.memoryInvalid);
    C.Guard.protectImport(current.memory,w.memory,w.turns);
    V.guardResetIdentity(w,w.memory);
@@ -4302,7 +4859,7 @@ class Service{
   }
   if(transition&&!restored.some(r=>r.entry.workOnly))throw localFailure('stale_pending','변경 구간의 복구 기준이 달라졌어요.');
   if(restored.length)w.memoryRecovery=restored.map(x=>x.entry);
-  await V.validateBackup({schema:V.BACKUP,worldId:w.id,world:w},w.id);
+  await V.validateBackup({schema:V.BACKUP,worldId:w.id,world:w},w.id,true);
   return restored;
  }
  async stageRecoveryRestore(w,records){
@@ -4496,6 +5053,7 @@ class Service{
      if(V.allRooms(fresh).some(r=>!r.identityArchive&&r.members.some(id=>!active.actors.some(a=>a.id===id))))throw stale();
      if(!entry.workOnly){
       next.memory=active;
+      if(!V.sameSource(active.source,fresh.memory.source)||!V.confirmedSnapshot(next))await V.captureConfirmed(next);
       next.scopeEpoch=(next.scopeEpoch||0)+1;
       V.reconnectArchivedRooms(next);
       V.rememberCheckpoint(next,active);
@@ -4615,7 +5173,7 @@ class Service{
    if(retryFresh&&!restartLight)receivedInbox.get(this)?.delete(w.id);
    const persistedJob=restartLight?null:await this.storage.get(jobKey(w.id));
    if(!pending&&!retryFresh&&persistedJob?.failureCode==='pending_write')throw localFailure('pending_write','저장되지 않은 완료 응답은 이 탭에서 다시 열 수 없어요.');
-   const recovered=await this.restoreSavedItemJob(w,persistedJob,pending);if(recovered){if(recovered.stage==='complete')return{paused:false,through:recovered.through};pending=null;}if(await finalMatches(w,persistedJob,pending)){await this.markJob(w.id,{...persistedJob,active:false,stage:'complete',through:w.memory.source.through,error:'',failureCode:null,failurePhase:null,recoveryAvailable:false,eta:null,pauseRequested:false,stopRequested:false});return{paused:false,through:w.memory.source.through};}const blocked=(await this.currentRecoveryEntries(w)).find(r=>r.blocked);
+   const recovered=await this.restoreSavedItemJob(w,persistedJob,pending);if(recovered){if(recovered.stage==='complete')return{paused:false,through:recovered.through};pending=null;}if(await finalMatches(w,persistedJob,pending)){await this.markJob(w.id,{...persistedJob,active:false,stage:'complete',endedAt:Date.now(),through:w.memory.source.through,error:'',failureCode:null,failurePhase:null,recoveryAvailable:false,eta:null,pauseRequested:false,stopRequested:false});return{paused:false,through:w.memory.source.through};}const blocked=(await this.currentRecoveryEntries(w)).find(r=>r.blocked);
    if(blocked&&!retryFresh){await this.markJob(w.id,{active:false,stage:'failed',recoveryAvailable:false,error:'보완 또는 재요청이 필요한 저장 응답이 있어요.'});return {paused:true,through:w.memory.source.through,partial:true};}
    if(blocked&&retryFresh){
     const record=await R.readRecord(this.storage,w,blocked);
@@ -4653,10 +5211,11 @@ class Service{
     // A timeout inside a split must not restore full-size requests halfway through the original range.
     if(Number.isSafeInteger(from)&&to>from)retry={to:Math.max(to,persistedJob.retrySplit?.to??to),limit:Math.floor((to-from+1)/2)};
    }
+   const allowTail=!pending&&!undurable&&!retryFresh&&!restartLight;
    let mode=memoryBuildMode(w,null,persistedJob,light);
    // This job has a durable inbox, an explicit fresh request, or no unresolved inbox failure.
    if(pending){const mark=w.lastMemoryCommit,cp=w.checkpoints.find(c=>c.through===pending.through&&c.commit?.opId===pending.opId);if(mark?.opId===pending.opId&&cp&&pending.signature?.worldId===w.id&&cp.commit.requestHash===pending.signature.requestHash&&cp.commit.guide===E.GUIDE_REV&&cp.memory.source.digest===pending.signature.digest&&cp.commit.resultHash===await fingerprint(cp.memory)){await this.storage.set(recoveryKey(w.id),null);pending=null;}}await this.markJob(w.id,{itemRepairAvailable:false,recoveryAvailable:!!pending,active:true,stage:'plan',kind:'build',concurrent:append,buildMode:mode,failureCode:null,runId:crypto.randomUUID(),engineRevision:E.GUIDE_REV,sourceHash,retrySplit:retry,startedAt:Date.now(),stageAt:Date.now(),endedAt:null,pauseRequested:false,stopRequested:false,from:null,to:null,phase:null,phaseAt:null,requestId:null,lastReceivedAt:null,failurePhase:null,through:w.memory.source.through,baseThrough:w.memory.source.through,total:w.turns.at(-1).n,doneCount:0,workCount:null,eta:null,error:''});
-   const texts=new WeakMap(),render=t=>{let value=texts.get(t);if(value===undefined){value=C.turnText(t);texts.set(t,value)}return value};const plan=await V.buildPlan(w,render);let {working,repair,remaining}=plan;mode=memoryBuildMode(w,repair,persistedJob,light);const groups=[];through=plan.through;const originalWorking=V.clone(working);const migratedOverrides=C.Guard.legacyOverrides(w,working);const timingKind=mode==='continue'?'update':mode,timingKey=timingSignature(w,E.GUIDE_REV+'|'+timingKind);let timings=[];try{const rows=await this.storage.get(TIMING_KEY);if(Array.isArray(rows))timings=rows}catch{};const logTexts=new WeakMap(),logRender=t=>{let x=logTexts.get(t);if(x===undefined){x=V.memoryTurnText(t);logTexts.set(t,x)}return x};const turnSizes=new Map(remaining.map(t=>[t,JSON.stringify(logRender(t)).length+1]));let remainingBytes=[...turnSizes.values()].reduce((a,b)=>a+b,0);await this.markJob(w.id,{through:through>=0?through:null,baseThrough:through,workCount:remaining.length,stage:'prepare'});
+   const texts=new WeakMap(),render=t=>{let value=texts.get(t);if(value===undefined){value=C.turnText(t);texts.set(t,value)}return value};const plan=await V.buildPlan(w,render);if(!buildDisplayPlans.has(this))buildDisplayPlans.set(this,new Map());buildDisplayPlans.get(this).set(w.id,{runId:this.memoryState(w.id).runId,kind:plan.restored?plan.through<w.memory.source.through?'rewind':'align':plan.repair&&w.memory.source.through!=null&&(w.turns.at(-1)?.n??-1)<w.memory.source.through?'rewind':null});let {working,repair,remaining}=plan;mode=memoryBuildMode(w,repair,persistedJob,light);const groups=[];through=plan.through;const originalWorking=V.clone(working);const migratedOverrides=C.Guard.legacyOverrides(w,working);const timingKind=mode==='continue'?'update':mode,timingKey=timingSignature(w,E.GUIDE_REV+'|'+timingKind);let timings=[];try{const rows=await this.storage.get(TIMING_KEY);if(Array.isArray(rows))timings=rows}catch{};const logTexts=new WeakMap(),logRender=t=>{let x=logTexts.get(t);if(x===undefined){x=V.memoryTurnText(t);logTexts.set(t,x)}return x};const turnSizes=new Map(remaining.map(t=>[t,JSON.stringify(logRender(t)).length+1]));let remainingBytes=[...turnSizes.values()].reduce((a,b)=>a+b,0);await this.markJob(w.id,{through:through>=0?through:null,baseThrough:through,workCount:remaining.length,stage:'prepare'});
    // Previous excerpts are already local evidence, not input to every subsequent analysis.
    if(!remaining.length&&!repair&&working.source.through!==w.turns.at(-1).n)throw Error('미정리 범위가 없습니다.');
    if(!remaining.length&&w.memory.source.through===through&&w.invalidFrom===null&&w.canonPendingFrom==null&&C.Guard.eq(w.memory,originalWorking)&&!pending)throw Error('미정리 범위가 없습니다.');if(pending&&!remaining.length&&!repair)throw localFailure('stale_pending','복구 응답에 해당하는 미완료 구간이 없습니다.');
@@ -4682,7 +5241,7 @@ class Service{
      const context={working,input,guide,guideRepair,mode,contextCanonRisk:planned.contextCanonRisk};
      const recovered=await this.recoverMemoryResponse(w,pending,context,verify,error,migratedOverrides,this.memoryState(w.id).runId,stop,
       merge?async makeNext=>{
-       if(checkSource)await abortable(checkSource(w),ctrl.signal);
+       if(checkSource)await abortable(checkSource(w,allowTail),ctrl.signal);
        const saved=await this.saveMemory(live,w,basis,guide,stop,makeNext,guideRepair,mode);
        adoptFinal(w,{...V.clone(saved),settings:w.settings});
       }:null,remaining.length>group.length);
@@ -4699,7 +5258,7 @@ class Service{
      }
     }
     if(stop())return await finishStop();this.memoryUpdate(w.id,{stage:'saving'});failureStage='checkpoint-write';const next=V.normalizeRoomReferences({...w,checkpoints:w.checkpoints.slice()});V.rememberCheckpoint(next,result);const marker={opId:pending.opId,requestHash:pending.signature.requestHash,resultHash:await fingerprint(result),through:source.through,guide:E.GUIDE_REV};next.checkpoints.at(-1).commit=marker;next.lastMemoryCommit=marker;if(stop())return await finishStop();try{if(merge){
-     if(checkSource)await abortable(checkSource(w),ctrl.signal);
+     if(checkSource)await abortable(checkSource(w,allowTail),ctrl.signal);
      const saved=await this.saveMemory(live,w,basis,guide,stop,current=>{current.checkpoints=next.checkpoints;current.lastMemoryCommit=marker;return current;},guideRepair,mode);next.rev=saved.rev;
     }else if(this.storage.saveVerified)await this.storage.saveVerified(next,rev,sourceHash,stop);else await this.storage.save(next)}catch(e){e.code||='checkpoint_write';throw e}w.checkpoints=next.checkpoints;w.lastMemoryCommit=next.lastMemoryCommit;w.rev=next.rev;working=result;through=source.through;failureStage='pending-cleanup';try{await this.storage.set(recoveryKey(w.id),null);pending=null;}catch{throw localFailure('pending_cleanup','저장된 응답 정리 실패');}this.memoryUpdate(w.id,{recoveryAvailable:false});if(group.length)groups.push([group[0].n,group.at(-1).n]);through=source.through;remaining.splice(0,group.length);remainingBytes-=size;repair=null;/* Historical ledger key names retained for compatibility; both sizes are UTF-16 code units, not bytes. rc2 key isolates old mixed samples. */const sample={key:timingKey,inputBytes:inputChars,logBytes:size,ms:Date.now()-requestAt};if(!reusedRaw&&size>0&&sample.ms>0){timings=[...timings,sample].slice(-120);this.queueAux('timing',signal=>this.storage.lock(TIMING_KEY,async()=>{const old=await this.storage.get(TIMING_KEY);const rows=Array.isArray(old)?old:[];await this.storage.set(TIMING_KEY,[...rows,sample].slice(-120));},signal));}await this.markJob(w.id,{stage:'checkpoint',eta:null,through,retrySplit:this.memoryState(w.id)?.retrySplit?.to>through?this.memoryState(w.id).retrySplit:null,doneCount:(this.memoryState(w.id)?.doneCount||0)+group.length});this.diagnostics?.flush(w.id,'checkpoint');
    }
@@ -4708,7 +5267,7 @@ class Service{
     await this.markJob(w.id,{active:false,stage:'paused',through:through>=0?through:null,endedAt:Date.now(),eta:null});
     return {paused:true,partial:true,through:through>=0?through:null};
    }
-   failureStage='finalize-write';const finalRev=w.rev,final=merge?null:await finalMemoryWorld(w,working,migratedOverrides,this.memoryState(w.id).runId);if(stop())return await finishStop();this.memoryUpdate(w.id,{stage:'finalizing'});try{if(merge){if(checkSource)await abortable(checkSource(w),ctrl.signal);await this.saveMemory(live,w,basis,guide,stop,current=>finalMemoryWorld(current,V.clone(working),migratedOverrides,this.memoryState(w.id).runId),guideRepair,mode);}
+   failureStage='finalize-write';const finalRev=w.rev,final=merge?null:await finalMemoryWorld(w,working,migratedOverrides,this.memoryState(w.id).runId);if(stop())return await finishStop();this.memoryUpdate(w.id,{stage:'finalizing'});try{if(merge){if(checkSource)await abortable(checkSource(w,allowTail),ctrl.signal);await this.saveMemory(live,w,basis,guide,stop,current=>finalMemoryWorld(current,V.clone(working),migratedOverrides,this.memoryState(w.id).runId),guideRepair,mode);}
    else if(this.storage.saveVerified)await this.storage.saveVerified(final,finalRev,sourceHash,stop);else{await this.valid(w,finalRev,sourceHash);if(stop())return await finishStop();await this.storage.save(final)}}catch(e){e.code||='finalize_write';throw e}if(!merge)adoptFinal(w,final);this.staleCache.delete(w.id);this.replyIndexCache.delete(w.id);this.searchTopics.delete(w.id);await this.markJob(w.id,{active:false,stage:'complete',failureCode:null,through,endedAt:Date.now(),pauseRequested:false,stopRequested:false,eta:null});return{paused:false,through};
   }catch(e){if(stop())return await finishStop();if(!e.code&&!e.rpmDiagnostic&&failureStage==='verify')e.code='candidate_validation';this.diagnostics?.failure(w.id,e?.reason||e?.rpmDiagnostic?.code||e?.code,e?.rpmDiagnostic?.httpStatus||e?.status);await this.recordFailure(w,e,failureStage,failureMeta);try{await this.markJob(w.id,{itemRepairAvailable:!!(pending&&e.missingEventEvidence&&failureStage==='verify'),recoveryAvailable:!!pending,active:false,stage:'failed',failureCode:e.code||null,error:E.limitError(e)?'AI 입력 또는 출력 한도에 도달했어요. '+(this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?'재개하면 실패한 구간을 더 작게 나눠 다시 분석해요.':'한 턴 이하의 구간입니다. 출력 한도가 더 큰 모델이 필요할 수 있어요.')+' 완료 구간은 보존됩니다.':jobError(e),retrySplit:E.limitError(e)&&this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?{to:this.memoryState(w.id).to,limit:Math.max(1,Math.floor((this.memoryState(w.id).to-this.memoryState(w.id).from+1)/2))}:this.memoryState(w.id)?.retrySplit||null,failurePhase:this.memoryState(w.id)?.stage==='request'?this.memoryState(w.id)?.phase||'':this.memoryState(w.id)?.stage||'',endedAt:Date.now(),pauseRequested:false,stopRequested:false,eta:null});}catch{this.diagnosticWarning=true;}throw e}finally{this.diagnostics?.flush(w.id,this.memoryState(w.id)?.stage||'ended',true);if(!append)this.busy.delete(w.id);this.appendJobs.delete(w.id);this.memoryControllers.delete(w.id)}
  }
@@ -4722,6 +5281,34 @@ class Service{
   while(this.indexCache.size>2)this.indexCache.delete(this.indexCache.keys().next().value);return next;
  }
  async replyIndex(w){
+  const confirmed=V.confirmedSnapshot(w);
+  if(confirmed){
+   const cached=this.replyIndexCache.get(w.id);
+   if(cached?.confirmedKey===confirmed.confirmed.key&&cached.raw===confirmed.raw&&cached.digest===w.memory.source.digest)return cached.index;
+   const {from,through,digest}=w.memory.source;
+   // The source reconciler compares actual platform rows, raw bodies and
+   // lineage, and restore derives the invalid/canonical boundary from evidence.
+   // A clean complete platform interval is already the active memory source.
+   // TXT/unknown provenance may have raw-only edits without that boundary;
+   // keep the existing historical decoder for those ambiguous cases.
+   let turns=null;
+   const latest=w.snapshots?.at(-1),layout=confirmed.confirmed.layout;
+   const platformBasis=(latest?.kind==='platform'||w.turns[0]?.messageIds&&w.turns.at(-1)?.messageIds)&&layout?.[0]?.messageIds;
+   if(Math.min(w.invalidFrom??Infinity,w.canonPendingFrom??Infinity)>through&&(platformBasis||latest?.hash===confirmed.hash)){
+    const prefix=w.turns.filter(t=>t.n>=from&&t.n<=through);
+    if(prefix[0]?.n===from&&prefix.at(-1)?.n===through&&prefix.length===through-from+1)turns=prefix;
+   }
+   if(!turns){
+    const preserved=await V.readConfirmed(w,confirmed);
+    if(preserved)turns=preserved.filter(t=>t.n>=from&&t.n<=through);
+   }
+   if(turns){
+    const index=(cached&&reuseIndex(turns,cached.index))||C.createIndex(turns,cached?.index);
+    this.replyIndexCache.delete(w.id);this.replyIndexCache.set(w.id,{confirmedKey:confirmed.confirmed.key,raw:confirmed.raw,digest,index,complete:true});
+    while(this.replyIndexCache.size>2)this.replyIndexCache.delete(this.replyIndexCache.keys().next().value);
+    return index;
+   }
+  }
   const {through,digest}=w.memory.source,from=Math.min(w.invalidFrom??Infinity,w.canonPendingFrom??Infinity);
   const cache=from<=through?this.staleCache:this.replyIndexCache;
   const hit=cache.get(w.id)||(cache===this.staleCache?this.replyIndexCache.get(w.id):null);
@@ -5309,7 +5896,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  const revealKey=(r)=>w.id+':'+r.id,activeReveal=()=>room()&&revelations.get(revealKey(room())),visibleMessages=r=>{const pending=revelations.get(revealKey(r));return pending?r.messages.filter(m=>!pending.hidden.has(m.id)):r.messages};
  function finishReveal(key,redraw=true){const state=revelations.get(key);if(!state)return;clearTimeout(state.timer);revelations.delete(key);if(redraw)refreshReplyView(key,{arrival:true})}
  function animateReply(worldId,roomId,messages){const key=worldId+':'+roomId;finishReveal(key,false);if(w.settings.replySpeed==='instant'||messages.length<2||!open||w.id!==worldId||screen!=='chat'||rid!==roomId)return;const pending=messages.slice(1),state={hidden:new Set(pending.map(m=>m.id)),timer:null};let previous=messages[0];revelations.set(key,state);const step=()=>{if(revelations.get(key)!==state)return;const next=pending.shift();if(!next){finishReveal(key);return}state.hidden.delete(next.id);if(!pending.length)revelations.delete(key);refreshReplyView(key,{arrival:true});previous=next;if(pending.length)state.timer=setTimeout(step,replyDelay(pending[0],previous,Math.random,w.settings.replySpeed||'fast'));};state.timer=setTimeout(step,replyDelay(pending[0],previous,Math.random,w.settings.replySpeed||'fast'));}
- const originalLabel=(id,r=room())=>V.historicalActor(w,r,id)?.name||id;const injectedIds=()=>new Set(w.injections.filter(x=>x.state==='active').flatMap(x=>x.messageIds));
+ const originalLabel=(id,r=room())=>V.historicalActor(w,r,id)?.name||id;const injectedIds=()=>V.injectedMessageIds(w,room());
  const dayOf=m=>C.messageDay(m.date);
  const shownMessageDate=m=>[C.messageDayLabel(C.messageDay(m?.date)),C.messageClock(m?.date)].filter(Boolean).join(' ');
  function listMessageDate(message){
@@ -5365,20 +5952,20 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  const area=(id,value='',placeholder='')=>`<textarea id="${id}" placeholder="${escape(placeholder)}">${escape(value)}</textarea>`;
  const avatar=(id,group=false,small=false,r=room())=>{const uri=r?.identityArchive?V.historicalActor(w,r,id)?.avatar:w.avatars[id];return `<span class="avatar ${small?'small':''}">${!group&&/^data:image\/(png|jpeg|webp);base64,/.test(uri||'')?`<img src="${escape(uri)}" alt="">`:svg(group?'group':'person')}</span>`};
  const toast=text=>{clearTimeout(toastTimer);$('.toast').textContent=text;$('.toast').hidden=false;toastTimer=setTimeout(()=>$('.toast').hidden=true,5000)};
- const report=e=>{toast(e.message||String(e));if($('#sheet-error'))$('#sheet-error').textContent=e.message||String(e)};
+ const report=e=>{const msg=e.message||String(e);if(msg===readError&&$('#read-status'))return;toast(msg);if($('#sheet-error'))$('#sheet-error').textContent=msg;};
  const download=(filename,blob)=>{const link=document.createElement('a'),url=URL.createObjectURL(blob);link.href=url;link.download=filename;link.click();setTimeout(()=>URL.revokeObjectURL(url),3000)};
 
  function deferGenerationAuto(id){
   if(w?.id!==id||platform.kind!=='crack'||platform.current?.()?.worldId!==id)return false;
   const state=generation?.state(id);
-  if(!state||!V.autoReady(w))return false;
+  if(!state||!V.autoReady(sourceView()))return false;
   if(autoHold?.worldId!==id)autoHold={worldId:id,since:Date.now(),hidden:false};
   paintGenerationNotice();
   return true;
  }
  function paintGenerationNotice(){
   const card=$('.generation-notice'),id=w?.id,state=generation?.state(id);
-  if(autoHold&&(autoHold.worldId!==id||platform.current?.()?.worldId!==id||!V.autoReady(w)))autoHold=null;
+  if(autoHold&&(autoHold.worldId!==id||platform.current?.()?.worldId!==id||!V.autoReady(sourceView())))autoHold=null;
   const visible=open&&autoHold&&!autoHold.hidden&&Date.now()-autoHold.since>=180000&&state?.status==='uncertain';
   card.hidden=!visible;
   if(!visible)return;
@@ -5388,13 +5975,13 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  async function resumeGenerationAuto(worldId,alreadySynced=false){
   if(disposed||w?.id!==worldId||platform.current?.()?.worldId!==worldId||generation?.blocked(worldId)||autoHold?.worldId!==worldId)return;
-  if(!V.autoReady(w)){autoHold=null;return;}
+  if(!V.autoReady(sourceView())){autoHold=null;return;}
   if(busy()||readBusy||routeBusy){
    generationResumeTimer=setTimeout(()=>resumeGenerationAuto(worldId,alreadySynced),1000);
    return;
   }
   try{
-   if(!alreadySynced)await refreshFromCrack(false,true);
+   if(!alreadySynced&&await refreshFromCrack(false,true)===false)return;
    if(w?.id!==worldId||platform.current?.()?.worldId!==worldId||generation?.blocked(worldId))return;
    autoHold=null;paintGenerationNotice();
    await runMemory({automatic:true});
@@ -5408,6 +5995,23 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    generationResumeTimer=setTimeout(()=>resumeGenerationAuto(event.worldId,event.reason==='confirmed-sync'),0);
   }
  });
+ let importIntentEpoch=0;const waitingReadActions=new Map();
+ const pickerActions=new Set(['import-backup','import-other-file','import-memory','log']);
+ const readWaitActions=new Set(['build','build-light','resume-memory','external','external-full','preview-selected','confirm-import','import-other-local','export-backup','download-memory','export-room-txt','recovery-list','recovery-select','recovery-finish','repair-memory-items']);
+ function importIntent(){return {epoch:importIntentEpoch,id:w.id,rid,screen,key:sheetKey};}
+ function validImportIntent(x){return x.epoch===importIntentEpoch&&x.id===w?.id&&x.rid===rid&&x.screen===screen&&x.key===sheetKey&&(platform.kind!=='crack'||platform.current?.()?.worldId===x.id);}
+ function pickImport(accept,fn){
+  const ticket=importIntent();ticket.epoch=++importIntentEpoch;
+  pick(accept,async f=>{
+   if(!validImportIntent(ticket))return;
+   if(readJob)try{await readJob;}catch(e){if(accept!=='.json')throw e;}
+   if(!validImportIntent(ticket))return;
+   if(pendingRestoreRead&&accept!=='.json')await resumeRestoreRead();
+   if(storage.unconfirmedUnbuilt?.has(w))await resumeUnbuiltCleanup();
+   if(!validImportIntent(ticket)||busy())return;
+   await fn(f,ticket);
+  });
+ }
  function pick(accept,fn){fileHandler=fn;$('#file').accept=accept;$('#file').value='';$('#file').click()}
  function theme(){const dark=appearance.mode==='dark'||appearance.mode==='system'&&matchMedia('(prefers-color-scheme:dark)').matches,t=V.colorTokens(appearance.accent,dark);host.dataset.theme=dark?'dark':'light';host.style.setProperty('--accent',t.accent);host.style.setProperty('--accent-ink',t.ink);host.style.setProperty('--link',t.link)}
  let composeViewport=null;
@@ -5463,17 +6067,21 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   return j&&!j.active&&j.stage==='paused'&&j.through!=null&&j.through>=w.turns.at(-1)?.n&&
    (w.invalidFrom!=null||w.canonPendingFrom!=null)&&w.memoryRecovery?.some(r=>r.workOnly&&!r.blocked&&r.items.length);
  }
- function memoryStatus(){const j=service.memoryState(w?.id);if(!j)return null;
+ function memoryStatus(){const j=service.memoryState(w?.id);if(!j||cleanCompleteHidden(j))return null;
   if(atRecoveryEnd(j))return {title:'기억 복구 마무리',active:false,duration:'',eta:'',
-   stage:'미반영 항목이 있어요. 기억과 원문에서 복구 상태를 확인해 주세요.',through:j.through+'턴까지 원문 분석 완료'};const titles={complete:'기억 정리 완료',paused:'기억 정리 정지',stopped:'기억 정리 중단',failed:'기억 정리 실패',interrupted:'이전 기억 구축이 중단되었어요',elsewhere:'다른 탭에서 기억 정리 중'};const title=j.active?(j.pauseRequested?'정지 예약됨':j.kind==='supplement'?'기억 보완 중':'기억 '+(w.memory.source.through===null?'구축':'갱신')+' 중'):titles[j.stage];if(!title)return null;const stage={plan:'변경 범위 확인 중',prepare:'분석 구간 준비 중',request:(j.from===null?'삭제된 근거 정리':`${j.from}–${j.to}턴`)+' · '+(jobPhases[j.phase]||'AI 요청 준비 중'),'persist-response':'완료 응답 보존 중',finalizing:'최종 기억 저장 중',verify:'AI 결과 검증 중',saving:'체크포인트 저장 중',checkpoint:'체크포인트 저장 완료',complete:j.buildMode==='initial-light'&&j.stage==='complete'?lightMemorySummary(w.memory):'정리한 기억을 저장했습니다.',paused:'완료한 구간은 저장되어 있어요.',stopped:'미완료 구간은 재개 시 다시 분석해요.',failed:(j.failurePhase&&jobPhases[j.failurePhase]?jobPhases[j.failurePhase]+' · ':'')+(j.error||'다시 시도해 주세요.'),interrupted:'저장된 구간부터 재개할 수 있어요.',elsewhere:'다른 탭에서 진행 중인 작업을 확인해 주세요.'}[j.stage]||'';const duration=j.startedAt?elapsed((j.active?Date.now():j.endedAt||Date.now())-j.startedAt):'';return {title:j.buildMode==='initial-light'?title+' (경량)':title,active:!!j.active,duration:duration?'전체 경과 '+duration:'',eta:duration?etaLabel(j):'',stage:stage+(j.active&&j.stage==='request'&&j.phase==='waiting-response'?' · 대기 '+elapsed(Date.now()-(j.phaseAt||j.stageAt)):''),received:j.active&&j.stage==='request'&&j.lastReceivedAt?'마지막 데이터 수신 '+new Date(j.lastReceivedAt).toLocaleTimeString('ko-KR',{hour12:false}):'',through:j.kind==='supplement'?'기존 기억은 유지됩니다.':j.through!=null?`${j.through}턴까지 처리${w.memoryRecovery?.some(r=>r.items.length)?' · 미반영 항목 있음':''} · ${w.turns.filter(t=>t.n>j.through).length}턴 남음`:'',count:j.workCount!=null?`이번 작업 ${j.kind==='supplement'?'기억 항목':'원문'} ${j.doneCount||0}/${j.workCount}개 처리${j.pauseRequested?' · 구간 종료 후 정지 예정':''}`:'',notice:j.active&&j.stage==='request'&&['waiting-response','receiving'].includes(j.phase)?'AI 응답에는 시간이 걸릴 수 있어요.'+(j.phase==='waiting-response'&&Date.now()-(j.phaseAt||j.stageAt)>90000?' 연결이 끊겼다면 중단 후 재개하세요. (미완료 구간은 처음부터 다시 정리하며 AI 사용량이 추가로 발생할 수 있어요.)':''):''}}
- function memoryControls(j){if(!j)return '';const help=helpButton('memory-help','기억 정리 작업 안내');if(j.active)return `<div class="row job-actions">${j.itemRepairing?'':button(j.pauseRequested?'예약 취소':'예약 정지',j.pauseRequested?'cancel-reserve':'reserve-stop','','secondary',!!j.stopRequested)}${button(j.stopRequested?'중단 중…':'중단','stop-memory','','secondary',!!j.stopRequested)}${help}</div>`;if(j.stage==='elsewhere')return `<div class="row job-actions">${button('작업 상태 확인','refresh-memory-job','','secondary',busy()||readBusy)}${help}</div>`;if(service.autoBlocked(w.id))return `<div class="row job-actions">${button(memoryLaunching?(readBusy?'원문 확인 중…':'재개 준비 중…'):j.recoveryAvailable?'저장 응답 재검증':j.stage==='failed'?'연결 확인 및 재시도':'재개','resume-memory','','primary',busy())}${help}</div>${j.itemRepairAvailable?button('오류 항목만 보완','repair-memory-items','','secondary',busy()||readBusy):''}${(j.recoveryAvailable||j.failureCode==='pending_write')?button('응답 폐기 후 재요청','retry-memory-fresh','','secondary',busy()):''}${['failed','interrupted'].includes(j.stage)?button('마지막 오류 상세 보기','error-details','','secondary'):''}`;return ''}
+   stage:'미반영 항목이 있어요. 기억과 원문에서 복구 상태를 확인해 주세요.',through:j.through+'턴까지 원문 분석 완료',notice:delayedRestoreJobMessage()};const titles={complete:'기억 정리 완료',paused:'기억 정리 정지',stopped:'기억 정리 중단',failed:'기억 정리 실패',interrupted:'이전 기억 구축이 중단되었어요',elsewhere:'다른 탭에서 기억 정리 중'};const displayPlan=service.memoryDisplayPlan(w.id);const title=j.active?(j.pauseRequested?'정지 예약됨':displayPlan==='rewind'?'기억 되감는 중':displayPlan==='align'?'기억 맞추는 중':j.kind==='supplement'?'기억 보완 중':'기억 '+(w.memory.source.through===null?'구축':'갱신')+' 중'):titles[j.stage];if(!title)return null;const stage={plan:'변경 범위 확인 중',prepare:'분석 구간 준비 중',request:(j.from===null?'삭제된 근거 정리':`${j.from}–${j.to}턴`)+' · '+(jobPhases[j.phase]||'AI 요청 준비 중'),'persist-response':'완료 응답 보존 중',finalizing:'최종 기억 저장 중',verify:'AI 결과 검증 중',saving:'체크포인트 저장 중',checkpoint:'체크포인트 저장 완료',complete:j.buildMode==='initial-light'&&j.stage==='complete'?lightMemorySummary(w.memory):'정리한 기억을 저장했습니다.',paused:'완료한 구간은 저장되어 있어요.',stopped:'미완료 구간은 재개 시 다시 분석해요.',failed:(j.failurePhase&&jobPhases[j.failurePhase]?jobPhases[j.failurePhase]+' · ':'')+(j.error||'다시 시도해 주세요.'),interrupted:'저장된 구간부터 재개할 수 있어요.',elsewhere:'다른 탭에서 진행 중인 작업을 확인해 주세요.'}[j.stage]||'';const duration=j.startedAt?elapsed((j.active?Date.now():j.endedAt||Date.now())-j.startedAt):'';return {title:j.buildMode==='initial-light'?title+' (경량)':title,active:!!j.active,duration:duration?'전체 경과 '+duration:'',eta:duration?etaLabel(j):'',stage:stage+(j.active&&j.stage==='request'&&j.phase==='waiting-response'?' · 대기 '+elapsed(Date.now()-(j.phaseAt||j.stageAt)):''),received:j.active&&j.stage==='request'&&j.lastReceivedAt?'마지막 데이터 수신 '+new Date(j.lastReceivedAt).toLocaleTimeString('ko-KR',{hour12:false}):'',through:j.kind==='supplement'?'기존 기억은 유지됩니다.':j.through!=null?`${j.through}턴까지 처리${w.memoryRecovery?.some(r=>r.items.length)?' · 미반영 항목 있음':''} · ${w.turns.filter(t=>t.n>j.through).length}턴 남음`:'',count:j.workCount>0?`이번 작업 ${j.kind==='supplement'?'기억 항목':'원문'} ${j.doneCount||0}/${j.workCount}개 처리${j.pauseRequested?' · 구간 종료 후 정지 예정':''}`:'',notice:delayedRestoreJobMessage()||(j.active&&j.stage==='request'&&['waiting-response','receiving'].includes(j.phase)?'AI 응답에는 시간이 걸릴 수 있어요.'+(j.phase==='waiting-response'&&Date.now()-(j.phaseAt||j.stageAt)>90000?' 연결이 끊겼다면 중단 후 재개하세요. (미완료 구간은 처음부터 다시 정리하며 AI 사용량이 추가로 발생할 수 있어요.)':''):'')}}
+ function memoryControls(j){if(!j)return '';const help=helpButton('memory-help','기억 정리 작업 안내');if(j.active)return `<div class="row job-actions">${j.itemRepairing?'':button(j.pauseRequested?'예약 취소':'예약 정지',j.pauseRequested?'cancel-reserve':'reserve-stop','','secondary',!!j.stopRequested)}${button(j.stopRequested?'중단 중…':'중단','stop-memory','','secondary',!!j.stopRequested)}${help}</div>`;if(j.stage==='elsewhere')return `<div class="row job-actions">${button('작업 상태 확인','refresh-memory-job','','secondary',busy()||readBusy)}${help}</div>`;if(service.autoBlocked(w.id))return `<div class="row job-actions">${button(memoryLaunching?(readBusy?'원문 확인 중…':'재개 준비 중…'):(delayedRestoreJobNotice?.job===j&&delayedRestoreJobNotice.response==='none'?false:j.recoveryAvailable)?'저장 응답 재검증':j.stage==='failed'?'연결 확인 및 재시도':'재개','resume-memory','','primary',busy())}${help}</div>${j.itemRepairAvailable?button('오류 항목만 보완','repair-memory-items','','secondary',busy()||readBusy):''}${(delayedRestoreJobNotice?.job===j?delayedRestoreJobNotice.response==='stale'||delayedRestoreJobNotice.response==='unknown'&&(j.recoveryAvailable||j.failureCode==='pending_write'):j.recoveryAvailable||j.failureCode==='pending_write')?button('응답 폐기 후 재요청','retry-memory-fresh','','secondary',busy()):''}${['failed','interrupted'].includes(j.stage)?button('마지막 오류 상세 보기','error-details','','secondary'):''}`;return ''}
+ function cleanCompleteHidden(j){return j?.stage==='complete'&&!j.active&&!j.recoveryAvailable&&!j.itemRepairAvailable&&!service.autoBlocked(w.id)&&!w.memoryRecovery?.some(r=>r.items.length)&&Number.isFinite(j.endedAt)&&Date.now()-j.endedAt>=5000;}
+ let completedCardTimer=null,completedCardKey='';
  function paintMemoryProgress(){
+  const j=service.memoryState(w?.id),key=j?.stage==='complete'&&j.endedAt&&!cleanCompleteHidden(j)?w.id+':'+memoryCardKey(j):'';
+  if(key!==completedCardKey){clearTimeout(completedCardTimer);completedCardKey=key;if(key&&Date.now()<j.endedAt+5000)completedCardTimer=setTimeout(()=>{completedCardKey='';paintMemoryProgress();},Math.max(0,j.endedAt+5000-Date.now()));}
   const panels=['memory-progress','memory-global-status'].map(id=>[id,$('#'+id)]).filter(([,el])=>el);
   if(!panels.length)return;
   const job=service.memoryState(w?.id);
   const visiblePanels=panels.filter(([id,el])=>{
-   const visible=!!job&&!el.closest?.('.rpm-shell')?.hidden&&(id==='memory-progress'||
-    (job.active||service.autoBlocked(w.id))&&hiddenMemoryCards.get(w.id)!==memoryCardKey(job));
+   const visible=!!job&&!cleanCompleteHidden(job)&&!el.closest?.('.rpm-shell')?.hidden&&(id==='memory-progress'||
+    (job.active||service.autoBlocked(w.id)||job.stage==='complete')&&hiddenMemoryCards.get(w.id)!==memoryCardKey(job));
    if(!visible&&!el.hidden)el.hidden=true;
    return visible;
   });
@@ -5488,7 +6096,104 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const clock=body.querySelector('[data-job="clock"]');clock.hidden=!data.duration;const eta=body.querySelector('[data-job="eta"]');if(eta._rpmHtml!==data.eta){eta._rpmHtml=data.eta;eta.innerHTML=data.eta;}
   if(actions._rpmHtml!==controls){actions._rpmHtml=controls;actions.innerHTML=controls}
  }}
- service.onmemory=(id)=>{if(w?.id===id){paintMemoryProgress();syncReplyTyping();updateReplyControls();}};
+ service.onmemory=(id)=>{if(w?.id===id){
+  syncGenerationScope();
+  const job=service.memoryState(id),kind=job?.active&&service.memoryDisplayPlan(id),label=kind==='rewind'?'되감는 중':kind==='align'?'맞추는 중':'';
+  if(label&&sheetKind==='memory'){const boundary=$('#memory-boundary-state'),build=overlay.querySelector('[data-act="build"]');if(boundary)boundary.textContent=label;if(build)build.textContent='기억 '+label+'…';}
+  paintMemoryProgress();syncReplyTyping();updateReplyControls();
+ }};
+ const sourceObservation=new V.SourceObservation();let readJobFull=false;
+ const explicitSourceWorlds=new Set();
+ // One background cleanup at a time; nothing waits for it.
+ let settling=false;
+ function settleCopies(){
+  const target=w;if(settling||pendingRestoreRead||!storage.settleConfirmed)return;
+  settling=true;
+  void storage.settleConfirmed(target,()=>w===target).then(done=>{if(done)sourceObservation.rebind(target);}).catch(()=>{}).finally(()=>{settling=false;});
+ }
+ // Observed RP departure within the same document. These are visit-local,
+ // not persistent records or new storage eligibility checks.
+ let departedWorld=null,sourceVisit=0,visitReadOnly=false,sameRpEntry=null;
+ const autoWatchEligible=target=>!!target&&target.memory.source.through!==null&&!!target.settings.autoConsent&&target.settings.autoWhen==='rp'&&Number(target.settings.autoUpdate)>0;
+ function syncGenerationScope(){
+  if(!generation?.setWatchWorld)return;
+  const id=autoWatchEligible(w)&&platform.current?.()?.worldId===w.id?w.id:null;
+  if(generation.setWatchWorld(id)){
+   autoHold=null;
+   if(id)void generation.prime(id);
+  }
+ }
+ function entrySourceAllowed(target){
+  return !!target&&(explicitSourceWorlds.has(target.id)||target.memory.source.through!==null||
+   !!target.memoryEditEpoch||!!target.restoreCommit||!!target.lastMemoryFinal||!!target.lastMemoryCommit||
+   target.memoryRecovery?.length||target.memory.actors?.length||!!target.lastRecoveryAction||!!service.memoryState(target.id)||
+   target.history?.some(h=>h.memory?.source?.through!=null)||target.checkpoints?.length||
+   target.rooms?.length||target.trash?.length);
+ }
+ // In-memory completion only for this screen's committed restore with an unreadable result.
+ let pendingRestoreRead=null;
+ let delayedRestoreJobNotice=null;
+ const restoreAutoWaiting=missing=>missing>0&&w.settings.autoConsent&&w.settings.autoWhen==='rp'&&w.settings.autoUpdate>0&&w.settings.model&&w.memory.source.through!==null&&service.autoBlocked(w.id);
+ function delayedRestoreJobMessage(){
+  const job=service.memoryState(w?.id);
+  if(!job||delayedRestoreJobNotice?.worldId!==w.id||delayedRestoreJobNotice.job!==job||job.active||job.stage==='elsewhere'||!restoreAutoWaiting(V.pendingTurns(w)))return '';
+  const state=delayedRestoreJobNotice.response;
+  if(state==='unknown')return '기억은 정상적으로 가져왔어요. 이전 기억 작업 기록의 정리 상태를 확인하지 못했어요. ‘기억과 원문’에서 작업 상태를 확인해 주세요.';
+  const label=state==='stale'?'응답 폐기 후 재요청':job.stage==='failed'?'연결 확인 및 재시도':'재개';
+  return '기억은 정상적으로 가져왔어요. 이전 기억 작업 기록을 정리하지 못해 자동 기억 갱신이 대기 중이에요. ‘기억과 원문’에서 ‘'+label+'’ 버튼을 눌러 이어서 정리해 주세요.'+(state==='stale'?' 가져온 기억과 이전 응답의 기준이 달라 재요청 시 AI 사용량이 추가될 수 있어요.':'');
+ }
+ async function resumeRestoreRead(){
+  const pending=pendingRestoreRead;
+  if(!pending)return false;
+  if(w!==pending.current){pendingRestoreRead=null;return false;}
+  if(!pending.reading)pending.reading=(async()=>{
+   const saved=await storage.readRestoredWorld(pending.id,pending.token,pending.prior);
+   if(pendingRestoreRead!==pending||w!==pending.current)return false;
+   pendingRestoreRead=null;
+   if(!saved){
+    try{await storage.beforeRestore(pending.id);}catch{}
+    toast('복원 본체를 저장하지 못했어요. 이전 자료는 유지되었습니다. 같은 파일로 다시 검토할 수 있어요.');
+    if(!backupCandidate&&pending.original?.kind==='memory'&&!pendingImport&&sheetKind==='memory'){
+     const data=await V.prepareMemoryImport(w,pending.original.data);pendingImport={...pending.original,data,rev:w.rev};memoryView(data,{preview:true});
+    }
+    return false;
+   }
+   if(pending.retainedCandidate&&backupCandidate===pending.retainedCandidate){
+    backupCandidate=null;
+    if(sheetKind==='restore-parts'&&importIntentEpoch===pending.intentEpoch)closeSheet(true);
+   }
+   let status=pending.status;if(pending.prior){try{const state=await storage.beforeRestore(pending.id);status={archivePending:state.archivePending,cleanupPending:state.cleanupPending};}catch{status={unknown:true};}}
+   await pending.finish(saved,status,false);
+   return true;
+  })().finally(()=>{pending.reading=null;});
+  return pending.reading;
+ }
+ async function resumeUnbuiltCleanup(){
+  const target=w;if(!target||!storage.unconfirmedUnbuilt?.has(target))return;
+  await storage.prepareSend(target,{compact:true,unbuilt:false});
+  if(w===target){sourceObservation.clear();C.Storage.applyPreferences(target,sharedPrefs);refreshVisibleControls();}
+ }
+ const sourceView=(target=w)=>target?sourceObservation.view(target):target;
+
+ const observedCommitBasis=target=>JSON.stringify([sourceObservation.basis(target),target.memoryEditEpoch||0,target.scopeEpoch||0,target.memory,target.actorOverrides]);
+ async function commitObservedSource(target=w,adoptOnly=false){
+  const record=sourceObservation.current(target);if(!record)return;
+  const id=target.id,sourceHash=target.sourceHash,revision=target.sourceRevision||0;
+  let adopt=true;
+  try{await storage.updateWorld(id,async current=>{
+   if(current.sourceHash!==sourceHash||(current.sourceRevision||0)!==revision){
+    if(record.committedBasis===observedCommitBasis(current)&&V.unchangedSource(current,record.parsed))return null;
+    throw Error('조회 중 원문이 변경되었습니다. 원문을 다시 불러와 주세요.');
+   }
+   // A pre-write failure left the base intact; keep its observation for normal processing.
+   if(adoptOnly){adopt=false;record.retry=false;return null;}
+   const next=await V.reconcileConfirmed(current,record.parsed);
+   record.committedBasis=observedCommitBasis(next);
+   return next;
+  },()=>w!==target||platform.current?.()?.worldId!==id,saved=>{
+   if(adopt&&w===target){sourceObservation.clear();service.adoptConversation(target,saved);C.Storage.applyPreferences(target,sharedPrefs);}
+  });}catch(error){record.retry=true;throw error;}
+ }
  const autoKey=w=>w.sourceHash+'|'+w.memory.source.digest+'|'+w.settings.autoUpdate+'|'+w.settings.provider+'|'+w.settings.model;
  // Verify the saved source without reconciling it or discarding existing checkpoints.
  async function checkItemRecoverySource(target){
@@ -5497,17 +6202,24 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   catch(e){throw Error('크랙 원문을 확인하지 못했어요. 기존 응답과 체크포인트를 보존했습니다.',{cause:e});}
   if(!parsed.stats?.complete||!V.unchangedSource(target,parsed))throw Error('크랙 원문이 변경되었어요. 기존 응답과 체크포인트를 보존했습니다.');
  }
- async function runMemory({automatic=false,refresh=false,checkConnection=false,supplement=false,retryFresh=false,repairItems=false,light=false,restartLight=null}={}){if(!w||busy()||(readBusy&&!refresh))return;const id=w.id;const sameWorld=()=>w?.id===id&&(platform.kind!=='crack'||platform.current?.()?.worldId===id);if(!sameWorld())return;memoryLaunching=true;paintMemoryProgress();updateReplyControls();try{if(refresh&&platform.kind==='crack'&&platform.current?.())await refreshFromCrack();if(!sameWorld())return;if(automatic&&(!V.autoReady(w)||deferGenerationAuto(id)||service.autoBlocked(id)||V.pendingTurns(w)===0))return;/* Authentication is checked by the new generation request itself; no separate lock wait before the job becomes visible. */if(!sameWorld())return;if(automatic&&autoAttempts.get(id)===autoKey(w))return;autoAttempts.set(id,autoKey(w));const job=repairItems?service.repairMemoryItems(w,{isCurrent:()=>open&&sameWorld(),checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined}):service.build(w,{automatic,supplement,retryFresh,light,restartLight,checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined});refreshVisibleControls();if(open&&screen!=='chat'&&root.activeElement?.id!=='compose')render();const result=await job;if(result.deferred)autoAttempts.delete(id);if(!result.paused&&!result.deferred)if(!automatic&&open&&w.id===id)toast(repairItems&&result.paused?'오류 항목을 보완해 저장했어요. 남은 구간은 재개할 수 있어요.':result.partial?'처리 범위를 저장했어요. 기억과 원문에서 미반영 항목을 확인할 수 있어요.':result.paused?'완료한 구간을 보존했습니다.':service.memoryState(id)?.buildMode==='initial-light'?lightMemorySummary(w.memory):'기억 갱신을 완료했습니다.');}finally{memoryLaunching=false;if(w?.id===id){if(!inFlight)progress='';C.Storage.applyPreferences(w,sharedPrefs);refreshVisibleControls();updateReplyControls();if(open&&root.activeElement?.id!=='compose'&&!inFlight)render({keepChat:true});}}}
+ async function checkFreshBuildSource(target,allowTail=false){
+  if(!allowTail)return checkItemRecoverySource(target);
+  let parsed;try{parsed=await platform.sync(target,{full:true});}catch(e){throw Error('크랙 원문을 확인하지 못했어요. 기존 응답과 체크포인트를 보존했습니다.',{cause:e});}
+  if(!parsed.stats?.complete||!V.unchangedSource(target,parsed)&&!V.unchangedBuildPrefix(target,parsed))throw Error('크랙 원문이 변경되었어요. 기존 응답과 체크포인트를 보존했습니다.');
+ }
+ async function runMemory({automatic=false,refresh=false,checkConnection=false,supplement=false,retryFresh=false,repairItems=false,light=false,restartLight=null}={}){if(!w||busy()||(readBusy&&!refresh))return;if(pendingRestoreRead)await resumeRestoreRead();const id=w.id;const sameWorld=()=>w?.id===id&&(platform.kind!=='crack'||platform.current?.()?.worldId===id);if(!sameWorld())return;memoryLaunching=true;paintMemoryProgress();updateReplyControls();try{if(refresh&&platform.kind==='crack'&&platform.current?.())await refreshFromCrack(false,false,true);if(!sameWorld())return;if(automatic&&(!V.autoReady(sourceView())||deferGenerationAuto(id)||service.autoBlocked(id)||V.pendingTurns(sourceView())===0))return;/* Authentication is checked by the new generation request itself; no separate lock wait before the job becomes visible. */if(!sameWorld())return;if(automatic&&autoAttempts.get(id)===autoKey(sourceView()))return;await commitObservedSource();if(!sameWorld())return;autoAttempts.set(id,autoKey(w));const job=repairItems?service.repairMemoryItems(w,{isCurrent:()=>open&&sameWorld(),checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined}):service.build(w,{automatic,supplement,retryFresh,light,restartLight,checkSource:platform.kind==='crack'?checkFreshBuildSource:undefined});refreshVisibleControls();if(open&&screen!=='chat'&&root.activeElement?.id!=='compose')render();const result=await job;if(result.deferred)autoAttempts.delete(id);if(!result.paused&&!result.deferred)if(!automatic&&open&&w.id===id)toast(repairItems&&result.paused?'오류 항목을 보완해 저장했어요. 남은 구간은 재개할 수 있어요.':result.partial?'처리 범위를 저장했어요. 기억과 원문에서 미반영 항목을 확인할 수 있어요.':result.paused?'완료한 구간을 보존했습니다.':service.memoryState(id)?.buildMode==='initial-light'?lightMemorySummary(w.memory):'기억 갱신을 완료했습니다.');}finally{memoryLaunching=false;if(w?.id===id){syncGenerationScope();if(!inFlight)progress='';C.Storage.applyPreferences(w,sharedPrefs);refreshVisibleControls();updateReplyControls();if(open&&root.activeElement?.id!=='compose'&&!inFlight)render({keepChat:true});}}}
  async function autoTick(){
   if(autoPolling||routeBusy||readBusy||busy()||document.visibilityState==='hidden'||platform.kind!=='crack'||platform.current?.()?.worldId!==w?.id)return;
+  if(pendingRestoreRead){try{await resumeRestoreRead();}catch(error){if(open)report(error);return;}}
+  syncGenerationScope();
   const id=w.id,state=generation?.state(id);
-  const due=autoHold?.worldId===id&&V.autoReady(w);
+  const due=autoHold?.worldId===id&&V.autoReady(sourceView());
   const recheck=due&&state?.awaitingServer;
-  const regular=w.settings.autoConsent&&w.settings.autoWhen==='rp'&&w.settings.autoUpdate&&w.settings.model&&w.memory.source.through!==null&&!service.autoBlocked(id);
+  const regular=autoWatchEligible(w)&&!!w.settings.model&&!service.autoBlocked(id);
   if(!recheck&&!regular)return;
   autoPolling=true;
   try{
-   await refreshFromCrack(false,true);
+   if(await refreshFromCrack(false,true)===false)return;
    if(w.id!==id||platform.current?.()?.worldId!==id||busy()||readBusy)return;
    if(regular||due){
     if(!generation?.blocked(id)&&autoHold?.worldId===id)autoHold=null;
@@ -5516,40 +6228,83 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   }catch(e){if(open&&w.id===id)report(e);}finally{autoPolling=false;}
  }
 
- function updateReadUI(){const el=$('#read-status');if(el)el.textContent=readBusy?(readProgress||'크랙 원문 불러오는 중…'):readError||'';const btn=overlay.querySelector('[data-act="sync"]');if(btn){btn.textContent=readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침';btn.disabled=!platform.canRead||readBusy||busy();}if(sheetKind==='guide-settings')refreshVisibleControls(); }
- async function refreshFromCrack(full=false,poll=false){
+ function updateReadUI(){const note=$('#sheet-error');if(!readBusy)for(const n of [note,...sheetStack.map(x=>x.node.querySelector('#sheet-error'))])if(n?.textContent==='원문을 불러오고 있어요. 열람과 화면 이동은 가능합니다.')n.textContent='';const el=$('#read-status');if(el)el.textContent=readBusy?(readProgress||'크랙 원문 불러오는 중…'):readError||'';const btn=overlay.querySelector('[data-act="sync"]');if(btn){btn.textContent=readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침';btn.disabled=!platform.canRead||readBusy||busy();}if(sheetKind==='guide-settings')refreshVisibleControls(); }
+ async function refreshFromCrack(full=false,poll=false,persist=false,entry=false,standalone=false){
+  const visit=sourceVisit,visitOnly=entry||standalone,obsoleteVisit=()=>visitOnly&&sourceVisit!==visit;
+  if(sameRpEntry)await sameRpEntry;
+  if(pendingRestoreRead)await resumeRestoreRead();
+  if(storage.unconfirmedUnbuilt?.has(w))await resumeUnbuiltCleanup();
   const target=w;if(platform.kind!=='crack'||!target)return;
-  const sameWorld=()=>w===target&&platform.current()?.worldId===target.id;
-  const staleRead=()=>{if(!poll)throw Error('조회 중 RP가 변경되었습니다.');};
+  if(obsoleteVisit())return false;
+  if(entry&&!entrySourceAllowed(target))return;
+  if(!entry&&!poll)explicitSourceWorlds.add(target.id);
+  syncGenerationScope();
+  const watchEpoch=generation?.watchEpoch;
+  const sameRoute=()=>w===target&&platform.current()?.worldId===target.id;
+  const sameWorld=()=>!obsoleteVisit()&&sameRoute()&&(!poll||autoWatchEligible(target)&&!!target.settings.model&&generation?.watchEpoch===watchEpoch);
+  const staleRead=()=>{if(!poll&&!obsoleteVisit())throw Error('조회 중 RP가 변경되었습니다.');return false;};
   if(!sameWorld())return staleRead();
   if(readJob){
-   if(readJobWorldId===target.id)return readJob;
+   if(readJobWorldId===target.id){const result=await readJob;if(result===false&&sameWorld()&&!poll)return refreshFromCrack(full,poll,persist,entry,standalone);if(persist&&sameWorld())await commitObservedSource(target);return result;}
    await readJob.catch(()=>{});
-   if(sameWorld())return refreshFromCrack(full,poll);
+   if(sameWorld())return refreshFromCrack(full,poll,persist,entry,standalone);
    return staleRead();
   }
-  readBusy=true;readJobWorldId=target.id;readError='';readProgress='크랙 원문 불러오는 중…';updateReadUI();const readAt=performance.now();
-  const job=(async()=>{try{const journal=await storage.get('injection-journal:'+target.id);const recovery=journal&&journal.worldId===target.id&&!target.injections.some(x=>x.id===journal.id);const readTarget=recovery?{...target,injections:[...target.injections,journal]}:target;const sourceHash=target.sourceHash,sourceRevision=target.sourceRevision||0,observedToken=generation?.token(target.id),parsed=await platform.sync(readTarget,{full:full||!target.platformCache?.length,skipUnchanged:poll&&!recovery,includeLatest:!!generation,onProgress:({messages,pages})=>{readProgress=`원문 불러오는 중 · ${messages}개 메시지`;updateReadUI()}});if(!sameWorld())throw Error('조회 중 RP가 변경되었습니다.');const observe=()=>{if(parsed.latest)generation?.observe(target.id,parsed.latest,observedToken);};
- if(parsed.unchanged){observe();return;}if(!recovery&&V.unchangedSource(target,parsed)){target.platformCache=parsed.cache;target.syncStats=parsed.stats;observe();return;}let recovered=false;
- await storage.updateWorld(target.id,current=>{
+  readBusy=true;visitReadOnly=visitOnly;readJobWorldId=target.id;readJobFull=full||!sourceView(target).platformCache?.length;readError='';readProgress='크랙 원문 불러오는 중…';updateReadUI();const readAt=performance.now();
+  const job=(async()=>{try{if(sourceObservation.current(target)?.retry)await commitObservedSource(target,true);const journal=await storage.get('injection-journal:'+target.id);const recovery=journal&&journal.worldId===target.id&&!target.injections.some(x=>x.id===journal.id);const observed=sourceView(target),observedBase=sourceObservation.basis(target);const readTarget=recovery?{...observed,injections:[...target.injections,journal]}:observed;const sourceHash=target.sourceHash,sourceRevision=target.sourceRevision||0,observedToken=generation?.token(target.id),parsed=await platform.sync(readTarget,{full:full||!readTarget.platformCache?.length,skipUnchanged:poll&&!recovery,includeLatest:!!generation&&autoWatchEligible(target),onProgress:({messages,pages})=>{readProgress=`원문 불러오는 중 · ${messages}개 메시지`;updateReadUI()}});if(obsoleteVisit())return false;if(!sameRoute())throw Error('조회 중 RP가 변경되었습니다.');if(!sameWorld())return staleRead();const observe=()=>{if(parsed.latest&&generation?.watchEpoch===watchEpoch)generation?.observe(target.id,parsed.latest,observedToken);};
+ if(parsed.unchanged){if(persist)await commitObservedSource(target);observe();return;}
+ if(!recovery&&V.unchangedSource(observed,parsed)){if(persist)await commitObservedSource(target);if(!sourceObservation.current(target)){target.platformCache=parsed.cache;target.syncStats=parsed.stats;}observe();return;}
+ if(!persist&&!recovery&&!service.memoryActive(target.id)&&await sourceObservation.take(target,parsed,observedBase)){
+  if(!sameWorld()){sourceObservation.clear();return staleRead();}
+  observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true});return;
+ }
+ if(!sameWorld())return staleRead();
+ let recovered=false;
+ await storage.updateWorld(target.id,async current=>{
   if(current.sourceHash!==sourceHash||(current.sourceRevision||0)!==sourceRevision)throw Error('조회 중 원문이 변경되었습니다. 원문을 다시 불러와 주세요.');
-  const next=V.reconcile(current,parsed);
+  const next=await V.reconcileConfirmed(current,parsed);
   recovered=recovery&&parsed.turns.some(t=>t.canonical?.some(m=>m.recordId===journal.id));
   if(recovered&&!next.injections.some(r=>r.id===journal.id)){if(journal.replaceId){const previous=next.injections.find(x=>x.id===journal.replaceId);if(previous)previous.state='replaced'}next.injections.push({...journal,state:'active'});}
   if(recovered||next.sourceHash!==current.sourceHash||parsed.snapshot.hash!==current.snapshots?.at(-1)?.hash||JSON.stringify(next.pendingReroll)!==JSON.stringify(current.pendingReroll)||JSON.stringify(next.pendingSource)!==JSON.stringify(current.pendingSource)||next.injections.some((r,i)=>r.state!==current.injections[i]?.state))return next;
   current.platformCache=parsed.cache;current.syncStats=parsed.stats;return null;
  },()=>!sameWorld(),saved=>{if(sameWorld()){
   if(open&&screen==='chat'&&room()){const draft=composeDraft(room());if(draft!==undefined)room().draft=draft;}
-  service.adoptConversation(target,saved);C.Storage.applyPreferences(target,sharedPrefs);
+  sourceObservation.clear();service.adoptConversation(target,saved);C.Storage.applyPreferences(target,sharedPrefs);
  }});
  if(!sameWorld())return staleRead();if(recovered)await storage.set('injection-journal:'+target.id,null);
- observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true})}catch(e){if(sameWorld())readError=e.message||String(e);throw e}finally{service.diagnostics?.sourceRead(target.id,performance.now()-readAt);readBusy=false;readProgress='';readJob=null;readJobWorldId=null;refreshVisibleControls();updateReadUI();if(sheetKind==='connection'&&!busy())loadModels().catch(report)}})();readJob=job;return job;
+ observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true})}catch(e){if(obsoleteVisit()||poll&&sameRoute()&&!sameWorld())return false;if(sameWorld())readError=e.message||String(e);throw e}finally{service.diagnostics?.sourceRead(target.id,performance.now()-readAt);readBusy=false;visitReadOnly=false;readProgress='';readJob=null;readJobWorldId=null;refreshVisibleControls();updateReadUI();if(sheetKind==='connection'&&!busy())loadModels().catch(report)}})();readJob=job;return job;
  }
  async function refreshTitle(force=false){const target=w,current=platform.current?.();if(!target||current?.worldId!==target.id||!platform.roomTitle||titleBusy||document.visibilityState==='hidden')return;const prev=titleAttempts.get(target.id),hint=document.title;if(!force&&prev&&prev.hint===hint&&Date.now()-prev.at<30000)return;titleAttempts.set(target.id,{at:Date.now(),hint});titleBusy=true;try{const title=await platform.roomTitle(target.id);if(title&&w===target&&platform.current?.()?.worldId===target.id&&await storage.renameWorld(target,title)){const label=$('.world-label');if(label)label.textContent=title+' ⌄';if(open&&screen==='settings'&&sheetKind==='')render();}}catch{/* Title lookup failure must not block launcher, source retrieval or AI. */}finally{titleBusy=false}}
  async function followRoute(startup=null){
-  const current=platform.current?.();if(!current||routeBusy||roomMutation)return;
-  if(current.worldId===w?.id){if(!busy()&&!readBusy)void refreshTitle();return}
-  routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
+  const current=platform.current?.();
+  if(!current){
+   if(w?.id.startsWith('crack:')&&departedWorld!==w){departedWorld=w;sourceVisit++;}
+   return;
+  }
+  if(current.worldId===w?.id&&sameRpEntry){await sameRpEntry;return;}
+  if(routeBusy||roomMutation)return;
+  if(current.worldId===w?.id){
+   if(departedWorld===w){
+    departedWorld=null;explicitSourceWorlds.delete(w.id);
+    // Only E-3 entry cleanup, not a full RP switch: keep the same object,
+    // live AI jobs, room identity, pending restores and used-source policy.
+    // Work in progress (including a read required by a real operation) is
+    // not a cleanup opportunity. Do not defer deletion into that visit.
+    if(storage.prepareSend&&w.memory.source.through===null&&!busy()&&!pendingRestoreRead&&(!readBusy||visitReadOnly)){
+     const target=w;routeBusy=true;
+     sameRpEntry=(async()=>{
+      try{
+       await storage.prepareSend(target,{compact:true,unbuilt:true});
+       if(w===target){sourceObservation.clear();V.normalizeCommunication(target);C.Storage.applyPreferences(target,sharedPrefs);if(open)render({keepChat:true});}
+      }catch{/* An uncertain cleanup never prevents normal use. */}
+      finally{sameRpEntry=null;routeBusy=false;}
+     })();
+     await sameRpEntry;
+    }
+   }
+   if(!busy()&&!readBusy){if(storage.unconfirmedUnbuilt?.has(w))try{await resumeUnbuiltCleanup();}catch{}settleCopies();void refreshTitle();}return;
+  }
+  departedWorld=null;routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
   try{
    if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}
    // Reuse the startup read only for the RP that is still active.
@@ -5557,27 +6312,30 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    const existing=seed?.id===current.worldId?seed:await storage.get('world:'+current.worldId);
    if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));
    await loadWorld(current.worldId,startup?existing:null);
-   void refreshTitle(true);if(open)await refreshFromCrack(true)
+   void refreshTitle(true);if(open)await refreshFromCrack(true,false,false,true)
   }catch(e){report(e)}finally{routeBusy=false}
  }
- async function loadWorld(id,startupWorld=null,primeGeneration=true){
+ async function loadWorld(id,startupWorld=null,primeGeneration=true,newVisit=w?.id!==id){
+  if(newVisit)explicitSourceWorlds.delete(id);
+  generation?.setWatchWorld?.(null);
+  sourceObservation.clear();
   if(sendPreview&&w?.id!==id)sendPreview.departed=true;
   closeSheet(true);selection=null;roomSelection=null;rid='';screen='list';query='';
   w=startupWorld??await storage.get('world:'+id);if(!w)throw Error('RP를 찾을 수 없습니다.');
   V.normalizeCommunication(w);tab='modern';letterWriting.clear();
   if(w.settings.contextTokens===32000&&!w.settings.contextLimitSource&&!w.settings.model){
-   if(startupWorld)return loadWorld(id);
+   if(startupWorld)return loadWorld(id,null,primeGeneration,newVisit);
    w.settings.contextTokens=128000;w.settings.contextLimitSource='default';await storage.save(w)
   }
   const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;
   sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);
-  if(primeGeneration&&generation&&platform.current?.()?.worldId===id)void generation.prime(id);
   if(storage.prepareSend){
-   try{await storage.prepareSend(w)}catch(e){
-    if(startupWorld&&e?.code==='send_journal_world_changed'&&platform.current?.()?.worldId===id)return loadWorld(id,null,false);
+   try{await storage.prepareSend(w,{compact:true,unbuilt:newVisit,confirmed:false});V.normalizeCommunication(w);if(meta?.name)w.name=meta.name;C.Storage.applyPreferences(w,sharedPrefs)}catch(e){
+    if(startupWorld&&e?.code==='send_journal_world_changed'&&platform.current?.()?.worldId===id)return loadWorld(id,null,false,newVisit);
     throw e;
    }
   }
+  syncGenerationScope();
   await storage.set('active-world',id);
   // The launcher can finish initialization before its first panel render.
   if(open||!externalLauncher||main.firstElementChild)render();
@@ -5621,15 +6379,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  async function saveView(geometry=false){clearTimeout(draftTimer);return persistView(viewRecord(geometry));}
  function queueView(geometry=false){clearTimeout(draftTimer);const entry=viewRecord(false);draftTimer=setTimeout(()=>{const latest=geometry&&screen==='chat'&&room()&&windowKey()===entry?.key?viewRecord(true):entry;persistView(latest).catch(report)},1200)}
  function flushDraft(){if(screen==='chat'&&room()){room().draft=composeDraft(room());saveView(false).catch(report)}}
- function showSheet(title,body,footer='',kind='',fullPage=false){selects.close();const key=kind||title,existing=overlay.firstElementChild,same=!overlay.hidden&&sheetKey===key;let top=0,details=[];
-  if(existing&&!overlay.hidden){if(same){top=existing.querySelector('.sheet-body')?.scrollTop||0;details=[...existing.querySelectorAll('details')].map(d=>d.open)}else sheetStack.push({node:existing,kind:sheetKind,key:sheetKey,top:existing.querySelector('.sheet-body')?.scrollTop||0,focus:root.activeElement});}
+ function showSheet(title,body,footer='',kind='',fullPage=false){selects.close();const key=kind||title,existing=overlay.firstElementChild,same=!overlay.hidden&&sheetKey===key;if(!same)importIntentEpoch++;let top=0,details=[],priorError='';
+  if(existing&&!overlay.hidden){if(same){priorError=existing.querySelector('#sheet-error')?.textContent||'';top=existing.querySelector('.sheet-body')?.scrollTop||0;details=[...existing.querySelectorAll('details')].map(d=>d.open)}else sheetStack.push({node:existing,kind:sheetKind,key:sheetKey,top:existing.querySelector('.sheet-body')?.scrollTop||0,focus:root.activeElement});}
   if(overlay.hidden)focusReturn=root.activeElement||document.activeElement;sheetKind=kind;sheetKey=key;overlay.hidden=false;overlay.innerHTML=`<section class="sheet${fullPage?" full-page":""}" role="dialog" aria-modal="true" aria-label="${escape(title)}"><div class="sheet-head">${fullPage?ib('뒤로','close-sheet','back'):''}<h2>${escape(title)}</h2>${fullPage?'':ib('닫기','close-sheet','close')}</div><div class="sheet-body"><div id="sheet-error" class="error" role="alert"></div>${body}</div>${footer?`<div class="sheet-footer">${footer}</div>`:''}</section>`;main.inert=true;
   selects.refresh(overlay);
-  if(same){[...overlay.querySelectorAll('details')].forEach((d,i)=>d.open=!!details[i]);$('.sheet-body').scrollTop=top}else queueMicrotask(()=>overlay.querySelector('button')?.focus({preventScroll:true}));
+  if(same){if(priorError&&priorError!==readError&&priorError!=='원문을 불러오고 있어요. 열람과 화면 이동은 가능합니다.')$('#sheet-error').textContent=priorError;[...overlay.querySelectorAll('details')].forEach((d,i)=>d.open=!!details[i]);$('.sheet-body').scrollTop=top}else queueMicrotask(()=>overlay.querySelector('button')?.focus({preventScroll:true}));
  }
  // Full-height pages share the existing stack, preserving nested editor forms and native Back.
  const showPage=(title,body,footer='',kind='')=>showSheet(title,body,footer,kind,true);
  function closeSheet(all=false){
+  importIntentEpoch++;
   selects.close();
   if(all||sheetKind==='guide-editor')guideEdit=null;
   if(all||sheetKind==='guide-settings')guideDraft=null;
@@ -5679,6 +6438,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   }
  }
  function render({bottom=false,prepend=false,keepChat=false}={}){
+  syncGenerationScope();
   cancelSentScroll();if(!w)return;host.dataset.medium=activeMedium();host.dataset.fontSize=w.settings.fontSize||'normal';const s=$('.view-scroll'),key=w.id+':'+screen+':'+rid,oldTop=s?.scrollTop??scrollPositions.get(key)??0,oldHeight=s?.scrollHeight||0;
   const current=screen==='chat'&&room(),limit=current&&windowCount();
   const draftMarkup=current&&keepChat&&s?.dataset.roomKey===windowKey()?renderChat(current):null;
@@ -6069,7 +6829,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function letterRequestSheet(r=null,seed=null){if(w.memory.source.through===null)throw Error('기억을 먼저 준비해 주세요.');if(!pc())throw Error('PC 정보가 필요합니다.');const npcs=w.memory.actors.filter(a=>a.role==='NPC');if(!npcs.length)throw Error('편지를 보낼 인물이 없습니다.');showSheet(r&&V.pendingIds(r).size?'답서 받기':r?'새 편지 받기':'새 편지',`<div class="stack">${r?'':`<label>시작 방식<select id="letter-start"><option value="receive">편지 받기</option><option value="send">먼저 보내기</option></select></label><label>상대 인물<select id="letter-sender">${npcs.map(a=>`<option value="${escape(a.id)}">${escape(actor(a.id).name)}</option>`).join('')}</select></label>`}${r?'':referencePicker(null,seed)}<label>편지 길이<select id="letter-request-length"><option value="short">짧은 편지</option><option value="long" selected>긴 편지</option></select></label><label>상황 또는 주제 (선택)${area('letter-topic','','비우면 최신 RP 상황에 어울리는 편지가 와요.')}</label><p class="muted" id="letter-start-help">${r&&V.pendingIds(r).size?'보낸 편지에 대한 답서 한 통을 받아요.':'NPC가 먼저 한 통을 보내요. 답장하지 않아도 됩니다.'}</p></div>`,button('편지 받기','confirm-letter',r?.id||'','primary'),'letter-request');if(seed&&!r){const input=document.createElement('input');input.type='hidden';input.id='continuation-source';input.value=seed.id;$('.sheet-body').append(input);const match=seed.members.find(id=>w.memory.actors.some(a=>a.id===id&&a.role==='NPC'));if(match)$('#letter-sender').value=match;}}
  const settingsRow=(title,sub,act,icon)=>`<button class="settingsrow" data-act="${act}"><span class="icon-tile">${svg(icon)}</span><span class="grow"><b>${title}</b><small>${sub}</small></span>${svg('chevron')}</button>`;
  function renderSettings(){
-  const pendingLabel=w.invalidFrom!==null?`${V.pendingTurns(w)}턴 갱신 필요`:`미정리 ${V.observedPendingTurns(w)}턴`;
+  const pendingLabel=w.invalidFrom!==null?`${V.pendingTurns(w)}턴 갱신 필요`:`미정리 ${V.observedPendingTurns(sourceView())}턴`;
   main.innerHTML=header('설정')+`<div class="scroll view-scroll pad settings-home"><div class="stack">
     <section><h3>공통 설정</h3><div class="settings-group">${settingsRow('AI 연결','공급자 · 모델 · AI 오류 기록','connection','link')}
     ${settingsRow('화면과 메시지','포인트 컬러 · 화면 모드 · 글자 크기 · 도착 속도','appearance','color')}</div></section>
@@ -6610,17 +7370,18 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined});
  }
  function memorySheet(){
-  const missing=V.pendingTurns(w),observedMissing=V.observedPendingTurns(w),ready=!!w.turns.length,locked=busy()||readBusy;
+  const sourceWorld=sourceView(),missing=V.pendingTurns(sourceWorld),observedMissing=V.observedPendingTurns(sourceWorld),ready=!!sourceWorld.turns.length,locked=busy()||readBusy;
   const noBuildableUpdates=ready&&w.memory.source.through!==null&&missing===0&&w.invalidFrom===null;
   const finishing=!locked&&(w.invalidFrom!=null||w.canonPendingFrom!=null)&&w.memoryRecovery?.some(r=>r.workOnly)&&service.memoryState(w.id)?.stage!=='elsewhere';
   const initial=w.memory.source.through===null&&w.invalidFrom==null&&w.canonPendingFrom==null;
   const restart=initial&&service.failedInitialRun(w);
   const lightButton=initial&&(!service.autoBlocked(w.id)||restart)?
    (restart?button('경량으로 처음부터 다시 구축','restart-light',restart,'secondary',locked||!ready):
-    button('AI로 기억 구축 (경량)','build-light','','secondary',locked||!ready))+
+    button('AI로 기억 구축 (경량)','build-light','','secondary',busy()||!ready))+
    '<p class="muted">경량은 인물의 말투와 관계, 주요 사건을 중심으로 정리해요. 일부 세부 기억이 생략될 수 있어요.</p>':'';
-  const idleBuildLabel=observedMissing?'원문 확정 대기':w.memoryRecovery?.some(r=>r.items.length)?'미정리 0턴 · 미반영 항목 있음':'정리 완료 · 미정리 0턴';
-  showSheet('기억과 원문',`<div class="stack memory-ui">${finishing?'<div id="recovery-finish" class="memory-actions memory-ui-card" hidden></div>':''}<div class="memory-overview" data-recovery-normal><div class="memory-overview-counts"><div><p class="muted">저장된 RP 원문</p><h2>${escape(V.turnLabel(w.turns))}</h2></div><div><p class="muted">${isModern()?'메신저':'편지'} 기억</p><h2>${w.invalidFrom!==null?'복구 필요':w.memory.source.through===null?'미구축':w.memory.source.through+'턴까지'}</h2></div></div>${w.invalidFrom!==null?`<p class="notice error">${missing===0?`${w.invalidFrom}턴부터 원문이 삭제되었어요. 삭제된 근거와 관련된 기억을 복구해야 해요.`:`${w.invalidFrom}턴부터 원문이 변경되었어요. 변경된 범위만 복구합니다.`} 이전 기억은 보존되어 있어요.</p>`:''}<p class="muted">${w.invalidFrom!==null?(missing===0?'삭제된 원문 근거 복구 필요':'갱신 필요 '+missing+'턴'):'미정리 '+observedMissing+'턴'} · 답장에는 정리된 기억을 사용해요.</p></div><p id="read-status" class="muted">${escape(readBusy?readProgress:readError)}</p>${finishing?'<div data-recovery-normal>':''}<div id="memory-progress" class="memory-progress" hidden></div>${finishing?'</div>':''}${w.memoryRecovery?.length?recoveryActions(locked):''}<h3>1. RP 원문</h3><div class="memory-actions memory-ui-card">${button(readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침','sync','','secondary',!platform.canRead||locked)}<p class="muted">기기에 원문을 저장합니다. AI 연결은 필요하지 않아요.</p><p class="muted">본편을 수정했다면 원문을 새로고침해 기억 복구가 필요한지 확인하세요. 자동 갱신을 켠 경우 최근 50개 메시지(약 25턴)의 변경은 자동으로 감지해요.</p></div><h3>2. ${isModern()?'메신저':'편지'} 기억</h3><div class="memory-actions memory-ui-card">${finishing?'<div class="memory-actions" data-recovery-normal>':''}${button(service.memoryState(w.id)?.active?'기억 정리 중…':readBusy?'원문을 불러오는 중…':noBuildableUpdates?idleBuildLabel:w.invalidFrom!==null?'변경된 기억 복구하기':w.memory.source.through===null?'AI로 기억 구축':'AI로 이어서 정리','build','','primary',locked||!ready||noBuildableUpdates||service.autoBlocked(w.id))}${lightButton}<p class="muted">최신 본편을 답장에 반영하려면 ‘AI로 이어서 정리’를 이용하거나 자동 갱신에서 ‘본편 N턴 진행 시’를 선택하세요.</p>${finishing?'</div>':''}${w.memory.source.through===null&&V.longSource(w.turns)?'<p class="notice">원문 분량이 많아요. 외부 AI로 처음 기억을 구축한 뒤 연결한 AI로 이어서 정리할 수 있어요. 내부 구축도 이용할 수 있습니다.</p>':''}${button('현재 기억 보기 · 수정','edit-memory','','secondary',w.memory.source.through===null)}</div><div class="memory-folds">${replyQuoteControls(locked)}<details class="memory-details"><summary>외부 AI로 기억 정리</summary><div class="memory-actions">${button('이어서 기억 정리','external','','secondary',!ready||locked||noBuildableUpdates||w.memory.source.through===null)}<p class="muted">기존 기억을 유지하고 미정리 원문만 추가로 정리해 기억을 갱신합니다. 원문 수정·삭제 시 필요한 범위를 복구합니다.</p>${button('전체 재구축','external-full','','secondary',!ready||locked)}<p class="muted">최초 기억 정리 또는 전체 RP 원문을 바탕으로 기억을 처음부터 다시 구축할 때 사용합니다.</p>${button('정리 결과 TXT 가져오기','import-memory','','secondary',locked)}<p class="muted">외부 AI에 ZIP을 그대로 전달하고, AI가 완성한 RP-Messenger-Memory.txt를 선택하세요.</p></div></details><details class="memory-details"><summary>원문·기억 관리 및 고급 설정</summary><div class="memory-advanced"><h4>원문과 기억</h4><div class="ui-action-group">${button('RP 원문 TXT 가져오기','log','','secondary',locked)}${button('현재 기억 TXT 다운로드','download-memory','','secondary',w.memory.source.through===null)}${button('원문 검색','source-search','','secondary',!ready)}</div><h4>AI 지침</h4><div class="ui-action-group">${button('기억 정리 지침','memory-guide','','secondary')}${button('답장 생성 지침','generate-guide','','secondary')}${button('번역 지침','translation-guide','','secondary')}</div>${service.diagnostics?`<h4>오류 확인</h4><div class="ui-action-group">${button('성능 진단 JSON 다운로드(오류 확인용)','export-performance','','secondary')}<p class="muted ui-diagnostic-help">기억 정리 단계·소요 시간·오류 코드 확인용 파일이에요. RP 원문, 메신저 대화 및 AI 응답 본문은 포함되지 않아요.</p></div>`:''}</div></details></div><h3>자동 기억 갱신</h3><div class="memory-actions memory-ui-card"><label>갱신 시점<select id="auto-when">${[['off','끄기'],['rp','본편 N턴 진행 시']].map(([v,n])=>`<option value="${v}" ${(w.settings.autoConsent&&w.settings.autoWhen==='rp'?'rp':'off')===v?'selected':''}>${n}</option>`).join('')}</select></label><p class="muted">본편 N턴 진행 시: 크랙 채팅 탭이 화면에 열려 있을 때 새 원문을 주기적으로 확인하고 기준 턴에 도달하면 자동으로 기억을 정리해요. 메신저를 사용하지 않아도 AI 사용량이 발생할 수 있어요. 최초 구축 후에만 작동합니다.</p><label>갱신 기준 턴 수${field('auto-threshold',w.settings.autoUpdate||20,'','number')}</label><p class="memory-recommendation">자동 기억 정리는 20턴 간격을 권장해요.</p><p class="muted">0은 OFF. 원문 확인은 크랙 조회 및 기기 내 비교만 수행해요. AI 비용은 기억을 실제로 정리할 때만 발생합니다.</p>${button('자동 갱신 설정 저장','save-auto','','primary',locked)}</div></div>`,'','memory');updateAutoControls();updateReadUI();paintMemoryProgress();paintGenerationNotice();if(finishing)showFinishOption(w,$('#recovery-finish'))}
+  const activePlan=service.memoryState(w.id)?.active&&service.memoryDisplayPlan(w.id);
+ const idleBuildLabel=observedMissing?'원문 확정 대기':w.memoryRecovery?.some(r=>r.items.length)?'미정리 0턴 · 미반영 항목 있음':'정리 완료 · 미정리 0턴';
+  showSheet('기억과 원문',`<div class="stack memory-ui">${finishing?'<div id="recovery-finish" class="memory-actions memory-ui-card" hidden></div>':''}<div class="memory-overview" data-recovery-normal><div class="memory-overview-counts"><div><p class="muted">${sourceWorld===w?'저장된 RP 원문':'조회한 RP 원문'}</p><h2>${escape(V.turnLabel(sourceWorld.turns))}</h2></div><div><p class="muted">${isModern()?'메신저':'편지'} 기억</p><h2 id="memory-boundary-state">${activePlan==='rewind'?'되감는 중':activePlan==='align'?'맞추는 중':w.invalidFrom!==null?'복구 필요':w.memory.source.through===null?'미구축':w.memory.source.through+'턴까지'}</h2></div></div>${w.invalidFrom!==null?`<p class="notice error">${missing===0?`${w.invalidFrom}턴부터 원문이 삭제되었어요. 삭제된 근거와 관련된 기억을 복구해야 해요.`:`${w.invalidFrom}턴부터 원문이 변경되었어요. 변경된 범위만 복구합니다.`} 이전 기억은 보존되어 있어요.</p>`:''}<p class="muted">${w.invalidFrom!==null?(missing===0?'삭제된 원문 근거 복구 필요':'갱신 필요 '+missing+'턴'):'미정리 '+observedMissing+'턴'} · 답장에는 정리된 기억을 사용해요.</p></div><p id="read-status" class="muted">${escape(readBusy?readProgress:readError)}</p>${finishing?'<div data-recovery-normal>':''}<div id="memory-progress" class="memory-progress" hidden></div>${finishing?'</div>':''}${w.memoryRecovery?.length?recoveryActions(locked):''}<h3>1. RP 원문</h3><div class="memory-actions memory-ui-card">${button(readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침','sync','','secondary',!platform.canRead||locked)}<p class="muted">기기에 원문을 저장합니다. AI 연결은 필요하지 않아요.</p><p class="muted">본편을 수정했다면 원문을 새로고침해 기억 복구가 필요한지 확인하세요. 자동 갱신을 켠 경우 최근 50개 메시지(약 25턴)의 변경은 자동으로 감지해요.</p></div><h3>2. ${isModern()?'메신저':'편지'} 기억</h3><div class="memory-actions memory-ui-card">${finishing?'<div class="memory-actions" data-recovery-normal>':''}${button(service.memoryState(w.id)?.active?(activePlan==='rewind'?'기억 되감는 중…':activePlan==='align'?'기억 맞추는 중…':'기억 정리 중…'):noBuildableUpdates?idleBuildLabel:w.invalidFrom!==null?'변경된 기억 복구하기':w.memory.source.through===null?'AI로 기억 구축':'AI로 이어서 정리','build','','primary',busy()||!ready||noBuildableUpdates||service.autoBlocked(w.id))}${lightButton}<p class="muted">최신 본편을 답장에 반영하려면 ‘AI로 이어서 정리’를 이용하거나 자동 갱신에서 ‘본편 N턴 진행 시’를 선택하세요.</p>${finishing?'</div>':''}${w.memory.source.through===null&&V.longSource(w.turns)?'<p class="notice">원문 분량이 많아요. 외부 AI로 처음 기억을 구축한 뒤 연결한 AI로 이어서 정리할 수 있어요. 내부 구축도 이용할 수 있습니다.</p>':''}${button('현재 기억 보기 · 수정','edit-memory','','secondary',w.memory.source.through===null)}</div><div class="memory-folds">${replyQuoteControls(locked)}<details class="memory-details"><summary>외부 AI로 기억 정리</summary><div class="memory-actions">${button('이어서 기억 정리','external','','secondary',!ready||busy()||noBuildableUpdates||w.memory.source.through===null)}<p class="muted">기존 기억을 유지하고 미정리 원문만 추가로 정리해 기억을 갱신합니다. 원문 수정·삭제 시 필요한 범위를 복구합니다.</p>${button('전체 재구축','external-full','','secondary',!ready||busy())}<p class="muted">최초 기억 정리 또는 전체 RP 원문을 바탕으로 기억을 처음부터 다시 구축할 때 사용합니다.</p>${button('정리 결과 TXT 가져오기','import-memory','','secondary',busy())}<p class="muted">외부 AI에 ZIP을 그대로 전달하고, AI가 완성한 RP-Messenger-Memory.txt를 선택하세요.</p></div></details><details class="memory-details"><summary>원문·기억 관리 및 고급 설정</summary><div class="memory-advanced"><h4>원문과 기억</h4><div class="ui-action-group">${button('RP 원문 TXT 가져오기','log','','secondary',busy())}${button('현재 기억 TXT 다운로드','download-memory','','secondary',w.memory.source.through===null)}${button('원문 검색','source-search','','secondary',!ready)}</div><h4>AI 지침</h4><div class="ui-action-group">${button('기억 정리 지침','memory-guide','','secondary')}${button('답장 생성 지침','generate-guide','','secondary')}${button('번역 지침','translation-guide','','secondary')}</div>${service.diagnostics?`<h4>오류 확인</h4><div class="ui-action-group">${button('성능 진단 JSON 다운로드(오류 확인용)','export-performance','','secondary')}<p class="muted ui-diagnostic-help">기억 정리 단계·소요 시간·오류 코드 확인용 파일이에요. RP 원문, 메신저 대화 및 AI 응답 본문은 포함되지 않아요.</p></div>`:''}</div></details></div><h3>자동 기억 갱신</h3><div class="memory-actions memory-ui-card"><label>갱신 시점<select id="auto-when">${[['off','끄기'],['rp','본편 N턴 진행 시']].map(([v,n])=>`<option value="${v}" ${(w.settings.autoConsent&&w.settings.autoWhen==='rp'?'rp':'off')===v?'selected':''}>${n}</option>`).join('')}</select></label><p class="muted">본편 N턴 진행 시: 크랙 채팅 탭이 화면에 열려 있을 때 새 원문을 주기적으로 확인하고 기준 턴에 도달하면 자동으로 기억을 정리해요. 메신저를 사용하지 않아도 AI 사용량이 발생할 수 있어요. 최초 구축 후에만 작동합니다.</p><label>갱신 기준 턴 수${field('auto-threshold',w.settings.autoUpdate||20,'','number')}</label><p class="memory-recommendation">자동 기억 정리는 20턴 간격을 권장해요.</p><p class="muted">0은 OFF. 원문 확인은 크랙 조회 및 기기 내 비교만 수행해요. AI 비용은 기억을 실제로 정리할 때만 발생합니다.</p>${button('자동 갱신 설정 저장','save-auto','','primary',locked)}</div></div>`,'','memory');updateAutoControls();updateReadUI();paintMemoryProgress();paintGenerationNotice();if(finishing)showFinishOption(w,$('#recovery-finish'))}
  function updateAutoControls(){const when=$('#auto-when'),threshold=$('#auto-threshold');if(!when||!threshold)return;const locked=busy()||readBusy;when.disabled=locked;threshold.disabled=locked||when.value!=='rp';}
  function getViewingMemory(){return memoryPreview?(pendingImport?.kind==='memory'?pendingImport.data:null):w.memory}
  function memoryView(m,{preview=false,reset=true}={}){memoryPreview=preview;if(reset){memoryActor=m.actors.find(a=>a.role==='NPC')?.id||m.actors[0]?.id||'all';memoryCategory='all';memoryQuery='';memoryPage=50;}const names=m.actors.map(a=>`<option value="${escape(a.id)}" ${a.id===memoryActor?'selected':''}>${escape(a.name)}${a.role==='PC'?' (PC)':''}</option>`).join('');const memoryFilters=`<label>인물<select id="memory-actor"><option value="all" ${memoryActor==='all'?'selected':''}>전체 인물 · 세계관</option>${names}</select></label><label>항목<select id="memory-category">${[['all','전체'],['profile','인물 정보 · 말투'],['experiences','관계 · 경험'],['current','현재 상황'],['quotes','원문 근거']].map(([v,n])=>`<option value="${v}" ${v===memoryCategory?'selected':''}>${n}</option>`).join('')}</select></label>`,memorySearch=`<label class="searchbox">${svg('search')}${field('memory-query',memoryQuery,'기억 내용 검색')}</label>`;(preview?showSheet:showPage)(preview?'기억 가져오기 검토':'메신저 기억',`<div class="stack"><p class="muted">${m.source.from??'—'}–${m.source.through??'—'}턴 · 인물 ${m.actors.length}명 · 경험 ${m.experiences.length}개 · 현재 상황 ${m.current.length}개</p>${preview?'<p class="notice">기존 기억과 인물 ID를 검증했습니다. 내용을 확인한 뒤 적용하세요.</p>':''}${m.memoryMeta?.heldChanges?.length?`<details class="notice"><summary class="error">잠금으로 갱신 보류 ${m.memoryMeta.heldChanges.length}개</summary><p class="muted">마지막으로 보류된 제안입니다. 실제 기억에는 적용되지 않았어요.</p>${m.memoryMeta.heldChanges.map(x=>`<p><b>${escape(m.actors.find(a=>a.id===x.target.id)?.name||x.target.id)} · ${escape(x.target.field||x.target.collection)}</b></p><div class="memory-text">${escape(typeof x.proposed==='string'?x.proposed:JSON.stringify(x.proposed))}</div>`).join('')}</details>`:''}${preview?memoryFilters+memorySearch:memorySearch+'<div class="editor-memory-filters">'+memoryFilters+'</div>'}<div id="memory-cards" class="stack"></div>${!preview?button('이전 기억 이력 보기','memory-history','','secondary'):''}</div>`,preview?button('가져오기 확정','confirm-import','','primary',busy()||readBusy):'',preview?'memory-import':'memory-view');drawMemoryCards()}
@@ -6693,14 +7454,33 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function backupChecks(prefix,parts,defaults){return parts.map(k=>`<label class="switchrow backup-check"><span>${backupLabels[k][0]}<small>${backupLabels[k][1]}</small></span><input type="checkbox" id="${prefix}-${k}" ${defaults.includes(k)?'checked':''}></label>`).join('');}
  const checkedParts=prefix=>V.BACKUP_PARTS.filter(k=>$('#'+prefix+'-'+k)?.checked);
  async function showBackup(){
-  const previous=await storage.get('before-restore:'+w.id),count=w.pendingReroll?.groups.reduce((total,group)=>total+group.ids.length,0)||0;
+  let previous,beforeError=false;
+  try{previous=await storage.beforeRestore(w.id);}catch{previous={before:null};beforeError=true;}
+  const count=w.pendingReroll?.groups.reduce((total,group)=>total+group.ids.length,0)||0;
   const rerolls=count?`<div id="backup-rerolls" hidden><div class="row spread"><span>리롤 답장 ${count}개가 있어요</span>${helpButton('backup-reroll-help','리롤 백업 자세히')}</div><p class="muted" id="backup-reroll-help" hidden>체크하면 미확정 리롤 답장도 원문과 함께 저장해요. 체크를 해제하면 리롤이 있는 턴의 사용자 메시지와 답장을 모두 빼고, 바로 전 AI 답장까지만 저장해요. 복원할 때는 현재 본편에 남아 있는 리롤 답장만 가져와요.</p><label class="switchrow">리롤 답장도 백업에 포함<input id="backup-include-rerolls" type="checkbox" checked></label></div>`:'';
-  showSheet('백업과 복원',`<div class="stack">${roomNotice()}<p class="notice">원하는 항목만 백업하고 각각 복원할 수 있어요. 원문을 빼도 검증용 해시는 포함됩니다.</p>${backupChecks('backup',V.BACKUP_PARTS,['memory','conversations'])}${rerolls}${button('선택 항목 백업 다운로드','export-backup','','primary')}${button('백업 파일 가져오기','import-backup','','secondary')}${button('다른 방 데이터 가져오기','other-backup','','secondary')}${previous?button('복원 전 데이터 다운로드','export-before-restore','','secondary'):''}<p class="muted">백업에 담긴 원문 구간이 현재 본편과 다르면 ‘기억’만 선택해 주세요. 현재 본편과 일치하는 가장 최근 체크포인트까지 복원할 수 있어요.</p></div>`,'','backup');
+  showSheet('백업과 복원',`<div class="stack">${roomNotice()}<p class="notice">원하는 항목만 백업하고 각각 복원할 수 있어요. 원문을 빼도 검증용 해시는 포함됩니다.</p><p class="notice">백업·복원은 한 번에 하나의 창·탭에서 진행해 주세요. 복원 중에는 같은 RP를 다른 창·탭에서 동시에 조작하지 마세요.</p><p class="muted">다른 브라우저로 백업을 옮길 때는 기억 구축 및 백업 작업을 완료한 뒤 가져와 주세요.</p>${backupChecks('backup',V.BACKUP_PARTS,['memory','conversations'])}${rerolls}${button('선택 항목 백업 다운로드','export-backup','','primary')}${button('백업 파일 가져오기','import-backup','','secondary')}${button('다른 방 데이터 가져오기','other-backup','','secondary')}${previous.before?button('복원 전 데이터 다운로드','export-before-restore','','secondary'):''}${beforeError?'<p class="muted">복원 전 자료를 확인하지 못했어요.</p>':''}<p class="muted">백업 원문이 현재 본편과 다르면 대화방만 선택하여 가져올 수 있어요. 기억만 가져오는 경우에는 검증된 기억과 원문 근거를 확인합니다.</p></div>`,'','backup');
  }
 
- async function backupPreview(file,other){if(!file||![V.BACKUP,V.PARTIAL_BACKUP].includes(file.schema))throw Error('지원하지 않는 백업 파일입니다.');if((file.worldId!==w.id)!==other)throw Error(other?'같은 RP는 일반 복원 메뉴를 사용하세요.':'다른 RP는 다른 방 데이터 가져오기를 사용하세요.');const parts=(file.schema===V.BACKUP?V.BACKUP_PARTS:file.parts||[]).filter(k=>V.BACKUP_PARTS.includes(k)&&(!other||k!=='source'));if(!parts.length)throw Error('복원 가능한 항목이 없습니다.');backupCandidate={file,other,worldId:w.id};showSheet(other?'다른 방 데이터 가져오기':'복원할 항목',`<div class="stack"><p class="muted">${escape(file.name||file.world?.name||file.worldId)}</p>${backupChecks('restore',parts,other?parts.filter(k=>k==='memory'):parts)}<p class="notice">${other?'현재 원문과 일치하는 기억만 복사합니다. 대화는 선택 시 기존 방에 추가합니다.':'선택한 항목만 복원합니다. 대화 선택 시 현재 대화함을 백업 내용으로 교체합니다.'} 복원 전 데이터는 별도로 보관합니다.</p></div>`,button('원문 검증 및 미리보기','preview-selected','','primary'));}
+ function restoreNotice(state){
+  if(state?.unknown)return '복원은 적용됐어요. 복원 전 자료의 보관·정리 상태를 확인하지 못했어요. 다음 조회에서 다시 확인합니다.';
+  if(state?.archivePending)return '복원은 적용됐어요. 복원 전 자료는 임시 기록에 보존했지만 보관을 완료하지 못했어요. 다음 조회에서 보관을 다시 시도합니다.';
+  if(state?.cleanupPending)return '복원은 적용됐고 복원 전 자료도 보관했어요. 임시 기록 정리를 완료하지 못해 다음 조회에서 다시 시도합니다.';
+  return '';
+ }
+ async function backupPreview(file,other=null){
+  if(!file||![V.BACKUP,V.PARTIAL_BACKUP].includes(file.schema))throw Error('지원하지 않는 백업 파일입니다.');
+  if(other===null)other=file.worldId!==w.id;
+  if((file.worldId!==w.id)!==other)throw Error(other?'같은 RP는 일반 복원 메뉴를 사용하세요.':'다른 RP는 다른 방 데이터 가져오기를 사용하세요.');
+  const parts=(file.schema===V.BACKUP?V.BACKUP_PARTS:file.parts||[]).filter(k=>V.BACKUP_PARTS.includes(k)&&(!other||k!=='source'));
+  if(!parts.length)throw Error('복원 가능한 항목이 없습니다.');
+  pendingImport=null;backupCandidate={file,other,worldId:w.id};
+  showSheet(other?'다른 방 데이터 가져오기':'복원할 항목',`<div class="stack"><p class="muted">${escape(file.name||file.world?.name||file.worldId)}</p>${backupChecks('restore',parts,other?parts.filter(k=>k==='memory'):parts)}<p class="notice">${other?'현재 원문과 일치하는 기억과 대화만 복사합니다. 대화는 선택 시 기존 방에 추가합니다.':'선택한 항목만 복원합니다. 대화 선택 시 현재 대화함을 백업 내용으로 교체합니다.'} 복원 전 데이터는 별도로 보관합니다.</p></div>`,button('검증 및 미리보기','preview-selected','','primary'),'restore-parts');
+ }
+ function showRestorePreview(result){
+  showSheet('복원 미리보기',`<div class="stack"><p>${result.parts.map(k=>backupLabels[k][0]).join(' · ')}</p>${result.warnings.map(t=>`<p class="notice">${escape(t)}</p>`).join('')}<p class="notice">${result.parts.includes('memory')&&result.through!==null?result.through+'턴까지 기억을 복원할 수 있어요. '+(result.remaining?'남은 '+result.remaining+'턴은 이어서 정리할 수 있어요.':''):'원문 검증을 완료했어요.'}</p><p class="muted">${result.parts.includes('conversations')?(result.cross?'대화는 기존 방에 추가합니다. ':'현재 대화함을 백업 내용으로 교체합니다. '):''}선택하지 않은 항목은 유지합니다. 본편을 수정하지 않습니다.</p></div>`,button('기존 데이터 보존 후 복원','confirm-import','','primary'),'restore-preview');
+ }
 
- function rangeSheet(){if(!w.turns.length)throw Error('원문이 없습니다.');const r=room(),min=w.turns[0].n,max=w.turns.at(-1).n;showSheet('참고 RP 구간',`<div class="stack"><p class="muted">대화에 참고할 과거 구간입니다. 실제 대화 시각은 바뀌지 않아요.</p><p class="range-readout" id="range-readout">${(r.range||[min,max]).join(' – ')}턴</p><label>시작<input id="range-from" type="range" min="${min}" max="${max}" value="${r.range?.[0]??min}"></label><label>끝<input id="range-to" type="range" min="${min}" max="${max}" value="${r.range?.[1]??max}"></label>${button('참고 범위 해제','clear-range','','secondary')}</div>`,button('범위 적용','save-range','','primary'),'range')}
+ function rangeSheet(){const turns=sourceView().turns;if(!turns.length)throw Error('원문이 없습니다.');const r=room(),min=turns[0].n,max=turns.at(-1).n;showSheet('참고 RP 구간',`<div class="stack"><p class="muted">대화에 참고할 과거 구간입니다. 실제 대화 시각은 바뀌지 않아요.</p><p class="range-readout" id="range-readout">${(r.range||[min,max]).join(' – ')}턴</p><label>시작<input id="range-from" type="range" min="${min}" max="${max}" value="${r.range?.[0]??min}"></label><label>끝<input id="range-to" type="range" min="${min}" max="${max}" value="${r.range?.[1]??max}"></label>${button('참고 범위 해제','clear-range','','secondary')}</div>`,button('범위 적용','save-range','','primary'),'range')}
  function searchSheet(chat=false){showSheet(chat?'이 방 메시지 검색':'RP 원문 검색',`<div class="stack"><div class="row">${field('search-query','','인물명 · 별칭 · 사건')}${button('검색',chat?'do-chat-search':'do-source-search','','primary')}</div><div id="search-results"></div></div>`,'',chat?'chat-search':'source-search')}
 
  service.onprogress=(text,id,kind)=>{if(id&&id!==w?.id)return;if(kind==='memory'&&service.appendJobs.has(id)){paintMemoryProgress();return;}progress=text;paintMemoryProgress();syncReplyTyping();if(sheetKind==='roomopts'&&$('#archive-progress')&&service.replyRooms.get(w.id)===rid)$('#archive-progress').textContent=text;if(screen==='chat'&&room())updateReplyStatus(room());};
@@ -6756,7 +7536,21 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    const check=V.clone(r);if(reroll){const ids=new Set(V.rerollTargets(check,reroll,w).map(m=>m.id));check.messages=check.messages.filter(m=>!ids.has(m.id));for(const id of ids)V.archiveSourceChanged(check,id);}const backlog=V.roomHistoryPlan(check).backlog;const allowArchiveCatchup=!!backlog&&window.confirm('밀린 누적 기억을 먼저 정리합니다. 추가 AI 요청이 필요할 수 있습니다. 계속할까요?');if(backlog&&!allowArchiveCatchup){started=false;toast('밀린 기억 정리를 취소했습니다. 대화방 상세에서 정리할 수 있습니다.');return;}const wasFailed=!!r.failed;const output=await service.generate(target,r,{reroll,allowArchiveCatchup,owned,sentBasis,confirmed,controller,isCancelled:()=>signal.aborted||moved()});if(moved())return;if(wasFailed){clearTimeout(toastTimer);$('.toast').hidden=true;}request.arrived=true;animateReply(worldId,roomId,output);
   }catch(e){if(signal.aborted&&(e.code==='abort'||e.name==='AbortError'))return;if(started&&!moved()&&!owned){const current=w.rooms.find(x=>x.id===roomId);if(current&&!current.failed){current.failed={message:e.message,kind:reroll?'reroll':'reply',...(reroll?{rerollMode:reroll}:{})};try{await storage.save(w)}catch{}}}throw e}
  }
- async function dispatch(act,arg=''){
+ async function dispatch(act,arg='',afterRead=false){
+  if(storage.unconfirmedUnbuilt?.has(w)&&!['open','hide','back','close-sheet','settings','settings-close','memory','backup','worlds','switch-world','create-world','import-memory','import-backup','log','other-backup','import-other-file'].includes(act))await resumeUnbuiltCleanup();
+  if(!afterRead&&readBusy&&!busy()&&readWaitActions.has(act)&&readJob){
+   const ticket=importIntent(),key=JSON.stringify([ticket,act,arg]),full=readJobFull;
+   if(waitingReadActions.has(key))return waitingReadActions.get(key);
+   const promise=(async()=>{let readFailed=false,completed=true;try{completed=await readJob!==false;}catch(e){readFailed=true;if(!['preview-selected','export-backup','download-memory','export-room-txt','import-other-local'].includes(act))throw e;}
+    if(!validImportIntent(ticket))return;
+    return dispatch(act,arg,{failed:readFailed,full:full&&completed});
+   })().finally(()=>waitingReadActions.delete(key));waitingReadActions.set(key,promise);return promise;
+  }
+  const restoreTxtTarget=pendingRestoreRead&&act==='export-room-txt'?{worldId:w.id,roomId:rid}:null;
+  if(pendingRestoreRead&&!pickerActions.has(act)){
+   try{if(await resumeRestoreRead()&&act==='confirm-import')return;}
+   catch(error){if(['download-memory','export-backup','export-room-txt','import-memory','preview-selected','confirm-import','external','external-full','send','receive','next','reroll','reroll-single'].includes(act))throw error;}
+  }
   if(roomMutation)throw Error('데이터 변경 중입니다. 잠시 후 다시 시도하세요.');
   if(screen==='chat'&&room()?.identityArchive&&['send','receive','next','reroll','reroll-single','letter-write','letter-receive','select','edit-message','save-message','delete-message','confirm-delete-message','photo-description','save-photo-description','draft-photo-description','confirm-injection','preview'].includes(act))throw Error('보관된 대화방은 열람만 가능합니다.');
   if(['send','receive','next','reroll','reroll-single'].includes(act)&&activeReveal())throw Error('답장이 모두 표시되면 이어서 보낼 수 있어요.');
@@ -6765,7 +7559,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const displayAction=act==='edit-actor-field'&&arg==='display'||act==='save-actor-field'&&editDraft?.kind==='actor-field'&&editDraft.field==='display';
   const conversationAction=replyAction||['send-mode','attach-photo','remove-photo','draft-photo-description','save-draft-photo-description'].includes(act);
   const sendDuringAppend=conversationAction&&service.appendJobs.has(w?.id)&&!replyBusy();
-  if(!displayAction&&(busy()&&!sendDuringAppend||readBusy&&!conversationAction)&&!['generation-dismiss','generation-release','generation-export','pause','memory-help','toggle-memory-card','close-memory-card','hub-tab','hub-more','hub-detail','actor-basic-detail','hub-source','reserve-stop','cancel-reserve','stop-memory','refresh-memory-job','resume-memory','hide','open','back','settings-close','close-sheet','settings','room','worlds','appearance','preset','reset-theme','data-management','injection-format','insert-injection-token','bottom','cancel-selection','load-earlier','memory','edit-memory','memory-history','memory-history-view','memory-more','download-memory','export-performance','source-search','do-source-search','chat-search','do-chat-search','roomopts','actors','actor','connection','status','copy-message','memory-guide','generate-guide','translation-guide','guide-scope','guide-edit','guide-default','guide-inherit','guide-finish','backup','export-backup','export-before-restore','export-room-txt','injection-history','usage','error-details','export-errors','eta-help','reveal-all','trash','view-photo','tab','letter-write','letter-collapse'].includes(act))throw Error(readBusy?'원문을 불러오고 있어요. 열람과 화면 이동은 가능합니다.':'AI 요청 중에는 중복 발송 / 데이터 변경이 제한됩니다.');
+  if(!displayAction&&(busy()&&!sendDuringAppend||readBusy&&!conversationAction&&!pickerActions.has(act))&&!['generation-dismiss','generation-release','generation-export','pause','memory-help','toggle-memory-card','close-memory-card','hub-tab','hub-more','hub-detail','actor-basic-detail','hub-source','reserve-stop','cancel-reserve','stop-memory','refresh-memory-job','resume-memory','hide','open','back','settings-close','close-sheet','settings','room','worlds','appearance','preset','reset-theme','data-management','injection-format','insert-injection-token','bottom','cancel-selection','load-earlier','memory','edit-memory','memory-history','memory-history-view','memory-more','download-memory','export-performance','source-search','do-source-search','chat-search','do-chat-search','roomopts','actors','actor','connection','status','copy-message','memory-guide','generate-guide','translation-guide','guide-scope','guide-edit','guide-default','guide-inherit','guide-finish','backup','export-backup','export-before-restore','export-room-txt','injection-history','usage','error-details','export-errors','eta-help','reveal-all','trash','view-photo','tab','letter-write','letter-collapse'].includes(act))throw Error(readBusy?'원문을 불러오고 있어요. 열람과 화면 이동은 가능합니다.':'AI 요청 중에는 중복 발송 / 데이터 변경이 제한됩니다.');
   switch(act){
    case'generation-dismiss':
     if(autoHold?.worldId===w.id&&generation?.token(w.id)===Number(arg)){autoHold.hidden=true;paintGenerationNotice();}
@@ -6842,7 +7636,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     break;
    }
    case'repair-memory-items':if(!busy()&&!readBusy&&service.memoryState(w.id)?.itemRepairAvailable)await runMemory({repairItems:true});break;
-   case'retry-memory-fresh':if(!busy()&&(service.memoryState(w.id)?.recoveryAvailable||service.memoryState(w.id)?.failureCode==='pending_write')&&service.memoryState(w.id)?.stage!=='elsewhere'&&confirm('저장된 완료 응답을 폐기하고 실패한 구간을 다시 요청할까요? 추가 AI 사용량이 발생할 수 있습니다.'))await runMemory({refresh:true,retryFresh:true});break;
+   case'retry-memory-fresh':if(!busy()&&(service.memoryState(w.id)?.recoveryAvailable||service.memoryState(w.id)?.failureCode==='pending_write'||delayedRestoreJobNotice?.job===service.memoryState(w.id)&&delayedRestoreJobNotice.response==='stale')&&service.memoryState(w.id)?.stage!=='elsewhere'&&confirm('저장된 완료 응답을 폐기하고 실패한 구간을 다시 요청할까요? 추가 AI 사용량이 발생할 수 있습니다.'))await runMemory({refresh:true,retryFresh:true});break;
    case'resume-memory':if(!busy()&&service.autoBlocked(w.id)&&service.memoryState(w.id)?.stage!=='elsewhere')await runMemory({refresh:true,checkConnection:service.memoryState(w.id)?.stage==='failed',supplement:false});break;
    case'eta-help':toast('이전 기억 정리 이력에서 예상한 시간이에요. AI 응답 속도와 원문 분량에 따라 달라질 수 있어요.');break;
    case'reveal-all':if(room())finishReveal(revealKey(room()));break;
@@ -6878,7 +7672,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     }else if(V.pendingIds(r).size)await reply(r);
     break;
    }
-   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();shell.hidden=false;$('.launch').hidden=true;viewport();await followRoute();if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack();break;
+   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();shell.hidden=false;$('.launch').hidden=true;viewport();await followRoute();if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack(false,false,false,true);break;
    case'hide':{
     if(!open)break;
     chatMarkup=null;
@@ -6980,7 +7774,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     if(record.replaceId){const prev=target.injections.find(x=>x.id===record.replaceId);if(prev)prev.state='replaced'}
     target.injections.push(record);E.confirmReroll(r);await storage.save(target);await storage.set('injection-journal:'+target.id,null);
     if(w!==target||(platform.kind==='crack'&&platform.current()?.worldId!==target.id))break;
-    closeSheet(true);selection=null;render();toast('주입 후 원문 일치를 확인했습니다.');if(platform.kind==='crack')await refreshFromCrack();break;
+    closeSheet(true);selection=null;render();toast('주입 후 원문 일치를 확인했습니다.');if(platform.kind==='crack')await refreshFromCrack(false,false,true);break;
    }
    case'injection-history':showSheet('주입 기록',`<div class="stack">${w.injections.map(r=>`<div class="card"><p>${r.messageIds.length}개 · ${escape(r.state)}</p><p class="muted">${escape(r.targetId||'')}</p>${r.state==='active'?button('이 블록만 제거','remove-injection',r.id,'danger',!platform.canWrite)+button('현재 선택으로 교체','replace-injection',r.id,'secondary',!platform.canWrite):''}</div>`).join('')||'<p class="muted">주입 기록이 없습니다.</p>'}</div>`);break;
    case'remove-injection':showSheet('주입 블록 제거','<p>이 도구가 추가한 블록만 제거합니다. 기존 본문은 보존합니다.</p>',button('제거 확정','confirm-remove-injection',arg,'danger'));break;
@@ -6988,7 +7782,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     const target=w,i=target.injections.findIndex(r=>r.id===arg);
     target.injections[i]=await injection.remove(target,target.injections[i],true);await storage.save(target);
     if(w!==target||(platform.kind==='crack'&&platform.current()?.worldId!==target.id))break;
-    closeSheet();toast('주입 블록을 제거했습니다.');if(platform.kind==='crack')await refreshFromCrack(true);break;
+    closeSheet();toast('주입 블록을 제거했습니다.');if(platform.kind==='crack')await refreshFromCrack(true,false,true);break;
    }
    case'replace-injection':{if(!selection?.size)throw Error('먼저 교체할 메시지를 선택하세요.');injectPlan=await injection.prepare(w,room(),[...selection],arg);showSheet('교체 주입 확인',`<div class="stack"><p>기존 주입 ${escape(arg)}를 현재 선택으로 교체합니다.</p><pre class="preview">${escape(injectPlan.block)}</pre></div>`,button('교체 확정','confirm-injection','','primary'));break}
    case'range':rangeSheet();break;
@@ -6996,40 +7790,111 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'clear-range':room().range=null;await storage.save(w);closeSheet();break;
    case'chat-search':searchSheet(true);break;
    case'source-search':searchSheet();break;
-   case'do-source-search':{const q=$('#search-query').value;const out=C.search(C.createIndex(w.turns),q,w.memory.actors.filter(a=>[a.name,...a.aliases].some(s=>C.norm(q).includes(C.norm(s)))).flatMap(a=>[a.name,...a.aliases]),{maxHits:12,maxChars:80000});$('#search-results').innerHTML=out.map(t=>`<details class="result"><summary>${t.n}턴 · ${escape(t.date||'RP 시각 미확인')}</summary><pre class="preview">${escape(C.turnText(t))}</pre></details>`).join('')||'<p class="muted">검색 결과가 없습니다.</p>';break}
+   case'do-source-search':{const q=$('#search-query').value;const out=C.search(C.createIndex(sourceView().turns),q,w.memory.actors.filter(a=>[a.name,...a.aliases].some(s=>C.norm(q).includes(C.norm(s)))).flatMap(a=>[a.name,...a.aliases]),{maxHits:12,maxChars:80000});$('#search-results').innerHTML=out.map(t=>`<details class="result"><summary>${t.n}턴 · ${escape(t.date||'RP 시각 미확인')}</summary><pre class="preview">${escape(C.turnText(t))}</pre></details>`).join('')||'<p class="muted">검색 결과가 없습니다.</p>';break}
    case'do-chat-search':{const q=C.norm($('#search-query').value);$('#search-results').innerHTML=room().messages.filter(m=>C.norm(m.original+' '+m.translation).includes(q)).map(m=>`<div class="result"><p class="muted">${escape(actor(m.senderId).name)}${shownMessageDate(m)?' · '+escape(shownMessageDate(m)):''}</p><div class="preview">${escape(m.original)}</div></div>`).join('')||'<p>검색 결과가 없습니다.</p>';break}
    case'memory':memorySheet();break;
    case'reset-conversations':resetDataSheet(false);break;
    case'confirm-reset-memory':{if(sheetKind!=='reset-memory')break;const resetMemoryData=!!$('#reset-memory-data')?.checked,resetActors=resetMemoryData&&!!$('#reset-actors')?.checked,types=['modern','letter'].filter(t=>$('#reset-'+t)?.checked);if(!resetMemoryData&&!types.length)throw Error('초기화할 항목을 선택하세요.');roomMutation=true;try{if(screen==='chat'&&room())capture();const next=V.cloneWorld(w),removed=types.length?V.resetConversations(next,types):[];if(resetMemoryData)V.resetMemory(next,{resetActors,discardProtection:!!$('#reset-protection')?.checked});await storage.save(next);w=next;if(removed.includes(rid)){clearTimeout(draftTimer);rid='';screen='list';selection=null;replyNotice=false;}roomSelection=null;await clearDeletedRoomViews(w.id,removed);if(resetMemoryData){service.staleCache.delete(w.id);await service.clearJob(w.id);autoAttempts.delete(w.id);}closeSheet();if(sheetKind==='memory')memorySheet();render();toast('선택한 항목을 초기화했습니다. 본편 원문과 주입 기록은 유지됩니다.');}finally{roomMutation=false}break;}
 
-   case'sync':{await refreshFromCrack(true);toast(`크랙 원문 ${V.turnLabel(w.turns)}을 가져왔습니다.`);break}
-   case'log':pick('.txt',async f=>{const targetId=w.id,rev=w.rev;const parsed=await V.ingest(await f.text(),targetId,w.injections);if(w.id!==targetId||w.rev!==rev)throw Error('RP가 변경되었습니다. 다시 가져오세요.');const next=V.reconcile(w,parsed);await storage.save(next);w=next;memorySheet();render();toast(`${V.turnLabel(w.turns)} 원문을 가져왔습니다. 파일 시험이며 자동 수집이 아닙니다.`)});break;
+   case'sync':{if(await refreshFromCrack(true,false,true,false,true)===false)break;toast(`크랙 원문 ${V.turnLabel(w.turns)}을 가져왔습니다.`);break}
+   case'log':pickImport('.txt',async (f,ticket)=>{const targetId=w.id,rev=w.rev;const parsed=await V.ingest(await f.text(),targetId,w.injections);if(!validImportIntent(ticket))return;if(w.id!==targetId||w.rev!==rev)throw Error('RP가 변경되었습니다. 다시 가져오세요.');const next=await V.reconcileConfirmed(w,parsed);await storage.save(next);w=next;explicitSourceWorlds.add(w.id);memorySheet();render();toast(`${V.turnLabel(w.turns)} 원문을 가져왔습니다. 파일 시험이며 자동 수집이 아닙니다.`)});break;
    case'restart-light':
     if(!busy()&&!readBusy&&arg&&arg===service.failedInitialRun(w)&&
        confirm('경량으로 처음부터 다시 구축할까요? 기본 구축의 진행 내역과 저장된 응답이 삭제되고 AI 사용량이 새로 발생해요. 취소하면 기존 작업이 유지됩니다.'))
      await runMemory({refresh:true,restartLight:arg});
     break;
    case'build-light':case'build':{if(sheetKind==='memory-import-done')closeSheet(true);await runMemory({refresh:true,light:act==='build-light'});break}
-   case'external':case'external-full':if(act==='external'&&w.memory.source.through===null)throw Error('먼저 전체 재구축으로 기억을 정리해 주세요.');download(act==='external-full'?'RP-Messenger-전체-재구축.zip':'RP-Messenger-이어서-기억-정리.zip',await V.exportPack(w,act==='external-full',await storage.get(V.GUIDE_SETTINGS_KEY)));toast('외부 AI 정리 ZIP을 만들었습니다.');break;
-   case'import-memory':{const id=w.id;pick('.txt,.json',async f=>{const raw=await f.text();if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');const rev=w.rev,up=await V.prepareMemoryImport(w,R.memoryJson(raw).value);if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})});break;}
-   case'confirm-import':{if(!pendingImport||w.id!==pendingImport.worldId||w.rev!==pendingImport.rev)throw Error('가져오기 검토 중 RP가 변경되었습니다.');const importedMemory=pendingImport.kind==='memory'||pendingImport.parts?.includes('memory');if(importedMemory&&service.memoryState(w.id)?.stage==='elsewhere')throw Error('다른 탭의 기억 정리를 먼저 종료하세요.');if(pendingImport.kind==='memory'){
-    const current=w,data=pendingImport.data;
+   case'external':case'external-full':await commitObservedSource();if(act==='external'&&w.memory.source.through===null)throw Error('먼저 전체 재구축으로 기억을 정리해 주세요.');download(act==='external-full'?'RP-Messenger-전체-재구축.zip':'RP-Messenger-이어서-기억-정리.zip',await V.exportPack(w,act==='external-full',await storage.get(V.GUIDE_SETTINGS_KEY)));toast('외부 AI 정리 ZIP을 만들었습니다.');break;
+   case'import-memory':{const id=w.id;pickImport('.txt,.json',async (f,ticket)=>{const raw=await f.text();if(!validImportIntent(ticket))return;if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');const data=R.memoryJson(raw).value;await commitObservedSource();const rev=w.rev,up=await V.prepareMemoryImport(w,data);if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})});if(pendingRestoreRead&&!readBusy)await resumeRestoreRead();break;}
+   case'confirm-import':{if(afterRead?.failed)throw Error('원문을 확인하지 못했어요. 기존 자료는 유지됩니다.');if(!pendingImport||w.id!==pendingImport.worldId||w.rev!==pendingImport.rev&&!afterRead)throw Error('가져오기 검토 중 RP가 변경되었습니다.');
+    if(afterRead&&pendingImport.kind==='memory'){
+     const verified=await V.prepareMemoryImport(w,pendingImport.data);
+     if(!C.Guard.eq(verified,pendingImport.data)){pendingImport={...pendingImport,data:verified,rev:w.rev};memoryView(verified,{preview:true});break;}
+     pendingImport.rev=w.rev;
+    }
+    const request=pendingImport;let current=w;
+    // The previewed world, its parts and its recovery records are applied together. They are
+    // rebuilt together only when the RP was saved again after the preview.
+    if(request.kind==='backup'&&request.file&&!(request.rev===current.rev&&request.preview?.world===request.data)){
+     roomMutation=true;try{
+     const result=await V.restoreSelected(current,request.file,request.parts,{other:request.other});
+     if(afterRead&&request.rev!==current.rev){
+      const prior=request.preview;
+      if(!C.Guard.eq(request.parts,result.parts)||request.parts.includes('memory')&&(!C.Guard.eq(prior.world.memory,result.world.memory)||prior.world.invalidFrom!==result.world.invalidFrom||prior.world.canonPendingFrom!==result.world.canonPendingFrom)||request.parts.includes('source')&&(!C.Guard.eq(prior.world.turns,result.world.turns)||prior.world.sourceHash!==result.world.sourceHash)){
+       request.preview=result;request.parts=result.parts;request.rev=current.rev;showRestorePreview(result);break;
+      }
+     }
+     const recoveryRecords=result.parts.includes('memory')&&(request.file.recovery||current.memoryRecovery?.length)?await service.prepareRecoveryRestore(current,request.file,result):[];
+     Object.assign(request,{preview:result,data:result.world,parts:result.parts,recoveryRecords,rev:current.rev});
+    }finally{roomMutation=false;}
+    }
+    const importedMemory=request.kind==='memory'||request.parts?.includes('memory');
+    if(importedMemory&&service.memoryState(w.id)?.stage==='elsewhere')throw Error('다른 탭의 기억 정리를 먼저 종료하세요.');
+    const finish=async(saved,status,present=true)=>{
+     if(w!==current)return;
+     w=request.kind==='memory'?saved:V.normalizeCommunication(saved);
+     if(request.kind!=='memory'||!present)C.Storage.applyPreferences(w,sharedPrefs);syncGenerationScope();
+     sourceObservation.clear();pendingImport=null;if(present)backupCandidate=null;
+     if(importedMemory){autoAttempts.delete(w.id);delayedRestoreJobNotice=null;}
+     if(request.kind!=='memory'){
+      if(request.parts?.includes('conversations')){for(const r of V.allRooms(w)){const key=w.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}
+      if(!present&&screen==='chat'&&room()){tab=V.medium(room().medium);selection=null;}
+      else if(present||screen==='chat'){screen='list';rid='';}
+      roomSelection=null;
+     }
+     let jobError=null,remainingResponse='none';
+     if(importedMemory){try{await service.clearJob(w.id);}catch(error){jobError=error;try{remainingResponse=await service.restoreResponseState(w);}catch{remainingResponse='unknown';} }}
+     const notice=restoreNotice(status),missing=V.pendingTurns(w),jobNotice=jobError?'기억은 적용됐지만 이전 기억 작업 기록 정리를 완료하지 못했어요. '+(jobError.message||String(jobError)):'';
+     const autoWaiting=jobError&&restoreAutoWaiting(missing);
+     if(autoWaiting)delayedRestoreJobNotice={worldId:w.id,job:service.memoryState(w.id),response:remainingResponse};
+     if(!present){
+      
+      const message=delayedRestoreJobMessage()||jobNotice;
+      render();refreshVisibleControls();if(notice||message)toast([notice,message].filter(Boolean).join(' '));return;
+     }
+     closeSheet(true);render();
+     const jobMessage=autoWaiting?(remainingResponse!=='none'?delayedRestoreJobMessage():'기억은 정상적으로 가져왔어요. 이전 기억 작업 기록을 정리하지 못해 자동 기억 갱신이 대기 중이에요. 아래 ‘정리하기’ 버튼을 눌러 이어서 정리해 주세요.'):jobNotice;
+     if(importedMemory){const through=w.memory.source.through;showSheet(notice||jobNotice?'기억 가져오기 적용됨':'기억 가져오기 완료',`<div class="stack"><p>${through===null?'정리된 기억이 없습니다.':escape(through)+'턴까지 기억을 가져왔어요.'}</p>${notice?`<p class="notice">${escape(notice)}</p>`:''}${jobMessage?`<p class="notice">${escape(jobMessage)}</p>`:''}<p class="muted">${missing?'나머지 '+missing+'턴은 추가 정리가 필요해요.':'추가 정리할 턴이 없어요.'}</p></div>`,button('닫기','close-sheet','','secondary')+(missing&&!(autoWaiting&&remainingResponse!=='none')?button('정리하기','build','','primary'):autoWaiting&&remainingResponse!=='none'?button('기억과 원문','memory','','primary'):''),'memory-import-done');}
+     else toast([notice,'적용했습니다.'].filter(Boolean).join(' '));
+    };
+    let outcome;const applied=(saved,status)=>{outcome={saved,status};};
     roomMutation=true;
     try{
-     const next=V.cloneWorld(current);
-     await V.prepareMemoryImport(next,data);
-     await storage.set('before-restore:'+current.id,current);
-     next.history.push({memory:next.memory,sourceHash:next.sourceHash,reason:'기억 가져오기'});
-     next.memory=data;delete next.memoryRecovery;delete next.lastRecoveryAction;
-     next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.scopeEpoch=(next.scopeEpoch||0)+1;
-     V.reconnectArchivedRooms(next);V.rememberCheckpoint(next,next.memory);
-     next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;
-     next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};
-     await storage.save(next);
-     if(w!==current)break;
-     w=next;
+     if(request.kind==='memory'){
+      const data=request.data;
+      await storage.restoreWorld(current.id,request.rev,async latest=>{
+       const next=V.cloneWorld(latest);
+       await V.prepareMemoryImport(next,data);
+       next.history.push({memory:next.memory,sourceHash:next.sourceHash,reason:'기억 가져오기'});
+       next.memory=data;delete next.memoryRecovery;delete next.lastRecoveryAction;
+       next.memoryEditEpoch=(next.memoryEditEpoch||0)+1;next.scopeEpoch=(next.scopeEpoch||0)+1;
+       V.reconnectArchivedRooms(next);V.rememberCheckpoint(next,next.memory);
+       next.invalidFrom=null;next.canonPendingFrom=null;delete next.builtTurnBeforeAppend;
+       next.repairChange=null;next.memoryInvalid={experiences:[],current:[]};
+       await V.captureConfirmed(next);
+       return next;
+      },null,applied);
+     }else{
+      await storage.restoreWorld(current.id,request.rev,async latest=>({...request.data,rev:latest.rev}),request.recoveryRecords?.length?next=>service.stageRecoveryRestore(next,request.recoveryRecords):null,applied);
+     }
+     roomMutation=false;
+     if(outcome)await finish(outcome.saved,outcome.status);
+    }catch(error){
+     if(error.restoreRead&&w===current){
+      // Detach old in-flight source reads; no unverified durable state is adopted.
+      const retained=error.restoreRead.prior&&request.kind==='backup'?backupCandidate:null;
+      w={...current};current=w;sourceObservation.clear();pendingImport=null;backupCandidate=null;
+      pendingRestoreRead={...error.restoreRead,current,finish,original:request};
+      closeSheet(true);
+      if(retained){
+       await backupPreview(retained.file,retained.other);
+       for(const field of V.BACKUP_PARTS){const input=$('#restore-'+field);if(input)input.checked=request.requested.includes(field);}
+       pendingRestoreRead.retainedCandidate=backupCandidate;pendingRestoreRead.intentEpoch=importIntentEpoch;
+      }
+     }
+     throw error;
     }finally{roomMutation=false;}
-   }else{await storage.set('before-restore:'+w.id,V.cloneWorld(w));const restored=pendingImport.data;restored.rev=w.rev;if(pendingImport.recoveryRecords?.length)await service.stageRecoveryRestore(restored,pendingImport.recoveryRecords);await storage.save(restored);w=V.normalizeCommunication(restored);C.Storage.applyPreferences(w,sharedPrefs);if(pendingImport.parts?.includes('conversations')){for(const r of V.allRooms(restored)){const key=restored.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}screen='list';rid='';roomSelection=null;}if(importedMemory){await service.clearJob(w.id);autoAttempts.delete(w.id)}pendingImport=null;backupCandidate=null;closeSheet(true);render();if(importedMemory){const through=w.memory.source.through,missing=V.pendingTurns(w);showSheet('기억 가져오기 완료',`<div class="stack"><p>${through===null?'정리된 기억이 없습니다.':escape(through)+'턴까지 기억을 가져왔어요.'}</p><p class="muted">${missing?'나머지 '+missing+'턴은 추가 정리가 필요해요.':'추가 정리할 턴이 없어요.'}</p></div>`,button('닫기','close-sheet','','secondary')+(missing?button('정리하기','build','','primary'):''),'memory-import-done')}else toast('적용했습니다.');break}
+    break}
    case'export-performance':if(service.diagnostics)download('RP-Messenger-Performance.json',new Blob([JSON.stringify(await service.diagnostics.export(),null,2)],{type:'application/json'}));break;
    case'download-memory':download('RP-Messenger-Memory.txt',new Blob([JSON.stringify(w.memory,null,2)],{type:'text/plain;charset=utf-8'}));break;
    case'edit-memory':memoryView(w.memory);break;
@@ -7051,7 +7916,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     if(w===target&&sheetKind==='memory'){memorySheet();toast('원문 인용량을 저장했어요.');}
     break;
    }
-   case'save-auto':{const when=$('#auto-when').value;if(!['off','rp'].includes(when))throw Error('자동 갱신 시점을 선택하세요.');let n=when==='off'?0:Number($('#auto-threshold').value);if(!Number.isInteger(n)||n<0||n>500)throw Error('0~500 사이의 정수로 입력하세요.');w.settings.autoConsent=when==='rp'&&n>0;w.settings.autoWhen=w.settings.autoConsent?'rp':'off';w.settings.autoAll=false;w.settings.autoUpdate=w.settings.autoConsent?n:0;autoAttempts.delete(w.id);await storage.save(w);paintGenerationNotice();toast('자동 갱신 설정을 저장했습니다.');memorySheet();break}
+   case'save-auto':{const when=$('#auto-when').value;if(!['off','rp'].includes(when))throw Error('자동 갱신 시점을 선택하세요.');let n=when==='off'?0:Number($('#auto-threshold').value);if(!Number.isInteger(n)||n<0||n>500)throw Error('0~500 사이의 정수로 입력하세요.');w.settings.autoConsent=when==='rp'&&n>0;w.settings.autoWhen=w.settings.autoConsent?'rp':'off';w.settings.autoAll=false;w.settings.autoUpdate=w.settings.autoConsent?n:0;autoAttempts.delete(w.id);syncGenerationScope();await storage.save(w);paintGenerationNotice();toast('자동 갱신 설정을 저장했습니다.');memorySheet();break}
    case'memory-guide':await openGuideSettings('memory');break;
    case'generate-guide':await openGuideSettings('reply');break;
    case'translation-guide':await openGuideSettings('translation');break;
@@ -7096,16 +7961,27 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'actor':actorSheet(arg);break;
    case'photo':pick('image/png,image/jpeg,image/webp',async f=>{const id=w.id,rev=w.rev;if(f.size>10*1024*1024||!['image/png','image/jpeg','image/webp'].includes(f.type))throw Error('10MB 이하 PNG/JPEG/WebP 사진을 선택하세요.');let bitmap;try{bitmap=await createImageBitmap(f)}catch{throw Error('사진을 읽을 수 없습니다. 유효한 PNG/JPEG/WebP 파일을 선택하세요.')}const scale=Math.min(1,256/Math.max(bitmap.width,bitmap.height)),canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(bitmap.width*scale));canvas.height=Math.max(1,Math.round(bitmap.height*scale));canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();if(w.id!==id||w.rev!==rev)throw Error('사진 처리 중 RP가 변경되었습니다.');w.avatars[arg]=canvas.toDataURL('image/jpeg',.88);await storage.save(w);actorSheet(arg);render()});break;
    case'photo-clear':delete w.avatars[arg];await storage.save(w);actorSheet(arg);render();break;
-   case'export-room-txt':{const r=room();if(!r)throw Error('대화방을 선택하세요.');const filename=(name(r)||'대화방').replace(/[\\/:*?"<>|]/g,'_').slice(0,80);download('RP-'+filename+'-'+(V.medium(r.medium)==='letter'?'편지':'대화')+'.txt',new Blob(['\uFEFF'+V.roomTranscript(w,r)],{type:'text/plain;charset=utf-8'}));toast('이 방의 전체 대화를 TXT로 저장했어요.');break;}
+   case'export-room-txt':{if(restoreTxtTarget&&w.id!==restoreTxtTarget.worldId)throw Error('RP가 변경됐습니다.');const r=restoreTxtTarget?w.rooms.find(x=>x.id===restoreTxtTarget.roomId):room();if(!r)throw Error(restoreTxtTarget?'복원된 RP에 해당 대화방이 없습니다.':'대화방을 선택하세요.');const filename=(name(r)||'대화방').replace(/[\\/:*?"<>|]/g,'_').slice(0,80);download('RP-'+filename+'-'+(V.medium(r.medium)==='letter'?'편지':'대화')+'.txt',new Blob(['\uFEFF'+V.roomTranscript(w,r)],{type:'text/plain;charset=utf-8'}));toast('이 방의 전체 대화를 TXT로 저장했어요.');break;}
    case'backup':await showBackup();break;
    case'backup-reroll-help':{const help=$('#backup-reroll-help');if(help)help.hidden=!help.hidden;break;}
-   case'export-backup':{const parts=checkedParts('backup');if(!parts.length)throw Error('백업 항목을 선택하세요.');capture();let data=await V.selectedBackup(w,parts,{includeRerolls:$('#backup-include-rerolls')?.checked!==false});if(w.memoryRecovery?.length)data=await service.recoveryBackup(w,data);download('RP-Messenger-Backup-'+w.id.replace(/:/g,'_')+'-'+parts.join('-')+'.json',new Blob([JSON.stringify(data)],{type:'application/json'}));toast('선택한 항목의 백업을 만들었어요.');break;}
-   case'export-before-restore':{const prior=await storage.get('before-restore:'+w.id);if(!prior)throw Error('복원 이력이 없습니다.');download('RP-Messenger-Before-Restore.json',new Blob([JSON.stringify(V.backup(prior,appearance),null,2)],{type:'application/json'}));break}
-   case'import-backup':pick('.json',async f=>backupPreview(C.parseJson(await f.text()),false));break;
-   case'other-backup':{const list=(await storage.visibleWorlds()).filter(x=>x.id!==w.id);showSheet('다른 방 데이터 가져오기',`<div class="stack"><p class="muted">분기한 현재 RP의 원문과 일치하는 데이터를 복사합니다. 기존 RP는 수정하지 않아요.</p>${list.map(x=>button(x.name||x.id,'import-other-local',x.id,'secondary')).join('')}${button('다른 RP 백업 JSON 선택','import-other-file','','primary')}</div>`);break;}
+   case'export-backup':{const parts=checkedParts('backup');if(!parts.length)throw Error('백업 항목을 선택하세요.');capture();const sourceWorld=sourceView();let data=await V.selectedBackup(sourceWorld,parts,{includeRerolls:$('#backup-include-rerolls')?.checked!==false});if(w.memoryRecovery?.length)data=await service.recoveryBackup(sourceWorld,data);download('RP-Messenger-Backup-'+w.id.replace(/:/g,'_')+'-'+parts.join('-')+'.json',new Blob([JSON.stringify(data)],{type:'application/json'}));toast('선택한 항목의 백업을 만들었어요.');break;}
+   case'export-before-restore':{const state=await storage.beforeRestore(w.id),prior=state.before;if(!prior)throw Error('복원 이력이 없습니다.');download('RP-Messenger-Before-Restore.json',new Blob([JSON.stringify(V.backup(prior,appearance),null,2)],{type:'application/json'}));if(state.archivePending)toast('해당 복원 직전 자료를 검증된 임시 기록에서 내려받았어요. 보관은 아직 완료되지 않았어요.');break}
+   case'import-backup':pickImport('.json',async(f,ticket)=>{const file=C.parseJson(await f.text());if(validImportIntent(ticket))await backupPreview(file);});break;
+   case'other-backup':{const list=(await storage.visibleWorlds()).filter(x=>x.id!==w.id);showSheet('다른 방 데이터 가져오기',`<div class="stack"><p class="muted">현재 원문과 일치하는 기억과 대화만 가져옵니다. 원본 RP는 수정하지 않아요.</p>${list.map(x=>button(x.name||x.id,'import-other-local',x.id,'secondary')).join('')}${button('다른 RP 백업 JSON 선택','import-other-file','','primary')}</div>`);break;}
    case'import-other-local':{const src=await storage.get('world:'+arg);if(!src)throw Error('원본 RP를 찾을 수 없습니다.');const meta=(await storage.worlds()).find(x=>x.id===src.id);if(meta?.name)src.name=meta.name;await backupPreview(V.backup(src,{}),true);break;}
-   case'import-other-file':pick('.json',async f=>backupPreview(C.parseJson(await f.text()),true));break;
-   case'preview-selected':{const b=backupCandidate,parts=checkedParts('restore');if(!b||b.worldId!==w.id||!parts.length)throw Error('복원할 항목을 선택하세요.');if(platform.kind==='crack'&&platform.current?.())await refreshFromCrack(true);if(b.worldId!==w.id)throw Error('RP가 변경됐습니다.');const result=await V.restoreSelected(w,b.file,parts,{other:b.other});const recoveryRecords=b.file.recovery||w.memoryRecovery?.length?await service.prepareRecoveryRestore(w,b.file,result):[];pendingImport={kind:'backup',data:result.world,recoveryRecords,parts:result.parts,worldId:w.id,rev:w.rev};showSheet('복원 미리보기',`<div class="stack"><p>${result.parts.map(k=>backupLabels[k][0]).join(' · ')}</p><p class="notice">${result.parts.includes('memory')&&result.through!==null?result.through+'턴까지 기억을 복원할 수 있어요. '+(result.remaining?'남은 '+result.remaining+'턴은 이어서 정리할 수 있어요.':''):'원문 검증을 완료했어요.'}</p><p class="muted">선택하지 않은 항목은 유지합니다. 본편을 수정하지 않습니다.</p></div>`,button('기존 데이터 보존 후 복원','confirm-import','','primary'));break;}
+   case'import-other-file':pickImport('.json',async(f,ticket)=>{const file=C.parseJson(await f.text());if(validImportIntent(ticket))await backupPreview(file,true);});break;
+   case'preview-selected':{
+    const b=backupCandidate,parts=checkedParts('restore');if(!b||b.worldId!==w.id||!parts.length)throw Error('복원할 항목을 선택하세요.');
+    const ticket=importIntent();
+    if(platform.kind==='crack'&&platform.current?.()){
+     if(afterRead?.failed)throw Error('원문 조회 실패');if(afterRead?.full)await commitObservedSource();else await refreshFromCrack(true,false,true);
+    }
+    if(!validImportIntent(ticket)||backupCandidate!==b)return;
+    const result=await V.restoreSelected(w,b.file,parts,{other:b.other});
+    const recoveryRecords=result.parts.includes('memory')&&(b.file.recovery||w.memoryRecovery?.length)?await service.prepareRecoveryRestore(w,b.file,result):[];
+    if(!validImportIntent(ticket)||backupCandidate!==b)return;
+    pendingImport={kind:'backup',data:result.world,recoveryRecords,parts:result.parts,worldId:w.id,rev:w.rev,file:b.file,other:b.other,requested:parts,preview:result};
+    showRestorePreview(result);break;}
 
    default:throw Error('지원하지 않는 동작입니다.');
   }
@@ -7117,7 +7993,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(couldReceive!==canReceiveDraft(r))updatePendingBar(r);
   queueView(false);
  }}else if(el.id==='room-search'){query=el.value;redrawRoomSelection()}else if(el.id==='actor-search')drawPicker(el.value);else if(el.id==='model-search'){modelQuery=el.value;drawModels()}else if(el.id==='memory-query'){memoryQuery=el.value;memoryPage=50;drawMemoryCards()}else if(el.id==='custom-color'||el.id==='custom-hex'){if(/^#[0-9a-fA-F]{6}$/.test(el.value)){appearance.accent=el.value;theme();if(el.id==='custom-color')$('#custom-hex').value=el.value;else $('#custom-color').value=el.value;storage.set('appearance',appearance).catch(report)}}else if(el.id==='range-from'||el.id==='range-to')$('#range-readout').textContent=`${$('#range-from').value} – ${$('#range-to').value}턴`});
- root.addEventListener('change',async e=>{try{const el=e.target;if(el.id==='guide-force'&&guideDraft){guideDraft.force=el.checked;drawGuideForceHint();return;}if(el.hasAttribute('data-injection-mode')){$('#injection-options').dataset.chosen='true';drawInjectionPreview();return;}if(el.id==='access-public'&&editDraft?.members?.access){drawMemberSummary('access');return;}if(el.id==='backup-source'){const rerolls=$('#backup-rerolls');if(rerolls)rerolls.hidden=!el.checked;return;}if(el.id==='hub-filter'){hubView().filter=el.value;hubView().limit=40;drawHub();return}if(el.id==='edit-turn-picker'){if(el.value!=='')editDraft.turns.push(Number(el.value));drawEvidence();return}if(el.dataset.memberVia){editDraft.members[el.dataset.memberVia].knowledge[el.dataset.id]=el.value;drawMemberSummary(el.dataset.memberVia);return}if(el.dataset.memberLock){editDraft.members[el.dataset.memberLock].locks[el.dataset.id]=el.checked;return}if(el.closest('[data-member-editor]')&&el.id.endsWith('-picker')){const name=el.closest('[data-member-editor]').dataset.memberEditor,state=editDraft.members[name];if(el.value){state.ids.push(el.value);if(state.knowledge)state.knowledge[el.value]='unspecified';}drawMembers(name);return}if(el.id==='auto-when'){updateAutoControls();return}if(el.classList.contains('room-ref')){const d=el.closest('details');d.querySelector('summary').textContent='다른 대화방 기억 연결 · '+d.querySelectorAll('.room-ref:checked').length+'개';return}if(['reset-memory-data','reset-actors','reset-modern','reset-letter'].includes(el.id)){const memory=$('#reset-memory-data'),actors=$('#reset-actors');actors.disabled=!memory.checked;if(!memory.checked)actors.checked=false;overlay.querySelector('[data-act=confirm-reset-memory]').disabled=!(memory.checked||$('#reset-modern').checked||$('#reset-letter').checked);return}if(el.id==='reply-speed'){await saveReplySpeed(el);return}if(el.id==='font-size'){if(busy()||readBusy){el.value=w.settings.fontSize||'normal';throw Error('AI 요청이 끝난 뒤 글자 크기를 변경해 주세요.')}w.settings.fontSize=el.value;host.dataset.fontSize=el.value;await saveShared(['fontSize']);return}if(el.id==='letter-compose-length'){room().letterLength=V.letterLength(el.value);return}if(el.id==='usage-provider'||el.id==='usage-month'||el.id==='usage-model'){if(el.id==='usage-provider'){usageProvider=el.value;usageModel='all';drawUsage(true)}else{if(el.id==='usage-month'){usageMonth=el.value;drawUsage(true)}else{usageModel=el.value;drawUsage()}}return}if(el.id==='memory-actor'||el.id==='memory-category'){if(el.id==='memory-actor')memoryActor=el.value;else memoryCategory=el.value;memoryPage=50;drawMemoryCards();return}if(['reply-effort','memory-effort','provider','model'].includes(el.id)&&(busy()||readBusy)){connectionSheet();throw Error('요청이 끝난 후 AI 설정을 변경할 수 있습니다.')}if(el.id==='reply-effort'||el.id==='memory-effort'){w.settings[el.id==='reply-effort'?'replyEffort':'memoryEffort']=el.value;await saveShared([el.id==='reply-effort'?'replyEffort':'memoryEffort']);refreshConnectionSummary();return}if(el.id==='file'){const fn=fileHandler;fileHandler=null;if(fn&&el.files[0])await fn(el.files[0]);return}if(el.id==='actor-picker'){if(el.value)peopleSelection.add(el.value);drawPicker($('#actor-search').value);return}if(el.dataset.select){el.checked?selection.add(el.dataset.select):selection.delete(el.dataset.select);render();return}if(el.id==='letter-start'){const send=el.value==='send';const btn=overlay.querySelector('[data-act=confirm-letter]');if(btn)btn.textContent=send?'편지 작성하기':'편지 받기';if($('#letter-start-help'))$('#letter-start-help').textContent=send?'내가 먼저 작성합니다. AI 답서는 요청할 때만 받아요.':'NPC가 먼저 편지를 보내요. 답장하지 않아도 됩니다.';return}if(el.id==='controlled-npc'){drawPicker($('#actor-search').value);return}if(el.id==='include-pc'){ $('#mode-help').textContent=el.checked?'직접 '+media().item+'를 보내면 NPC가 답장해요.':'NPC 2명 이상과 관람 기준 인물을 선택하세요. 방을 만들면 첫 대화가 생성돼요.';drawPicker($('#actor-search').value);return}if(el.id==='appearance-mode'){appearance.mode=el.value;theme();await storage.set('appearance',appearance);return}if(el.id==='provider'){w.settings.models[w.settings.provider]=w.settings.model;w.settings.provider=el.value;w.settings.model=w.settings.models[el.value]||'';const effort=C.efforts(w.settings.provider,w.settings.model).includes('medium')?'medium':'auto';w.settings.replyEffort=w.settings.memoryEffort=effort;modelList=[];modelsKey='';modelQuery='';await saveShared(['provider','models','model','replyEffort','memoryEffort','contextTokens','contextLimitSource']);providerStatus=await ai('/status');connectionSheet();await loadModels();return}if(el.id==='model'){if(w.settings.model!==el.value){const effort=C.efforts(w.settings.provider,el.value).includes('medium')?'medium':'auto';w.settings.replyEffort=w.settings.memoryEffort=effort;}w.settings.model=el.value;w.settings.models[w.settings.provider]=el.value;const m=modelList.find(m=>m.id===el.value);if(m?.contextTokens>=8192){w.settings.contextTokens=m.contextTokens;w.settings.contextLimitSource='model'}else if(w.settings.contextLimitSource!=='manual'){w.settings.contextTokens=128000;w.settings.contextLimitSource='default'}await saveShared(['model','models','replyEffort','memoryEffort','contextTokens','contextLimitSource']);if(sheetKind==='connection')connectionSheet()}}catch(e){report(e)}});
+ root.addEventListener('change',async e=>{try{const el=e.target;if(['restore-memory','restore-conversations','restore-source'].includes(el.id))importIntentEpoch++;if(el.id==='guide-force'&&guideDraft){guideDraft.force=el.checked;drawGuideForceHint();return;}if(el.hasAttribute('data-injection-mode')){$('#injection-options').dataset.chosen='true';drawInjectionPreview();return;}if(el.id==='access-public'&&editDraft?.members?.access){drawMemberSummary('access');return;}if(el.id==='backup-source'){const rerolls=$('#backup-rerolls');if(rerolls)rerolls.hidden=!el.checked;return;}if(el.id==='hub-filter'){hubView().filter=el.value;hubView().limit=40;drawHub();return}if(el.id==='edit-turn-picker'){if(el.value!=='')editDraft.turns.push(Number(el.value));drawEvidence();return}if(el.dataset.memberVia){editDraft.members[el.dataset.memberVia].knowledge[el.dataset.id]=el.value;drawMemberSummary(el.dataset.memberVia);return}if(el.dataset.memberLock){editDraft.members[el.dataset.memberLock].locks[el.dataset.id]=el.checked;return}if(el.closest('[data-member-editor]')&&el.id.endsWith('-picker')){const name=el.closest('[data-member-editor]').dataset.memberEditor,state=editDraft.members[name];if(el.value){state.ids.push(el.value);if(state.knowledge)state.knowledge[el.value]='unspecified';}drawMembers(name);return}if(el.id==='auto-when'){updateAutoControls();return}if(el.classList.contains('room-ref')){const d=el.closest('details');d.querySelector('summary').textContent='다른 대화방 기억 연결 · '+d.querySelectorAll('.room-ref:checked').length+'개';return}if(['reset-memory-data','reset-actors','reset-modern','reset-letter'].includes(el.id)){const memory=$('#reset-memory-data'),actors=$('#reset-actors');actors.disabled=!memory.checked;if(!memory.checked)actors.checked=false;overlay.querySelector('[data-act=confirm-reset-memory]').disabled=!(memory.checked||$('#reset-modern').checked||$('#reset-letter').checked);return}if(el.id==='reply-speed'){await saveReplySpeed(el);return}if(el.id==='font-size'){if(busy()||readBusy){el.value=w.settings.fontSize||'normal';throw Error('AI 요청이 끝난 뒤 글자 크기를 변경해 주세요.')}w.settings.fontSize=el.value;host.dataset.fontSize=el.value;await saveShared(['fontSize']);return}if(el.id==='letter-compose-length'){room().letterLength=V.letterLength(el.value);return}if(el.id==='usage-provider'||el.id==='usage-month'||el.id==='usage-model'){if(el.id==='usage-provider'){usageProvider=el.value;usageModel='all';drawUsage(true)}else{if(el.id==='usage-month'){usageMonth=el.value;drawUsage(true)}else{usageModel=el.value;drawUsage()}}return}if(el.id==='memory-actor'||el.id==='memory-category'){if(el.id==='memory-actor')memoryActor=el.value;else memoryCategory=el.value;memoryPage=50;drawMemoryCards();return}if(['reply-effort','memory-effort','provider','model'].includes(el.id)&&(busy()||readBusy)){connectionSheet();throw Error('요청이 끝난 후 AI 설정을 변경할 수 있습니다.')}if(el.id==='reply-effort'||el.id==='memory-effort'){w.settings[el.id==='reply-effort'?'replyEffort':'memoryEffort']=el.value;await saveShared([el.id==='reply-effort'?'replyEffort':'memoryEffort']);refreshConnectionSummary();return}if(el.id==='file'){const fn=fileHandler;fileHandler=null;if(fn&&el.files[0])await fn(el.files[0]);return}if(el.id==='actor-picker'){if(el.value)peopleSelection.add(el.value);drawPicker($('#actor-search').value);return}if(el.dataset.select){el.checked?selection.add(el.dataset.select):selection.delete(el.dataset.select);render();return}if(el.id==='letter-start'){const send=el.value==='send';const btn=overlay.querySelector('[data-act=confirm-letter]');if(btn)btn.textContent=send?'편지 작성하기':'편지 받기';if($('#letter-start-help'))$('#letter-start-help').textContent=send?'내가 먼저 작성합니다. AI 답서는 요청할 때만 받아요.':'NPC가 먼저 편지를 보내요. 답장하지 않아도 됩니다.';return}if(el.id==='controlled-npc'){drawPicker($('#actor-search').value);return}if(el.id==='include-pc'){ $('#mode-help').textContent=el.checked?'직접 '+media().item+'를 보내면 NPC가 답장해요.':'NPC 2명 이상과 관람 기준 인물을 선택하세요. 방을 만들면 첫 대화가 생성돼요.';drawPicker($('#actor-search').value);return}if(el.id==='appearance-mode'){appearance.mode=el.value;theme();await storage.set('appearance',appearance);return}if(el.id==='provider'){w.settings.models[w.settings.provider]=w.settings.model;w.settings.provider=el.value;w.settings.model=w.settings.models[el.value]||'';const effort=C.efforts(w.settings.provider,w.settings.model).includes('medium')?'medium':'auto';w.settings.replyEffort=w.settings.memoryEffort=effort;modelList=[];modelsKey='';modelQuery='';await saveShared(['provider','models','model','replyEffort','memoryEffort','contextTokens','contextLimitSource']);providerStatus=await ai('/status');connectionSheet();await loadModels();return}if(el.id==='model'){if(w.settings.model!==el.value){const effort=C.efforts(w.settings.provider,el.value).includes('medium')?'medium':'auto';w.settings.replyEffort=w.settings.memoryEffort=effort;}w.settings.model=el.value;w.settings.models[w.settings.provider]=el.value;const m=modelList.find(m=>m.id===el.value);if(m?.contextTokens>=8192){w.settings.contextTokens=m.contextTokens;w.settings.contextLimitSource='model'}else if(w.settings.contextLimitSource!=='manual'){w.settings.contextTokens=128000;w.settings.contextLimitSource='default'}await saveShared(['model','models','replyEffort','memoryEffort','contextTokens','contextLimitSource']);if(sheetKind==='connection')connectionSheet()}}catch(e){report(e)}});
  let press=null,suppressClickUntil=0,suppressTarget=null;const clearPress=()=>{if(press)clearTimeout(press.timer);press=null};
  const contextTarget=e=>e.target.closest?.('[data-msg],button.listrow[data-act="room"]');
  const openContext=b=>b.dataset.msg?contextMenu(b.dataset.msg):roomMenu(b.dataset.arg);
@@ -7200,7 +8076,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   }
   startupStep('화면 시작');await followRoute({seed});}else{if(!worlds.length){const first=V.makeWorld('파일 시험 RP');await storage.add(first);worlds=[{id:first.id,name:first.name}]}await loadWorld(worlds.some(x=>x.id===active)?active:worlds[0].id)}if(platform.kind==='crack'){if(!externalLauncher)await followRoute();routeTimer=setInterval(()=>followRoute(),800);autoTimer=setInterval(()=>autoTick(),30000)}memoryTimer=setInterval(()=>{if(open){if(service.memoryState(w?.id)?.active)paintMemoryProgress();paintGenerationNotice();}},1000);
  if(local)await dispatch('open');
- return{open:()=>dispatch('open').catch(report),close:()=>dispatch('hide'),isOpen:()=>open,memoryStatus:()=>service.memoryState(w?.id),launcherTheme:()=>V.colorTokens(appearance.accent,host.dataset.theme==='dark'),dispose:()=>{disposed=true;selects.dispose();unsubscribeGeneration?.();clearTimeout(generationResumeTimer);generation?.dispose();cancelSentScroll();for(const key of revelations.keys())finishReveal(key,false);clearInterval(routeTimer);clearInterval(autoTimer);clearInterval(memoryTimer);clearTimeout(draftTimer);cancelAnimationFrame(viewportFrame);open=false;window.removeEventListener('pagehide',flushDraft);document.removeEventListener('visibilitychange',flushWhenHidden);clearTimeout(toastTimer);clearPress();window.visualViewport?.removeEventListener('resize',viewport);window.visualViewport?.removeEventListener('scroll',viewport);window.removeEventListener('resize',viewport);root.innerHTML=''}};
+ return{open:()=>dispatch('open').catch(report),close:()=>dispatch('hide'),isOpen:()=>open,memoryStatus:()=>service.memoryState(w?.id),launcherTheme:()=>V.colorTokens(appearance.accent,host.dataset.theme==='dark'),dispose:()=>{disposed=true;sourceObservation.clear();selects.dispose();unsubscribeGeneration?.();clearTimeout(generationResumeTimer);generation?.dispose();cancelSentScroll();for(const key of revelations.keys())finishReveal(key,false);clearInterval(routeTimer);clearInterval(autoTimer);clearInterval(memoryTimer);clearTimeout(draftTimer);cancelAnimationFrame(viewportFrame);open=false;window.removeEventListener('pagehide',flushDraft);document.removeEventListener('visibilitychange',flushWhenHidden);clearTimeout(toastTimer);clearPress();window.visualViewport?.removeEventListener('resize',viewport);window.visualViewport?.removeEventListener('scroll',viewport);window.removeEventListener('resize',viewport);root.innerHTML=''}};
 }
 g.RPM.createPublicReleaseCheck=createPublicReleaseCheck;g.RPM.mount=mount;g.RPM.replyDelay=replyDelay;
 })(RPMContext);
@@ -7375,7 +8251,7 @@ const SETTINGS_STYLE=`
 (async()=>{
  const C=RPMContext.RPM,onCrack=early.crack;
  let app=null,errorCode='초기화';
- const generation=onCrack?new C.GenerationWatch({currentWorld:()=>C.CrackRoute(location.href)?.worldId||null}):null;
+ const generation=onCrack?new C.GenerationWatch({currentWorld:()=>C.CrackRoute(location.href)?.worldId||null,watchWorld:null}):null;
  generation?.install(window.WebSocket);
  early.state.current=()=>C.CrackRoute(location.href);
  const ownHost=(id,z)=>{const el=document.createElement('div');el.id=document.getElementById(id)?id+'-active':id;el.dataset.rpmOwned='app';el.style.cssText=`all:initial!important;display:block!important;visibility:visible!important;opacity:1!important;position:fixed!important;z-index:${z}!important;left:0!important;top:0!important;width:0!important;height:0!important;min-width:0!important;min-height:0!important;max-width:0!important;max-height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:visible!important;pointer-events:none!important;transform:none!important;`;(document.body||document.documentElement).append(el);return el};
