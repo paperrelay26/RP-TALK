@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.8
+// @version      0.3.0.9
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAACxLAAAsSwGlPZapAAAGlElEQVR4nNVbe2wURRjfEvEvUTHE/wX/4h8lN1ssElFijCFGeQtGJWlM4820lEcxPijlIRhBJFFJlIhggOILFaGCUZ6CCOVpKYjKo9DO7PVKe732rr1r7z7zbW1te+3tzuzd7fWXfMnldmd2fzPfN/M9ZjUtzch7VdzvoXwmobxMp3ynTsUZQvk1wkSjzngUBX/jf+Y1xssJ48sI4zOwrTYUQbxc15l4X2e8Smc8rjMBaoJteRWhYr3OONGyGblFDXcTxksIE5fUCScXQkU1PmNCvn+Eli14ZOHN+3QqVnSpdHqIJwxE17OWT/TWjHSROuTkevnLOhX1mSI+gEbcJswo1spgWEapj6O+B3XGj7tFPEGoOOYp8o3JCHmd1U3TqWhynXSCWfAgYWJO+piXwTCdig1uE7VhFutTbhJjyy7eifuz2+TsDwLf4SmA4SkjrzNR4TYpBZPYm4JBgBzCxOduk3EwCOWOzEEfAjZvKVSsUyKfWyhmuf7yKRIPNeZKkfcU+cbojAfcfvHUCQ8QrzHaJn3ISaeTM3GBAZOX+AYUvJau5xIqjiI3S/o6M15J1UMnLTagdGsA9pwIw9+1HRCJxsEKeA/e+8OJMCzd0gSTFqVyUPg868CGCb/TB00tq4dvj4WgLWJN2ArhSBx2/RqC55bVO9cCxn0PFV+/d9ABIEysdPKAR4sN+Gx/K0Q7nRPvj0hHHD79sQUmzHemEZhsSRLPC+WQFmfo8s0opBuXaqLwbGm9owhywHwCYbxEtdO5q/3gD8QgU6gPxGDOar+TtWDRAIsfr1K194bmzJHvBg44PltRC6oHyuGBtM0vMODKrfSr/WD4p65DeeskRbXjes0+JjDlOyk/2ApuY8eBVucuMmH8oordxzKv+QnojAHMXiW/HhAmzpnkMfeukrr++UwbZAv2V7apLIRxT0HdKA2LFrKNp7zpy4rZ760FT7/hk9cCL5+O9r9ctuGGXUHINqz7qllhHeClmlmukmx4vLodsg1H/2hXWQe2o/t7WrZhoNWe/qOZxJN4xbF4lwwGbGvX1BpbYgrrgDiFJnBDptGTr/lsvdAH3wXhsYUGTC7xwZeHQwnXN+9rMaNFFIwf+mPnoZDZFvv48Ht7JochtZQGUH5NQ99YptGslX7LFzl4ru+qnFso+sQJlVciCf2e/ivSc/1yTdRs0/v64QvWu8705dKeoR/zfhGZRi+ssR6Aj/e2JLTD+D6Z84L/dWP3b+GE65/sbbF8Lr6b1ABQ0S49AOh/W+Hkn31nOG++gBtGR8/1izeiML7XDONvjPK6cV10mG1694Fak3INoKJd2gSeKDHADr4+EoKZK/0wd43fNIn+qPg9bHpwKBUn/9eObhw412a2xT6+OZq4hgyExxdLxwV+6UUQxWjshGwDhsiyPIi5CCpsg4fOZ48b3I1fzqq4w+KUplLzW7EtANmGVdsD8gNAxTbNPLwk2RD323YbGd5MATPJ6DPIDwBfihowQ0F14ItD9hamTAAXSRUOOqubphwOY0SYDVqAqfdnliqkxiiPmeGwk3wg5v7dxke7g2qzT8VZxymxTRXW3lk6gc7R+CIV1Ufha3tnhIlKJ5iJcQs36zvhqdcVFr4eDah92HFaHGt4bmWDp7zlqDhS7bgwkjdfpKUEZoXDF9rVtjyrwsiEfP8ImdLY829bR4WpRFNLzHR2+ofJKSuNIfDIq92OlmxqSvrCGN3dDjrPnPLbneZKj4kTZ7Pebfu8VBsME701I+0efR0sMdocikHxxkbzHpytF99pgI27g+aCef5qBG75O82BCYYSBWcZQ2HM72H8n/9eg+MZ7zv73PAUNN6jJQOhIt9OZ1t/SkxjYdZGySnJkBDKX9KsATl49taqsy3/DUAwHIN9p8Iwb22D6wSTkmfiiK0jMnYPSWFREstj6o5IBoWKJolDUl1QqRhlq5gVIBUQ81OVIU6e8nc1Z0dl+ZYhTH6H45PjngIYPiQPS1O+J2UnxieVwR0645vdJmVbqNiWMvL9tsd1rpNLKjzeZfM2tzsV5BbWTc3kF2ISKt+sUzFbywSI1xiNZ2+zhjwTR3ILxQOaG5/NEcZ97n42xwvSqvJWwLO35re+kiU2h8QbMKqzDGwyibHUdxcmGlROnNkXXuWhfCE+S8tmkKLacbhjEMrPY/pZmTDlMTzOhgnMhBzeUIGnoG4U+uJYhUHPjFBRqTN+1TQZLM1TEekyH/O/Sjy3g/di0aInb59G/At6Shmt4uk42gAAAABJRU5ErkJggg==
@@ -34,7 +34,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.8";
+const RPMBuildVersion="0.3.0.9";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2620,21 +2620,75 @@ function preferencesOf(settings){const defaults=V.makeWorld('').settings;return 
 function applyPreferences(w,prefs){if(prefs)Object.assign(w.settings,preferencesOf(prefs));return w;}
 function emptyTestWorld(w){return !!w&&!w.id.startsWith('crack:')&&w.name==='파일 시험 RP'&&!(w.turns?.length||w.memory?.source?.through!=null||w.memory?.actors?.length||w.rooms?.length||w.trash?.length||w.history?.length||w.checkpoints?.length||w.injections?.length||w.snapshots?.length||Object.keys(w.actorOverrides||{}).length||Object.keys(w.avatars||{}).length||Object.keys(w.messagePhotos||{}).length||Object.keys(w.drafts||{}).length||w.settings?.memoryGuide||w.settings?.generateGuide||Object.keys(w.settings?.guideOverrides||{}).length);}
 class Storage{
- constructor(gm=null){this.gm=gm;this.db=null;this.channel=null;this.listeners=[];this.unconfirmedUnbuilt=new WeakSet();this.settled=new WeakMap()}
+ constructor(gm=null){this.gm=gm;this.db=null;this.channel=null;this.listeners=[];this.unconfirmedUnbuilt=new WeakSet();this.settled=new WeakMap();this.worldProof=new Map();this.journalProof=new Map();this.indexIds=new Set();this.newWorlds=new Set();this.pendingProof=new Map();this.settingsProof=new Map()}
  async open(){
   if(!this.gm)this.db=await new Promise((ok,no)=>{const q=indexedDB.open('rp-messenger-independent-v2',1);q.onupgradeneeded=()=>q.result.createObjectStore('records');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
   if(typeof BroadcastChannel!=='undefined'){this.channel=new BroadcastChannel('rp-messenger-independent-v2');this.channel.onmessage=e=>this.listeners.forEach(f=>f(e.data))}
   return this;
  }
- async rawGet(key){if(this.gm)return this.gm.get('rpm2:data:'+key,null);return new Promise((ok,no)=>{const q=this.db.transaction('records').objectStore('records').get(key);q.onsuccess=()=>ok(q.result??null);q.onerror=()=>no(q.error)})}
- async rawSet(key,value){if(this.gm)await this.gm.set('rpm2:data:'+key,value);else await new Promise((ok,no)=>{const tx=this.db.transaction('records','readwrite');tx.objectStore('records').put(value,key);tx.oncomplete=ok;tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error||Error('저장 취소'))})}
+ async rawGet(key){const v=this.gm?await this.gm.get('rpm2:data:'+key,null):await new Promise((ok,no)=>{const q=this.db.transaction('records').objectStore('records').get(key);q.onsuccess=()=>ok(q.result??null);q.onerror=()=>no(q.error)});this.observePending(key,v);return v;}
+ pendingShape(key,v){
+  if(!v||typeof v!=='object')return null;
+  const len=x=>typeof x==='string'?x.length:Array.isArray(x)?x.length:null;
+  if(key.startsWith('restore-journal:'))return v.token?{id:v.token,fields:[v.worldId,v.before?.id,v.before?.rev,v.before?.sourceHash],sizes:[len(v.before?.rooms),len(v.before?.trash),len(v.before?.turns),len(v.before?.checkpoints)]}:null;
+  if(key.startsWith('memory-job:'))return v.stage?{id:v.runId??null,fields:[v.stage,v.active,v.kind,v.recoveryAvailable],sizes:[]}:null;
+  if(key.startsWith('memory-recovery:'))return v.opId?{id:v.opId,fields:[v.checksum,v.signature?.worldId,v.signature?.requestHash],sizes:[len(v.raw)]}:null;
+  if(key.startsWith('memory-recovery-record:'))return {id:v.opId??key,fields:[v.checksum,v.signature?.requestHash],sizes:[len(v.raw),len(v.inputJSON)]};
+  if(key.startsWith('injection-journal:'))return v.id?{id:v.id,fields:[v.worldId,v.targetId],sizes:[len(v.block),len(v.original),len(v.after),len(v.messageIds)]}:null;
+  return null;
+ }
+ pendingReduced(key,v){
+  const p=this.pendingProof.get(key);if(!p)return false;
+  const n=this.pendingShape(key,v);if(!n)return true;
+  if(n.id!==p.id)return !n.id&&!!p.id;
+  return p.fields.some((x,i)=>x!==undefined&&x!==null&&(n.fields[i]===undefined||n.fields[i]===null))||
+   p.sizes.some((x,i)=>Number.isFinite(x)&&(!Number.isFinite(n.sizes[i])||n.sizes[i]<x));
+ }
+ observePending(key,v,write=false){
+  if(write&&v===null){this.pendingProof.delete(key);return;}
+  const shape=this.pendingShape(key,v);if(shape&&(write||!this.pendingReduced(key,v)))this.pendingProof.set(key,shape);
+ }
+ async getCritical(key){
+  let v=await this.rawGet(key);if(!this.pendingReduced(key,v))return v;
+  v=await this.rawGet(key);if(this.pendingReduced(key,v))throw Object.assign(Error('기존 작업 저장 기록을 불러오지 못했어요. 기존 자료는 유지됩니다. 다시 시도해 주세요.'),{code:'stored_work_unavailable'});
+  return v;
+ }
+ // Small structural witnesses only: no copy of source, memory or messages. Same-revision
+ // loss is suspicious; a newer revision may have legitimately deleted a room or memory.
+ worldShape(w){const counts=o=>Object.keys(o||{}).length,rows=(list)=>Object.fromEntries((Array.isArray(list)?list:[]).filter(r=>r&&r.id!=null).map(r=>[r.id,[r.messages?.length||0,r.messageHistory?.length||0]]));return{rev:w.rev,sourceHash:w.sourceHash,rooms:rows(w.rooms),trash:rows(w.trash),a:[w.rooms?.length||0,w.trash?.length||0,w.turns?.length||0,w.memory?.actors?.length||0,w.memory?.experiences?.length||0,w.memory?.current?.length||0,w.memory?.quotes?.length||0,w.history?.length||0,w.checkpoints?.length||0,w.injections?.length||0,counts(w.avatars),counts(w.messagePhotos),counts(w.actorOverrides),counts(w.drafts)]}}
+ worldReduced(id,n){const p=this.worldProof.get(id);return !!p&&p.rev===n.rev&&p.sourceHash===n.sourceHash&&(p.a.some((x,i)=>x>n.a[i])||['rooms','trash'].some(k=>Object.entries(p[k]).some(([rid,c])=>!Object.hasOwn(n[k],rid)||c.some((v,i)=>v>n[k][rid][i]))))}
+ observeWorld(id,w){if(!w||w.id!==id||!Number.isSafeInteger(w.rev))return false;const n=this.worldShape(w),p=this.worldProof.get(id);if(p&&p.rev>n.rev||this.worldReduced(id,n))return false;if(!p||n.rev>=p.rev)this.worldProof.set(id,n);return true}
+ observeJournal(id,j){if(!j||j.schema!==1||!Number.isSafeInteger(j.rev)||!Number.isSafeInteger(j.baseRev)||!Array.isArray(j.entries)||j.rev!==j.baseRev+j.entries.length)return false;const p=this.journalProof.get(id);if(p?.rev!=null&&j.baseRev===p.baseRev&&j.rev<p.rev)return false;this.journalProof.set(id,{baseRev:j.baseRev,rev:j.rev});return true}
+ async checkedWorld(id,read,forWrite){const k='world:'+id;let w=await read(k);if(w&&this.observeWorld(id,w))return w;
+  // One targeted retry only when known data is missing/reduced, or when a mutation needs the body.
+  if(w||forWrite){w=await read(k);if(w&&this.observeWorld(id,w))return w;if(w||forWrite)throw Error('기존 RP 저장 기록을 확인하지 못했어요. 기존 자료는 변경하지 않았습니다. 다시 시도해 주세요.');}
+  return null;
+ }
+ async checkedJournal(id,read,forWrite){const k=this.journalKey(id);let j=await read(k);if(j&&this.observeJournal(id,j))return j;
+  const known=this.journalProof.has(id);
+  if(!j&&!forWrite&&!known)return null;
+  if(!j&&!known&&this.newWorlds.has(id))return null;
+  j=await read(k);if(j&&this.observeJournal(id,j))return j;
+  // An existing journal key never intentionally stores null. Folding is handled separately,
+  // using the actual journal record, not a missing-value fallback.
+  if(j||known)throw Error('기존 연속 전송 저장 기록을 불러오지 못했어요. 기존 자료는 변경하지 않았습니다. 다시 시도해 주세요.');
+  if(this.gm?.listValues){const keys=await this.gm.listValues();if(keys.includes('rpm2:data:'+k)){this.journalProof.set(id,{});throw Error('기존 연속 전송 저장 기록을 불러오지 못했어요. 기존 자료는 변경하지 않았습니다. 다시 시도해 주세요.');}}
+  return null;
+ }
+ async rawSet(key,value){if(value===null)this.observePending(key,value,true);if(this.gm)await this.gm.set('rpm2:data:'+key,value);else await new Promise((ok,no)=>{const tx=this.db.transaction('records','readwrite');tx.objectStore('records').put(value,key);tx.oncomplete=ok;tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error||Error('저장 취소'))});
+  if(value!==null)this.observePending(key,value,true);
+  this.observeSettings(key,value,true);
+  if(key.startsWith('world:')&&value?.id===key.slice(6))this.worldProof.set(value.id,this.worldShape(value));
+  if(key.startsWith('send-journal:')&&value){this.journalProof.set(key.slice(13),{baseRev:value.baseRev,rev:value.rev});this.newWorlds.delete(key.slice(13));}
+  if(key==='worlds'&&Array.isArray(value))for(const row of value)if(row?.id)this.indexIds.add(row.id);
+ }
  async set(key,value){await this.rawSet(key,value);this.channel?.postMessage({key,rev:value?.rev})}
  // Continuous-send journal: durable small writes, same world revision/lock as full saves.
  // The world record stays a complete base snapshot. The journal is replayed on every load.
  // A fold barrier prevents a stale tab from appending against a replaced base.
  journalKey(id){return 'send-journal:'+id}
- async readWorldData(id,read=null){const key='world:'+id;for(let attempt=0;attempt<3;attempt++){
-  const base=await (read?read(key):this.rawGet(key)),j=await (read?read(this.journalKey(id)):this.rawGet(this.journalKey(id)));
+ async readWorldData(id,read=null,forWrite=false){const get=read||((key)=>this.rawGet(key));for(let attempt=0;attempt<3;attempt++){
+  const base=await this.checkedWorld(id,get,forWrite),j=base?await this.checkedJournal(id,get,forWrite):null;
   // Keep unreadable room entries out of the app view. All writes use the latest locked read, never a UI cache.
   let held;
   if(base){
@@ -2665,8 +2719,9 @@ class Storage{
   return null;
  }
  // `committed`: this restore already knows that the new world is stored, so nothing is read back.
- async recoverRestoreLocked(id,record=undefined,committed=false){
-  const pending=record===undefined?await this.rawGet(this.restoreKey(id)):record;
+ async recoverRestoreLocked(id,record=undefined,committed=false,required=false){
+  const pending=record===undefined?await (required?this.getCritical(this.restoreKey(id)):this.rawGet(this.restoreKey(id))):record;
+  if(record===undefined&&this.pendingReduced(this.restoreKey(id),pending))return;
   if(!pending)return;
   if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
   if(committed)await this.rawSet('before-restore:'+id,pending.before);
@@ -2683,7 +2738,7 @@ class Storage{
  }
  // Inspect the existing restore slot under the world lock; no new durable record.
  async restoreArchiveLocked(id){
-  const pending=await this.rawGet(this.restoreKey(id)),previous=await this.rawGet('before-restore:'+id);
+  const pending=await this.getCritical(this.restoreKey(id)),previous=await this.rawGet('before-restore:'+id);
   if(!pending)return {before:previous,archivePending:false,cleanupPending:false,canReplace:true};
   if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
   const {world}=await this.readWorldData(id);
@@ -2698,7 +2753,7 @@ class Storage{
   try{await this.recoverRestoreLocked(id);this.restoreRecoveryError=null;}
   catch(error){this.restoreRecoveryError=error;} // Keep the temporary record for retry.
  }
- async readWorldLocked(id){await this.retryRestoreLocked(id);return this.readWorldData(id);}
+ async readWorldLocked(id,forWrite=true){await this.retryRestoreLocked(id);return this.readWorldData(id,null,forWrite);}
  async readWorld(id){
   const pending=await this.rawGet(this.restoreKey(id));
   if(pending)await this.lock('world:'+id,()=>this.retryRestoreLocked(id));
@@ -2726,12 +2781,13 @@ class Storage{
  async restoreWorld(id,expectedRev,makeNext,stage=null,onApplied=null){
   return this.lock('world:'+id,async()=>{
    // Reuse the slot only when its before-data is published or its world never committed.
-   try{await this.recoverRestoreLocked(id);}
+   try{await this.recoverRestoreLocked(id,undefined,false,true);}
    catch(error){
+    if(error.code==='stored_work_unavailable')throw error;
     let previous;try{previous=await this.restoreArchiveLocked(id);}catch{throw error;}
     if(!previous.canReplace)throw Error('복원 전 자료 보관을 완료하지 못해 새 복원을 적용하지 않았어요. 이전 임시 자료는 유지됩니다. '+(error.message||String(error)));
    }
-   const {world:current,journal,held}=await this.readWorldData(id);
+   const {world:current,journal,held}=await this.readWorldData(id,null,true);
    if(!current||current.rev!==expectedRev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');
    const next=await makeNext(current);
    if(stage)await stage(next);
@@ -2774,9 +2830,30 @@ class Storage{
   });
  }
 
- async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;if(key===PREFERENCES){const value=await this.rawGet(key);if(!value||typeof value!=='object'||Array.isArray(value)||!Object.keys(value).length)return null;this.preferenceRecord=value;this.preferenceKeySeen=true;return value;}return this.rawGet(key)}
+ settingsShape(key,v){
+  if(!v||typeof v!=='object'||Array.isArray(v))return null;
+  const paths=new Set(),fields=(row,prefix)=>{if(row&&typeof row==='object'&&!Array.isArray(row))for(const k of Object.keys(row))if(row[k]!==undefined&&row[k]!==null)paths.add(prefix+k);};
+  if(key===PREFERENCES){fields(v,'');fields(v.models,'models.');}
+  else if(key===V.GUIDE_SETTINGS_KEY){fields(v,'');for(const group of Object.keys(V.GUIDE_GROUPS)){fields(v[group],group+'.');fields(v[group]?.values,group+'.values.');for(const field of Object.keys(v[group]?.values||{})){const entry=v[group].values[field];if(entry?.kind==='default'||entry?.kind==='text'&&typeof entry.text==='string')paths.add(group+'.valid:'+field);}}}
+  else return null;
+  return paths;
+ }
+ settingsReduced(key,v){const prior=this.settingsProof.get(key);if(!prior?.size)return false;const now=this.settingsShape(key,v);return !now||[...prior].some(k=>!now.has(k));}
+ observeSettings(key,v,write=false){
+  const shape=this.settingsShape(key,v);if(shape&&(write||!this.settingsReduced(key,v)))this.settingsProof.set(key,shape);
+  if(key==='appearance'&&v&&typeof v==='object'&&!Array.isArray(v))this.appearanceRecord={...(write?{}:this.appearanceRecord||{}),...Object.fromEntries(Object.entries(v).filter(([,x])=>x!==undefined&&x!==null))};
+ }
+ async getSettingsForWrite(key){
+  let v=await this.get(key);if(!this.settingsReduced(key,v))return v;
+  v=await this.get(key);if(this.settingsReduced(key,v))throw Error(key===PREFERENCES?'기존 공통 설정을 불러오지 못했어요. 기존 설정은 변경하지 않았습니다. 다시 시도해 주세요.':'기존 설정을 불러오지 못했어요. 기존 설정은 변경하지 않았습니다. 다시 시도해 주세요.');return v;
+ }
+ async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;const value=await this.rawGet(key);this.observeSettings(key,value);if(key===PREFERENCES){
+  if(!value||typeof value!=='object'||Array.isArray(value)||!Object.keys(value).length)return null;
+  if(!this.settingsReduced(key,value))this.preferenceRecord=value;
+  this.preferenceKeySeen=true;return value;
+ }return value}
  async prepareSend(w,{compact=false,unbuilt=compact,confirmed=compact}={}){return this.lock('world:'+w.id,async()=>{
-  let {world,journal,held}=await this.readWorldLocked(w.id);
+  let {world,journal,held}=await this.readWorldLocked(w.id,!!(compact&&(unbuilt||confirmed)));
   const recovering=this.unconfirmedUnbuilt.has(w);
   const adopt=next=>{Object.assign(w,next);for(const k of ['pendingReroll','pendingSource','syncStats'])if(!Object.hasOwn(next,k))delete w[k];};
   // A read that lost a previously observed send journal must not replace a newer screen and then initialize an empty journal.
@@ -2835,7 +2912,7 @@ class Storage{
     catch(error){this.cleanupError=error;({world,journal,held}=await this.readWorldLocked(w.id));Object.assign(w,world);}
    }
   }
-  if(!journal||journal.folding){
+  if(journal?.folding||!journal&&this.newWorlds.has(w.id)){
    try{await this.rawSet(this.journalKey(w.id),journal?{...journal,folding:false}:{schema:1,baseRev:w.rev,rev:w.rev,sourceHash:w.sourceHash,entries:[],folding:false});}
    catch(error){if(!unusedSave&&!recovering)throw error;this.cleanupError=error;}
   }
@@ -2869,7 +2946,7 @@ class Storage{
   }
   const {world}=await C.abortable(this.readWorldLocked(id),signal);return world;
  },signal);}
- async saveSend(w,r,m,stats={},rebase=null,beforeWrite=null,signal){return this.lock('world:'+w.id,async()=>{const k=this.journalKey(w.id),clock=()=>performance.now(),start=clock();let j=rebase&&!rebase.lazy?null:await C.abortable(this.rawGet(k),signal);if(!rebase||rebase.lazy)stats.journalReadMs=clock()-start;
+ async saveSend(w,r,m,stats={},rebase=null,beforeWrite=null,signal){return this.lock('world:'+w.id,async()=>{const k=this.journalKey(w.id),clock=()=>performance.now(),start=clock();let j=rebase&&!rebase.lazy?null:await C.abortable(this.rawGet(k),signal);if(j&&!this.observeJournal(w.id,j))j=null;if(!rebase||rebase.lazy)stats.journalReadMs=clock()-start;
   // Concurrent conversation: validate the exact pre-send room against the latest folded world.
   // Keep the durable small send journal, even when a memory checkpoint has advanced the revision.
   let latest=null;
@@ -2883,10 +2960,47 @@ class Storage{
  async flushSend(w){const j=await this.rawGet(this.journalKey(w.id));if(j?.entries?.length&&j.rev===w.rev)await this.save(w);return w;}
  async lock(name,fn,signal){if(!navigator.locks)throw Error('동시 저장 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return signal?navigator.locks.request('rpm2:'+name,{signal},fn):navigator.locks.request('rpm2:'+name,fn)}
  async tryLock(name,fn){if(!navigator.locks)throw Error('동시 작업 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return navigator.locks.request('rpm2:'+name,{ifAvailable:true},lock=>lock?fn():null)}
- async worlds(raw=false){const value=await this.get('worlds'),ids=value||[];if(Array.isArray(ids)&&ids.length)this.worldIndexSeen=true;return raw?value:ids}
+ async worlds(raw=false){const value=await this.get('worlds'),ids=value||[];if(Array.isArray(ids)&&ids.length){this.worldIndexSeen=true;for(const row of ids)if(row?.id)this.indexIds.add(row.id);}return raw?value:ids}
+ indexError(){return Error('기존 RP 목록을 불러오지 못했어요. 기존 자료는 변경하지 않았습니다. 다시 시도해 주세요.')}
+ async checkedIndex(raw,keys=null){
+  // An existing null index cannot safely be recreated. A partial array can be
+  // reconciled using independently observed IDs / existing body keys.
+  const prefix='rpm2:data:world:',expected=new Set(this.indexIds);
+  for(const k of keys||[])if(k.startsWith(prefix))expected.add(k.slice(prefix.length));
+  const missing=rows=>[...expected].filter(id=>!rows.some(row=>row?.id===id));
+  if(!Array.isArray(raw)&&(expected.size||keys?.includes('rpm2:data:worlds'))||Array.isArray(raw)&&missing(raw).length){
+   raw=await this.worlds(true);
+   if(!Array.isArray(raw)){
+    if(this.indexIds.size||!keys||keys.includes('rpm2:data:worlds'))throw this.indexError();
+    raw=[]; // first registration interrupted before any index existed
+   }
+  }
+  const ids=raw||[];
+  if(!Array.isArray(ids))throw this.indexError();
+  const absent=missing(ids);
+  if(!absent.length)return ids;
+  const recovered=[];
+  for(const id of absent){
+   let body=await this.rawGet('world:'+id);
+   if(!body)body=await this.rawGet('world:'+id);
+   // No recreation, normalization or rewrite of discovered old bodies.
+   if(!body||body.id!==id||!Number.isSafeInteger(body.rev)||typeof body.name!=='string')throw this.indexError();
+   // An unused, unlisted file-test RP is not a user's stored conversation.
+   // Existing indexed test RPs retain the original visibility policy.
+   if(!this.indexIds.has(id)&&emptyTestWorld(body))continue;
+   recovered.push({id,name:body.name});
+  }
+  return [...ids,...recovered];
+ }
  async visibleWorlds(){const out=[];for(const item of await this.worlds()){if(item.name==='파일 시험 RP'&&!item.id.startsWith('crack:')&&emptyTestWorld(await this.get('world:'+item.id)))continue;out.push(item)}return out}
- async renameWorld(w,title){if(typeof title!=='string'||!title.trim()||title===w.name)return false;await this.lock('worlds',async()=>{const ids=await this.worlds();const found=ids.find(x=>x.id===w.id);if(found&&found.name!==title)await this.set('worlds',ids.map(x=>x.id===w.id?{...x,name:title}:x))});w.name=title;return true}
-
+ async renameWorld(w,title){if(typeof title!=='string'||!title.trim()||title===w.name)return false;await this.lock('worlds',async()=>{
+  const raw=await this.worlds(true),found=raw?.find?.(x=>x.id===w.id);
+  // No enumeration for a title that needs no index change.
+  if(found?.name===title)return;
+  const keys=this.gm?.listValues?await this.gm.listValues():null;
+  const ids=await this.checkedIndex(raw,keys);
+  if(ids.some(x=>x.id===w.id))await this.set('worlds',ids.map(x=>x.id===w.id?{...x,name:title}:x));
+ });w.name=title;return true}
  async preferenceMissingCanWrite(){
   if(this.preferenceKeySeen)return false;
   if(!this.gm?.listValues)return true; // Preserve first-use compatibility where enumeration is unavailable.
@@ -2897,7 +3011,7 @@ class Storage{
  async preferences(seed){return this.lock(PREFERENCES,async()=>{
   let existing;
   try{existing=await this.get(PREFERENCES);}catch(e){if(!this.preferenceRecord)throw e;return preferencesOf(this.preferenceRecord);}
-  if(existing)return preferencesOf(existing);
+  if(existing)return preferencesOf(this.settingsReduced(PREFERENCES,existing)&&this.preferenceRecord?{...this.preferenceRecord,...existing,models:{...this.preferenceRecord.models,...existing.models}}:existing);
   if(this.preferenceRecord)return preferencesOf(this.preferenceRecord);
   // A fallback is usable for display, not evidence that stored preferences are absent.
   const prefs=this.preferenceFallback??=preferencesOf(seed?.settings);
@@ -2908,35 +3022,35 @@ class Storage{
   return prefs;
  })}
  async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{
-  const existing=await this.get(PREFERENCES);
+  const existing=await this.getSettingsForWrite(PREFERENCES);
   if(!existing&&!await this.preferenceMissingCanWrite())throw Error('기존 공통 설정을 불러오지 못했어요. 기존 설정은 변경하지 않았습니다. 다시 시도해 주세요.');
   const picked=preferencesOf(settings),current=existing?{...existing}:this.preferenceFallback?{...this.preferenceFallback}:{...picked};
   for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];
   await this.set(PREFERENCES,current);this.preferenceRecord=current;this.preferenceKeySeen=true;return preferencesOf(current)
  })}
- async add(w,listAttempt=null,canCreate=null){return this.lock('worlds',async()=>{const raw=await this.worlds(true);let ids=raw||[];
-  // An empty first installation is normal. Check only before a write with an uncertain empty list.
-  const missingIndex=()=>Error('기존 RP 목록을 불러오지 못했어요. 새 RP는 저장하지 않았습니다. 다시 시도해 주세요.');
-  if(!ids.length&&this.worldIndexSeen)throw missingIndex();
-  if(!ids.length&&this.gm?.listValues){
-   // Route polling may retry targeted reads, but must not repeatedly enumerate all GM keys.
-   // A previous attempt is never evidence that an empty index is safe to overwrite.
-   if(listAttempt?.checked)return null;
-   if(listAttempt)listAttempt.checked=true;
+ async add(w,listAttempt=null,canCreate=null){return this.lock('worlds',async()=>{
+  const initial=await this.worlds(true);let ids=initial||[];
+  const existing=()=>{if(listAttempt)listAttempt.known=true;return Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 대화와 기억은 유지됩니다. 다시 시도해 주세요.');};
+  if(this.worldProof.has(w.id)||this.indexIds.has(w.id)||listAttempt?.known||ids.some?.(x=>x.id===w.id))throw existing();
+  // The nonempty index is not proof an RP is new. Check actual key presence once per creation
+  // attempt; no enumeration during passive navigation, ordinary replies or source refresh.
+  if(this.gm?.listValues){
+   if(listAttempt?.checked){
+    if(!(listAttempt.indexWasMissing&&Array.isArray(initial)&&!listAttempt.indexRecovered))return null;
+    listAttempt.indexRecovered=true;
+   }
+   if(listAttempt){listAttempt.checked=true;listAttempt.indexWasMissing=!Array.isArray(initial);}
    const keys=await this.gm.listValues();
    if(keys.includes('rpm2:data:'+PREFERENCES))this.preferenceKeySeen=true;
-   if(keys.includes('rpm2:data:world:'+w.id)){if(listAttempt)listAttempt.known=true;throw Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 대화와 기억은 유지됩니다. 다시 시도해 주세요.');}
-   if(keys.includes('rpm2:data:worlds')){
-    if(!Array.isArray(raw))throw missingIndex();
-    // A real empty array is legal. Other RP bodies are not a reason to reject it;
-    // only if they suggest a missed index, retry that exact small record once.
-    if(keys.some(k=>k.startsWith('rpm2:data:world:'))){const latest=await this.worlds(true);if(!Array.isArray(latest))throw missingIndex();ids=latest;}
-   }
-  }
+   if(['world:','send-journal:','before-restore:','restore-journal:'].some(prefix=>keys.includes('rpm2:data:'+prefix+w.id)))throw existing();
+   ids=await this.checkedIndex(initial,keys);
+  }else ids=await this.checkedIndex(initial);
   if(canCreate&&!canCreate())return null;
-  if(ids.some(x=>x.id===w.id)){if(listAttempt)listAttempt.known=true;throw Error('같은 RP ID가 있습니다.');}await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);this.worldIndexSeen=true;return w})}
+  if(ids.some(x=>x.id===w.id))throw existing();
+  await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);this.worldIndexSeen=true;this.newWorlds.add(w.id);return w;
+ })}
  async saveVerified(w,rev,sourceHash,stopped=()=>false){return this.save(w,{rev,sourceHash,stopped});}
- async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorldLocked(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(old&&old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
+ async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorldLocked(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(!old)throw Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 자료는 변경하지 않았습니다.');if(old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
  async updateWorld(id,change,stopped,committed){
   return this.lock('world:'+id,async()=>{
    const {world,journal,held}=await this.readWorldLocked(id);if(!world)throw Error('RP를 찾을 수 없습니다.');
@@ -2964,7 +3078,7 @@ class Storage{
   // The folding record remains recoverable even if this cleanup write fails.
   if(journal)try{await this.rawSet(k,{schema:1,baseRev:nextRev,rev:nextRev,sourceHash:w.sourceHash,entries:[],folding:false})}catch{}
   this.channel?.postMessage({key,rev:nextRev});return w;}
- async appearance(){return await this.get('appearance')||{accent:'#356be7',mode:'system'}}
+ async appearance(){await this.get('appearance');return {accent:'#356be7',mode:'system',...this.appearanceRecord};}
 
 }
 Storage.PREFERENCES=PREFERENCES;Storage.SHARED=SHARED;Storage.preferencesOf=preferencesOf;Storage.applyPreferences=applyPreferences;Storage.emptyTestWorld=emptyTestWorld;g.RPM.Storage=Storage;if(typeof module!=='undefined')module.exports=Storage;
@@ -4049,7 +4163,7 @@ function archiveValue(record){
  return {...rest,inputJSON:JSON.stringify(input)};
 }
 async function loadArchive(storage,path){
- const saved=await storage.get(path);
+ const saved=await (storage.getCritical?storage.getCritical(path):storage.get(path));
  if(!saved||!own(saved,'inputJSON'))return saved;
  const {inputJSON,...rest}=saved;
  if(typeof inputJSON==='string'&&!own(rest,'input')){
@@ -4551,7 +4665,12 @@ class Service{
   this.onmemory(w.id,result);
   return result;
  }
- async restoreJob(w){if(this.memoryActive(w.id))return this.memoryState(w.id);const restore=async()=>{let pending=await this.storage.get(recoveryKey(w.id));let committed=false;if(pending&&R.entries(w).length){if(this.concurrentSupported())await this.refreshConversation(w);else await this.valid(w,w.rev,w.sourceHash);try{committed=await this.acknowledgeRecovery(w,pending);if(committed)pending=null;}catch{this.diagnosticWarning=true;}}const row=await this.storage.get(jobKey(w.id))||(pending?{stage:'interrupted',active:false,kind:'build'}:null);if(!row){this.memoryJobs.delete(w.id);return null}const recovered=await this.restoreSavedItemJob(w,row,pending);if(recovered)return recovered;let plan;try{plan=row.stage==='complete'&&!row.active?{through:w.memory.source.through??-1}:await V.buildPlan(w)}catch{plan={through:w.memory.source.through??-1};}const through=plan.through>=0?plan.through:null;const finalized=row.kind==='supplement'?true:w.memory.source.through===w.turns.at(-1)?.n&&w.invalidFrom===null&&w.canonPendingFrom==null;let stage=committed?(finalized?'complete':'paused'):row.active?'interrupted':row.stage;const verifiedFinal=await finalMatches(w,row,pending);if(verifiedFinal||(!row.runId&&row.active&&finalized&&!pending&&(!row.sourceHash||row.sourceHash===w.sourceHash))||row.kind==='supplement')stage='complete';if(pending&&stage==='complete')stage='interrupted';
+ async restoreJob(w){if(this.memoryActive(w.id))return this.memoryState(w.id);const restore=async()=>{let pending,storedRow;
+ try{
+  pending=await (this.storage.getCritical?.(recoveryKey(w.id))||this.storage.get(recoveryKey(w.id)));
+  storedRow=await (this.storage.getCritical?.(jobKey(w.id))||this.storage.get(jobKey(w.id)));
+ }catch(e){if(e.code!=='stored_work_unavailable')throw e;const next={...(this.memoryState(w.id)||{}),active:false,stage:'interrupted',kind:'build',recoveryAvailable:!!pending,error:e.message};this.memoryJobs.set(w.id,next);this.onmemory(w.id,next);return next;}
+ let committed=false;if(pending&&R.entries(w).length){if(this.concurrentSupported())await this.refreshConversation(w);else await this.valid(w,w.rev,w.sourceHash);try{committed=await this.acknowledgeRecovery(w,pending);if(committed)pending=null;}catch{this.diagnosticWarning=true;}}const row=storedRow||(pending?{stage:'interrupted',active:false,kind:'build'}:null);if(!row){this.memoryJobs.delete(w.id);return null}const recovered=await this.restoreSavedItemJob(w,row,pending);if(recovered)return recovered;let plan;try{plan=row.stage==='complete'&&!row.active?{through:w.memory.source.through??-1}:await V.buildPlan(w)}catch{plan={through:w.memory.source.through??-1};}const through=plan.through>=0?plan.through:null;const finalized=row.kind==='supplement'?true:w.memory.source.through===w.turns.at(-1)?.n&&w.invalidFrom===null&&w.canonPendingFrom==null;let stage=committed?(finalized?'complete':'paused'):row.active?'interrupted':row.stage;const verifiedFinal=await finalMatches(w,row,pending);if(verifiedFinal||(!row.runId&&row.active&&finalized&&!pending&&(!row.sourceHash||row.sourceHash===w.sourceHash))||row.kind==='supplement')stage='complete';if(pending&&stage==='complete')stage='interrupted';
  const action=w.lastRecoveryAction;if(action&&(committed||action.at>=Math.max(row.endedAt||0,row.stageAt||0,row.startedAt||0))){
   stage=action.blocked?'failed':finalized?'complete':'paused';
  }let itemRepairAvailable=false;if(pending&&blockingStage(stage)){try{itemRepairAvailable=!!await this.itemRecoveryPlan(w,pending,row)}catch{}}const next={...row,itemRepairAvailable,itemRepairing:false,...(stage==='complete'?{error:'',failurePhase:null}:{}),recoveryAvailable:!!pending,kind:'build',engineRevision:E.GUIDE_REV,retrySplit:row.engineRevision===E.GUIDE_REV?row.retrySplit:null,active:false,stage,through,total:w.turns.at(-1)?.n??null,doneCount:row.kind==='supplement'?0:verifiedFinal?row.workCount??row.doneCount:row.workCount==null?null:Math.max(0,Math.min(row.workCount, w.turns.filter(t=>t.n<=plan.through&&t.n>(row.baseThrough??-1)).length)),pauseRequested:false,stopRequested:false,eta:null,endedAt:row.endedAt||Date.now(),...(stage==='interrupted'?{error:'이전 작업이 종료되었습니다. 저장된 구간부터 재개할 수 있어요.'}:{})};delete next.outputRatio;delete next.supplementLimit;delete next.supplementCount;this.memoryJobs.set(w.id,next);if(row.active||stage!==row.stage||row.kind==='supplement'||row.engineRevision!==E.GUIDE_REV){try{await this.persistJob(w.id);}catch(e){if(!action)throw e;this.diagnosticWarning=true;}}this.onmemory(w.id,next);return next};
@@ -4936,7 +5055,7 @@ class Service{
    if(!old||old.raw===undefined)await this.storage.set(path,R.archiveValue(record));
    if(attempt){
     const attemptPath=path+':supplement:'+entry.attempt;
-    const prior=await this.storage.get(attemptPath);
+    const prior=await (this.storage.getCritical?.(attemptPath)||this.storage.get(attemptPath));
     if(prior&&!R.eq(prior,attempt))throw localFailure('stale_pending','같은 항목의 저장된 보완 응답이 달라요.');
     if(!prior)await this.storage.set(attemptPath,attempt);
    }
@@ -5014,7 +5133,7 @@ class Service{
   this.memoryUpdate(id,{active:true,kind:'supplement',stage:'request',itemRepairing:true,pauseRequested:false,
    stopRequested:false,startedAt:Date.now(),error:''});
   try{
-   let attempt=received.get(attemptKey)||await this.storage.get(attemptKey);
+   let attempt=received.get(attemptKey)||await (this.storage.getCritical?.(attemptKey)||this.storage.get(attemptKey));
    // This explicit action owns the job lock. A start marker without bytes
    // belongs to an ended or interrupted owner and can be replaced.
    if(attempt?.raw===undefined)attempt=null;
@@ -5199,11 +5318,11 @@ class Service{
   if(automatic&&!canStart())return deferred();
   if(this.memoryActive(w.id)||this.busy.has(w.id)&&!(this.canAppend(w)&&this.replyKinds.get(w.id)==='ordinary'))throw Error('이 RP의 AI 요청이 진행 중입니다.');
   const run=async()=>{
-   const row=await this.storage.get(jobKey(w.id)),pending=await this.storage.get(recoveryKey(w.id))||receivedInbox.get(this)?.get(w.id);
+   const row=await (this.storage.getCritical?.(jobKey(w.id))||this.storage.get(jobKey(w.id))),storedPending=await (this.storage.getCritical?.(recoveryKey(w.id))||this.storage.get(recoveryKey(w.id))),pending=storedPending||receivedInbox.get(this)?.get(w.id);
    if(restartLight){
     // Recheck the specific failed job under the existing memory lock before taking the reply lock.
     if(restartLight!==this.failedInitialRun(w,row))throw Error('기억 정리 상태가 바뀌었어요. 현재 작업을 확인해 주세요.');
-    return this.withReply(w.id,()=>this.buildOwned(w,{light:true,retryFresh:true,restartLight,checkSource}));
+    return this.withReply(w.id,()=>this.buildOwned(w,{light:true,retryFresh:true,restartLight,checkSource,initial:{row,pending:storedPending}}));
    }
    const startMode=memoryBuildMode(w,null,row,light);
    if(light&&startMode!=='initial-light')throw Error('기억 정리 상태가 바뀌었어요. 현재 작업을 확인해 주세요.');
@@ -5214,12 +5333,12 @@ class Service{
     try{V.validateMemory(w.memory,w.turns,await V.source(prefix,w.id));}catch{append=false;}
    }
    if(automatic){if(!append)await this.valid(w,w.rev,w.sourceHash);if(!canStart())return deferred();if(row&&(row.active||blockingStage(row.stage)))return{paused:true,through:row.through};}
-   const execute=()=>this.buildOwned(w,{retryFresh,checkSource,append,light});
+   const execute=()=>this.buildOwned(w,{retryFresh,checkSource,append,light,initial:{row,pending:storedPending}});
    return append?execute():this.withReply(w.id,execute);
   };
   if(!this.storage.tryLock)return run();const result=await this.storage.tryLock(jobKey(w.id),run);if(!result)throw Error('다른 탭에서 기억을 정리 중입니다.');return result;
  }
- async buildOwned(w,{retryFresh=false,checkSource=null,append=false,light=false,restartLight=null}={}){
+ async buildOwned(w,{retryFresh=false,checkSource=null,append=false,light=false,restartLight=null,initial=null}={}){
   if(this.memoryActive(w.id)||this.busy.has(w.id)&&!(append&&this.replyKinds.get(w.id)==='ordinary'))throw Error('이 RP의 AI 요청이 진행 중입니다.');if(!w.turns.length)throw Error('원문이 없습니다.');
   if(V.sourceBuildBlocked(w))throw Error('채택이 확정되면 변경 구간의 기억을 복구할 수 있어요.');
   const live=w,merge=this.concurrentSupported();
@@ -5230,14 +5349,14 @@ class Service{
   const available=V.buildableTurns(w);
   if(available!==w.turns&&!V.pendingTurns(w)&&w.invalidFrom==null)throw Error('채택이 확정된 새 원문이 없어요.');
   const previousJob=restartLight?null:this.memoryState(w.id);let retry=previousJob?.retrySplit&&previousJob.sourceHash===w.sourceHash&&previousJob.engineRevision===E.GUIDE_REV?previousJob.retrySplit:null;if(!append)this.busy.set(w.id,'memory');else this.appendJobs.add(w.id);this.diagnostics?.start(w.id,{...w.settings,engineRevision:E.GUIDE_REV,requestLimitChars:E.requestLimit(w)});const sourceHash=w.sourceHash,ctrl=new AbortController();this.memoryControllers.set(w.id,ctrl);let through=w.memory.source.through??-1,pending=null,failureStage='plan',failureMeta={purpose:'memory'};const stop=()=>ctrl.signal.aborted||this.memoryState(w.id)?.stopRequested;const finishStop=async()=>{await this.markJob(w.id,{recoveryAvailable:!!pending,active:false,stage:stop()?'stopped':'paused',through:through>=0?through:null,endedAt:Date.now(),eta:null,pauseRequested:false,stopRequested:false});return{paused:true,through:through>=0?through:null}};
-  try{const guides=V.resolveGuides(w.settings,await this.storage.get(V.GUIDE_SETTINGS_KEY),'memory');if(merge)await this.appendBase(w,basis);else await this.valid(w,w.rev,sourceHash);pending=await this.storage.get(recoveryKey(w.id));const undurable=receivedInbox.get(this)?.get(w.id);if(pending&&await this.acknowledgeRecovery(w,pending))pending=null;
+  try{const guides=V.resolveGuides(w.settings,await this.storage.get(V.GUIDE_SETTINGS_KEY),'memory');if(merge)await this.appendBase(w,basis);else await this.valid(w,w.rev,sourceHash);pending=initial?.pending||await (this.storage.getCritical?.(recoveryKey(w.id))||this.storage.get(recoveryKey(w.id)));const undurable=receivedInbox.get(this)?.get(w.id);if(pending&&await this.acknowledgeRecovery(w,pending))pending=null;
    if(!pending&&undurable&&!retryFresh){
     try{await this.storage.set(recoveryKey(w.id),undurable);}
     catch{throw localFailure('pending_write','완료 응답 저장 실패');}
     pending=undurable;receivedInbox.get(this).delete(w.id);
    }
    if(retryFresh&&!restartLight)receivedInbox.get(this)?.delete(w.id);
-   const persistedJob=restartLight?null:await this.storage.get(jobKey(w.id));
+   const persistedJob=restartLight?null:initial?.row||await (this.storage.getCritical?.(jobKey(w.id))||this.storage.get(jobKey(w.id)));
    if(!pending&&!retryFresh&&persistedJob?.failureCode==='pending_write')throw localFailure('pending_write','저장되지 않은 완료 응답은 이 탭에서 다시 열 수 없어요.');
    const recovered=await this.restoreSavedItemJob(w,persistedJob,pending);if(recovered){if(recovered.stage==='complete')return{paused:false,through:recovered.through};pending=null;}if(await finalMatches(w,persistedJob,pending)){await this.markJob(w.id,{...persistedJob,active:false,stage:'complete',endedAt:Date.now(),through:w.memory.source.through,error:'',failureCode:null,failurePhase:null,recoveryAvailable:false,eta:null,pauseRequested:false,stopRequested:false});return{paused:false,through:w.memory.source.through};}const blocked=(await this.currentRecoveryEntries(w)).find(r=>r.blocked);
    if(blocked&&!retryFresh){await this.markJob(w.id,{active:false,stage:'failed',recoveryAvailable:false,error:'보완 또는 재요청이 필요한 저장 응답이 있어요.'});return {paused:true,through:w.memory.source.through,partial:true};}
@@ -5335,7 +5454,7 @@ class Service{
    }
    failureStage='finalize-write';const finalRev=w.rev,final=merge?null:await finalMemoryWorld(w,working,migratedOverrides,this.memoryState(w.id).runId);if(stop())return await finishStop();this.memoryUpdate(w.id,{stage:'finalizing'});try{if(merge){if(checkSource)await abortable(checkSource(w,allowTail),ctrl.signal);await this.saveMemory(live,w,basis,guide,stop,current=>finalMemoryWorld(current,V.clone(working),migratedOverrides,this.memoryState(w.id).runId),guideRepair,mode);}
    else if(this.storage.saveVerified)await this.storage.saveVerified(final,finalRev,sourceHash,stop);else{await this.valid(w,finalRev,sourceHash);if(stop())return await finishStop();await this.storage.save(final)}}catch(e){e.code||='finalize_write';throw e}if(!merge)adoptFinal(w,final);this.staleCache.delete(w.id);this.replyIndexCache.delete(w.id);this.searchTopics.delete(w.id);await this.markJob(w.id,{active:false,stage:'complete',failureCode:null,through,endedAt:Date.now(),pauseRequested:false,stopRequested:false,eta:null});return{paused:false,through};
-  }catch(e){if(stop())return await finishStop();if(!e.code&&!e.rpmDiagnostic&&failureStage==='verify')e.code='candidate_validation';this.diagnostics?.failure(w.id,e?.reason||e?.rpmDiagnostic?.code||e?.code,e?.rpmDiagnostic?.httpStatus||e?.status);await this.recordFailure(w,e,failureStage,failureMeta);try{await this.markJob(w.id,{itemRepairAvailable:!!(pending&&e.missingEventEvidence&&failureStage==='verify'),recoveryAvailable:!!pending,active:false,stage:'failed',failureCode:e.code||null,error:E.limitError(e)?'AI 입력 또는 출력 한도에 도달했어요. '+(this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?'재개하면 실패한 구간을 더 작게 나눠 다시 분석해요.':'한 턴 이하의 구간입니다. 출력 한도가 더 큰 모델이 필요할 수 있어요.')+' 완료 구간은 보존됩니다.':jobError(e),retrySplit:E.limitError(e)&&this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?{to:this.memoryState(w.id).to,limit:Math.max(1,Math.floor((this.memoryState(w.id).to-this.memoryState(w.id).from+1)/2))}:this.memoryState(w.id)?.retrySplit||null,failurePhase:this.memoryState(w.id)?.stage==='request'?this.memoryState(w.id)?.phase||'':this.memoryState(w.id)?.stage||'',endedAt:Date.now(),pauseRequested:false,stopRequested:false,eta:null});}catch{this.diagnosticWarning=true;}throw e}finally{this.diagnostics?.flush(w.id,this.memoryState(w.id)?.stage||'ended',true);if(!append)this.busy.delete(w.id);this.appendJobs.delete(w.id);this.memoryControllers.delete(w.id)}
+  }catch(e){if(e.code==='stored_work_unavailable')throw e;if(stop())return await finishStop();if(!e.code&&!e.rpmDiagnostic&&failureStage==='verify')e.code='candidate_validation';this.diagnostics?.failure(w.id,e?.reason||e?.rpmDiagnostic?.code||e?.code,e?.rpmDiagnostic?.httpStatus||e?.status);await this.recordFailure(w,e,failureStage,failureMeta);try{await this.markJob(w.id,{itemRepairAvailable:!!(pending&&e.missingEventEvidence&&failureStage==='verify'),recoveryAvailable:!!pending,active:false,stage:'failed',failureCode:e.code||null,error:E.limitError(e)?'AI 입력 또는 출력 한도에 도달했어요. '+(this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?'재개하면 실패한 구간을 더 작게 나눠 다시 분석해요.':'한 턴 이하의 구간입니다. 출력 한도가 더 큰 모델이 필요할 수 있어요.')+' 완료 구간은 보존됩니다.':jobError(e),retrySplit:E.limitError(e)&&this.memoryState(w.id)?.to>this.memoryState(w.id)?.from?{to:this.memoryState(w.id).to,limit:Math.max(1,Math.floor((this.memoryState(w.id).to-this.memoryState(w.id).from+1)/2))}:this.memoryState(w.id)?.retrySplit||null,failurePhase:this.memoryState(w.id)?.stage==='request'?this.memoryState(w.id)?.phase||'':this.memoryState(w.id)?.stage||'',endedAt:Date.now(),pauseRequested:false,stopRequested:false,eta:null});}catch{this.diagnosticWarning=true;}throw e}finally{this.diagnostics?.flush(w.id,this.memoryState(w.id)?.stage||'ended',true);if(!append)this.busy.delete(w.id);this.appendJobs.delete(w.id);this.memoryControllers.delete(w.id)}
  }
 
  index(w){
@@ -5603,7 +5722,16 @@ function efforts(provider,id){if(!id)return[];const m=String(id).toLowerCase();i
 function geminiThinking(model,effort){if(!efforts('gemini',model).includes(effort))return undefined;if(/^gemini-2\.5-/.test(model)){return{thinkingBudget:{low:1024,medium:4096,high:8192}[effort]}}return{thinkingLevel:effort.toUpperCase()}}
 function geminiResult(d){const c=d?.candidates?.[0];if(c?.finishReason!=='STOP')throw responseFailure('Gemini 응답이 완료되지 않았습니다. 기존 대화는 유지됩니다.','gemini.finish',c?.finishReason||d?.promptFeedback?.blockReason,c?.finishReason||d?.promptFeedback?.blockReason);const text=(c.content?.parts||[]).filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join('');if(!text.trim())throw responseFailure('완료된 Gemini 텍스트 응답을 받지 못했습니다.','gemini.empty_output');const u=d.usageMetadata;let usage=null;const count=n=>Number.isSafeInteger(n)&&n>=0;if(count(u?.promptTokenCount)&&count(u?.candidatesTokenCount)){const thought=count(u.thoughtsTokenCount)?u.thoughtsTokenCount:0;usage={input_tokens:u.promptTokenCount,output_tokens:u.candidatesTokenCount+thought,input_tokens_details:{cached_tokens:count(u.cachedContentTokenCount)?u.cachedContentTokenCount:0},output_tokens_details:{reasoning_tokens:thought}}}return{text,usage}}
 function createDirectAI({get,set,listValues,request,lock=(key,fn,signal)=>navigator.locks.request(key,signal?{signal}:{},fn),now=()=>Date.now(),openAuth=()=>{},authWaitMs=60000,authWorkMs=90000}){
- let authRecordSeen=false; // Only prior evidence, not cached credentials or a new storage key.
+ let authRecordSeen=false,authProof=new Set(); // Positive field/account evidence only, no credential copies.
+ const authShape=r=>{
+  const keys=new Set();
+  if(!r||!recordOK(r))return keys;
+  for(const k of ['host','active','apiKey','geminiKey','vertexKey','vertexProject'])if(typeof r[k]==='string'&&r[k])keys.add(k);
+  if(r.pending){keys.add('pending');for(const k of ['state','nonce','verifier','cid','expires'])if(r.pending[k])keys.add('pending:'+k);}
+  for(const a of r.accounts){if(!a?.id)continue;const prefix='account:'+a.id;keys.add(prefix);for(const k of ['client_id','subject','id_token','access_token','refresh_token','expires'])if(a[k])keys.add(prefix+':'+k);if((Array.isArray(a.scopes)||typeof a.scopes==='string')&&a.scopes.includes(PLAN))keys.add(prefix+':plan');}
+  return keys;
+ };
+ const authReduced=r=>{const seen=authShape(r);return [...authProof].some(k=>!seen.has(k));};
  const phase=(cb,name,detail)=>{try{cb?.(name,detail)}catch{}};
  const locked=(fn,options)=>{if(!options)return lock(LOCK,fn);const {signal,onPhase}=options;return new Promise((resolve,reject)=>{
   const waiting=new AbortController();let done=false,acquired=false,timer;
@@ -5613,11 +5741,26 @@ function createDirectAI({get,set,listValues,request,lock=(key,fn,signal)=>naviga
   if(signal?.aborted){cancel();return;}signal?.addEventListener('abort',cancel,{once:true});phase(onPhase,'auth-wait');timer=setTimeout(expire,authWaitMs);
   // For transports without cancellable queue acquisition, the guarded callback is a no-op if it is granted later.
   Promise.resolve().then(()=>{if(done)return;return lock(LOCK,async()=>{if(done||signal?.aborted)return;acquired=true;clearTimeout(timer);timer=setTimeout(expire,authWorkMs);phase(onPhase,'auth-check');return fn(()=>!done&&!signal?.aborted)},waiting.signal)}).then(v=>finish(resolve,v),e=>finish(reject,signal?.aborted?fail('AI 요청을 취소했습니다.','abort'):e));
- })};const read=async()=>{let r=await get(SECRET,MISSING);if(typeof r==='string'&&r!==MISSING&&r!==''&&r!=='undefined'){try{r=JSON.parse(r)}catch{}}if(r==null||r===MISSING||r===''||r==='undefined'){
-   // All existing missing-value forms are valid for initial registration; only a previously observed record makes this ambiguous.
+ })};const readValue=async()=>{let r=await get(SECRET,MISSING);if(typeof r==='string'&&r!==MISSING&&r!==''&&r!=='undefined'){try{r=JSON.parse(r)}catch{}}return r;};
+ const read=async(forWrite=false)=>{
+  let r=await readValue();
+  if(forWrite===true&&authReduced(r)){r=await readValue();if(authReduced(r))throw fail('기존 AI 연결 정보를 불러오지 못했어요. 연결 정보는 변경하지 않았습니다. 다시 시도해 주세요.');}
+  if(r==null||r===MISSING||r===''||r==='undefined'){
    if(authRecordSeen)throw fail('기존 AI 연결 정보를 불러오지 못했어요. 연결 정보는 변경하지 않았습니다. 다시 시도해 주세요.');
    return {version:1,host:'urn:uuid:'+crypto.randomUUID(),active:'',accounts:[],apiKey:'',pending:null};
-  }if(!recordOK(r))throw fail('AI 인증 저장소의 형식을 확인해 주세요.');authRecordSeen=true;return r;};const save=async r=>{if(!authRecordSeen&&listValues&&(await listValues()).includes(SECRET))throw fail('기존 AI 연결 정보를 불러오지 못했어요. 연결 정보는 변경하지 않았습니다. 다시 시도해 주세요.');await set(SECRET,r);authRecordSeen=true;};
+  }
+  if(!recordOK(r))throw fail('AI 인증 저장소의 형식을 확인해 주세요.');
+  authRecordSeen=true;if(!authReduced(r))authProof=authShape(r);return r;
+ };
+ const save=async r=>{
+  if(!authRecordSeen&&listValues&&(await listValues()).includes(SECRET))throw fail('기존 AI 연결 정보를 불러오지 못했어요. 연결 정보는 변경하지 않았습니다. 다시 시도해 주세요.');
+  const next=authShape(r);try{await set(SECRET,r);}catch(e){
+   // Explicit authorized removals must not be resurrected/blocked after lost ACK.
+   // A failed addition is not positive evidence. Unrelated known fields survive.
+   authProof=new Set([...authProof].filter(k=>next.has(k)));throw e;
+  }
+  authRecordSeen=true;authProof=next;
+ };
  function net(url,{method='GET',bearer='',googleKey='',vertexKey='',form=null,json=null,stream=false,long=false,memoryBuild=false,signal,onPhase}={}){
   const u=new URL(url);if(u.username||u.password||u.hash||u.protocol!=='https:'||!['https://api.openai.com',AUTH,GOOGLE,VERTEX].includes(u.origin))throw fail('허용되지 않은 AI 요청 주소');
   if(bearer&&(!credential(bearer)||u.origin!=='https://api.openai.com'))throw fail('AI 인증 요청 형식 오류');
@@ -5646,7 +5789,7 @@ function createDirectAI({get,set,listValues,request,lock=(key,fn,signal)=>naviga
  }
  function tokenFields(t,prior={}){if(!credential(t.access_token)||!Number.isFinite(Number(t.expires_in))||Number(t.expires_in)<=0||String(t.token_type||'Bearer').toLowerCase()!=='bearer')throw fail('유효한 인증 응답을 받지 못했습니다. 기존 연결은 유지됩니다.');if(t.refresh_token!==undefined&&!credential(t.refresh_token))throw fail('토큰 갱신 응답 형식 오류');return{access_token:t.access_token,refresh_token:t.refresh_token??prior.refresh_token??'',expires:now()+Number(t.expires_in)*1000,scopes:t.scope===undefined?(prior.scopes||[]):scopes(t.scope),reauth:false};}
  async function begin(account='',prepareOnly=false){
-  const authorizationUrl=await locked(async()=>{const r=await read(),prior=account?r.accounts.find(a=>a.id===account):null;if(account&&!prior)throw fail('계정이 없습니다.');const verifier=random(64),state=random(),nonce=random(),cid=prior?.client_id||'dynamic_agent_client';
+  const authorizationUrl=await locked(async()=>{const r=await read(true),prior=account?r.accounts.find(a=>a.id===account):null;if(account&&!prior)throw fail('계정이 없습니다.');const verifier=random(64),state=random(),nonce=random(),cid=prior?.client_id||'dynamic_agent_client';
    const params=new URLSearchParams({client_id:cid,ext_agent_host_id:r.host,response_type:'code',redirect_uri:CALLBACK,scope:SCOPE,resource:API,state,nonce,code_challenge_method:'S256',code_challenge:b64(await crypto.subtle.digest('SHA-256',enc.encode(verifier)))});if(!prior)params.set('agent_name_hint','RP TALK');else{/* Do not include an existing ID token in an authorization link rendered by the UI. */if(prior.email)params.set('login_hint',prior.email);if(!prior.scopes?.includes(PLAN))params.set('prompt','consent')}
    r.pending={state,nonce,verifier,cid,account,expires:now()+600000};await save(r);return AUTH+'/api/accounts/authorize?'+params;
   });
@@ -5654,21 +5797,27 @@ function createDirectAI({get,set,listValues,request,lock=(key,fn,signal)=>naviga
   if(!prepareOnly){try{Promise.resolve(openAuth(authorizationUrl)).catch(()=>{})}catch{}}
   return{authorizationUrl};
  }
- async function complete(value){return locked(async()=>{const r=await read(),p=r.pending;if(!p||p.expires<=now())throw fail('로그인 요청이 만료되었습니다. 로그인을 다시 눌러 주세요.');let u;try{u=new URL(String(value||'').trim())}catch{throw fail('승인 후 이동한 전체 주소를 붙여넣어 주세요.');}if(u.origin+u.pathname!==CALLBACK||u.username||u.password||u.hash)throw fail('RP TALK의 로그인 완료 주소가 아닙니다.');for(const k of ['code','state','client_id','error'])if(u.searchParams.getAll(k).length>1)throw fail('로그인 응답에 중복 항목이 있습니다.');if(u.searchParams.get('state')!==p.state)throw fail('현재 로그인 요청과 완료 주소가 일치하지 않습니다.');if(u.searchParams.has('error')){r.pending=null;await save(r);throw fail('로그인 승인이 취소되었거나 거절되었습니다.');}const cid=u.searchParams.get('client_id')||p.cid,code=u.searchParams.get('code');if(!code||!credential(code)||!/^oaiapp_[A-Za-z0-9_-]+$/.test(cid)||p.cid!=='dynamic_agent_client'&&p.cid!==cid)throw fail('발급된 로그인 코드 또는 앱 ID 확인 실패.');
+ async function complete(value){return locked(async()=>{const r=await read(true),p=r.pending;if(!p||p.expires<=now())throw fail('로그인 요청이 만료되었습니다. 로그인을 다시 눌러 주세요.');let u;try{u=new URL(String(value||'').trim())}catch{throw fail('승인 후 이동한 전체 주소를 붙여넣어 주세요.');}if(u.origin+u.pathname!==CALLBACK||u.username||u.password||u.hash)throw fail('RP TALK의 로그인 완료 주소가 아닙니다.');for(const k of ['code','state','client_id','error'])if(u.searchParams.getAll(k).length>1)throw fail('로그인 응답에 중복 항목이 있습니다.');if(u.searchParams.get('state')!==p.state)throw fail('현재 로그인 요청과 완료 주소가 일치하지 않습니다.');if(u.searchParams.has('error')){r.pending=null;await save(r);throw fail('로그인 승인이 취소되었거나 거절되었습니다.');}const cid=u.searchParams.get('client_id')||p.cid,code=u.searchParams.get('code');if(!code||!credential(code)||!/^oaiapp_[A-Za-z0-9_-]+$/.test(cid)||p.cid!=='dynamic_agent_client'&&p.cid!==cid)throw fail('발급된 로그인 코드 또는 앱 ID 확인 실패.');
   // Keep the issued identity and authorization attempt scoped to this script only.
   const t=await net(AUTH+'/api/accounts/oauth/token',{method:'POST',form:{grant_type:'authorization_code',client_id:cid,code,code_verifier:p.verifier,redirect_uri:CALLBACK,resource:API}});const claims=await verifyId(t.id_token,cid,p.nonce),prior=p.account?r.accounts.find(a=>a.id===p.account):null;if(p.account&&(!prior||prior.subject!==claims.sub))throw fail('선택한 계정과 다른 계정입니다. 기존 연결을 보존했습니다.');const fields=tokenFields(t);const id=prior?.id||crypto.randomUUID();const item={id,client_id:cid,subject:claims.sub,email:typeof claims.email==='string'?claims.email:'',id_token:t.id_token,...fields};r.accounts=r.accounts.filter(a=>a.id!==id);r.accounts.push(item);r.active=id;r.pending=null;await save(r);return{enabled:fields.scopes.includes(PLAN)};
  });}
- async function getToken(provider,{account='',rejectedToken='',signal,onPhase}={}){return locked(async(live)=>{const r=await read();if(!live())throw fail('AI 요청을 취소했습니다.','abort');if(provider==='api'){if(!credential(r.apiKey))throw fail('AI 연결에서 OpenAI API 키를 등록해 주세요.');return{token:r.apiKey,account:''};}if(provider!=='subscription')throw fail('지원하지 않는 AI 연결 방식');const a=r.accounts.find(a=>a.id===(account||r.active));if(!a||a.reauth||!a.scopes?.includes(PLAN)||!credential(a.access_token))throw fail('ChatGPT 구독 계정을 연결하고 이용 권한을 승인해 주세요.');if(a.expires>now()+90000&&(!rejectedToken||a.access_token!==rejectedToken))return{token:a.access_token,account:a.id};if(!credential(a.refresh_token))throw fail('구독 인증이 만료되었습니다. 계정을 다시 연결해 주세요.');let t;phase(onPhase,'auth-refresh');try{t=await net(AUTH+'/api/accounts/oauth/token',{method:'POST',form:{grant_type:'refresh_token',client_id:a.client_id,refresh_token:a.refresh_token,resource:API}})}catch(e){if(isAuthError(e)){a.reauth=true;await save(r);throw fail('구독 인증이 만료되었거나 회수되었습니다. 이 계정을 다시 연결해 주세요.','reauth_required',401)}throw e;}
+ async function getToken(provider,{account='',rejectedToken='',signal,onPhase}={}){return locked(async(live)=>{let r=await read();if(!live())throw fail('AI 요청을 취소했습니다.','abort');if(provider==='api'){if(!credential(r.apiKey))throw fail('AI 연결에서 OpenAI API 키를 등록해 주세요.');return{token:r.apiKey,account:''};}if(provider!=='subscription')throw fail('지원하지 않는 AI 연결 방식');let a=r.accounts.find(a=>a.id===(account||r.active));if(!a||a.reauth||!a.scopes?.includes(PLAN)||!credential(a.access_token))throw fail('ChatGPT 구독 계정을 연결하고 이용 권한을 승인해 주세요.');if(a.expires>now()+90000&&(!rejectedToken||a.access_token!==rejectedToken))return{token:a.access_token,account:a.id};if(authReduced(r)){
+   r=await read(true);if(!live())throw fail('AI 요청을 취소했습니다.','abort');
+   a=r.accounts.find(a=>a.id===(account||r.active));
+   if(!a||a.reauth||!a.scopes?.includes(PLAN)||!credential(a.access_token))throw fail('ChatGPT 구독 계정을 연결하고 이용 권한을 승인해 주세요.');
+   if(a.expires>now()+90000&&(!rejectedToken||a.access_token!==rejectedToken))return{token:a.access_token,account:a.id};
+  }
+  if(!credential(a.refresh_token))throw fail('구독 인증이 만료되었습니다. 계정을 다시 연결해 주세요.');let t;phase(onPhase,'auth-refresh');try{t=await net(AUTH+'/api/accounts/oauth/token',{method:'POST',form:{grant_type:'refresh_token',client_id:a.client_id,refresh_token:a.refresh_token,resource:API}})}catch(e){if(isAuthError(e)){a.reauth=true;await save(r);throw fail('구독 인증이 만료되었거나 회수되었습니다. 이 계정을 다시 연결해 주세요.','reauth_required',401)}throw e;}
   const fields=tokenFields(t,a);Object.assign(a,fields);await save(r);if(!a.scopes.includes(PLAN))throw fail('구독 이용 권한이 없습니다. 다시 승인해 주세요.');return{token:a.access_token,account:a.id};},{signal,onPhase});}
  async function authorized(provider,url,opts={}){const auth=await getToken(provider,{signal:opts.signal,onPhase:opts.onPhase});try{return await net(url,{...opts,bearer:auth.token})}catch(e){if(opts.signal?.aborted||provider!=='subscription'||e.status!==401)throw e;const renewed=await getToken(provider,{account:auth.account,rejectedToken:auth.token,signal:opts.signal,onPhase:opts.onPhase});return net(url,{...opts,bearer:renewed.token})}}
  async function status(){return locked(async()=>{const r=await read();return {api:credential(r.apiKey),gemini:credential(r.geminiKey),...(credential(r.vertexKey)?{vertex:true,vertexProject:r.vertexProject||''}:{}),accounts:r.accounts.map(a=>({id:a.id,email:a.email,active:r.active===a.id,enabled:!a.reauth&&a.scopes?.includes(PLAN)&&credential(a.access_token)})),pending:!!(r.pending&&r.pending.expires>now())}},{})}
- async function logout(id){return locked(async()=>{const r=await read(),a=r.accounts.find(a=>a.id===id);if(!a)throw fail('계정이 없습니다.');let revoked=false;try{if(a.refresh_token){const d=await discovery();await net(authEndpoint(d.revocation_endpoint),{method:'POST',form:{token:a.refresh_token,token_type_hint:'refresh_token',client_id:a.client_id}});revoked=true}}catch{};r.accounts=r.accounts.filter(x=>x.id!==id);if(r.active===id)r.active='';if(r.pending?.account===id)r.pending=null;await save(r);return{revoked}})}
+ async function logout(id){return locked(async()=>{const r=await read(true),a=r.accounts.find(a=>a.id===id);if(!a)throw fail('계정이 없습니다.');let revoked=false;try{if(a.refresh_token){const d=await discovery();await net(authEndpoint(d.revocation_endpoint),{method:'POST',form:{token:a.refresh_token,token_type_hint:'refresh_token',client_id:a.client_id}});revoked=true}}catch{};r.accounts=r.accounts.filter(x=>x.id!==id);if(r.active===id)r.active='';if(r.pending?.account===id)r.pending=null;await save(r);return{revoked}})}
  async function googleKey(options={}){const r=await locked(read,options);if(!credential(r.geminiKey))throw fail('AI 연결에서 Gemini API 키를 등록해 주세요.');return r.geminiKey}
  async function vertexCredential(options={}){const r=await locked(read,options);if(!credential(r.vertexKey))throw fail('AI 연결에서 Vertex AI API 키를 등록해 주세요.');const project=r.vertexProject||'';if(!vertexProjectOK(project))throw fail('Vertex AI 프로젝트 ID 또는 번호를 확인해 주세요.');return {key:r.vertexKey,project};}
  async function googleModels(){const key=await googleKey(),models=[],seen=new Set();let cursor='';for(let i=0;i<100;i++){const u=new URL(GEMINI+'/models');if(cursor)u.searchParams.set('pageToken',cursor);const d=await net(u.href,{googleKey:key});if(!Array.isArray(d.models))throw fail('Gemini 모델 목록 응답 형식 오류');for(const m of d.models){const id=String(m.name||'').replace(/^models\//,'');if(textModel('gemini',id)&&m.supportedGenerationMethods?.includes('generateContent')&&!models.some(x=>x.id===id))models.push({id,name:m.displayName||id,contextTokens:Number(m.inputTokenLimit)||0})}if(!d.nextPageToken)return{models};cursor=d.nextPageToken;if(seen.has(cursor))throw fail('Gemini 모델 목록 페이지가 반복됩니다.');seen.add(cursor)}throw fail('Gemini 모델 목록 페이지 한도 초과')}
- return async(path,body={},signal,onPhase,{memoryBuild=false}={})=>{switch(path){case '/status':return status();case '/login':return begin(body.account||'',body.prepareOnly===true);case '/login-finish':return complete(body.url);case '/select':return locked(async()=>{const r=await read();if(!r.accounts.some(a=>a.id===body.account))throw fail('계정이 없습니다.');r.active=body.account;await save(r);return{ok:true}});case '/logout':return logout(body.account);
- case '/api-enable':return locked(async()=>{const r=await read(),key=String(body.key||'').trim();if(body.provider==='vertex'){const project=String(body.project??r.vertexProject??'').trim();if(!vertexProjectOK(project))throw fail('Vertex AI 프로젝트 ID 또는 번호를 확인해 주세요.');if(key){if(key.length<16||key.length>4096||!/^(?:AQ\.[A-Za-z0-9_-]+|[A-Za-z0-9_-]+)$/.test(key))throw fail('유효한 Vertex AI API 키를 입력해 주세요.');r.vertexKey=key;}else if(!credential(r.vertexKey))throw fail('Vertex AI API 키를 입력해 주세요.');r.vertexProject=project;}else if(body.provider==='gemini'){if(key.length<16||key.length>4096||!/^(?:AQ\.[A-Za-z0-9_-]+|[A-Za-z0-9_-]+)$/.test(key))throw fail('유효한 Gemini API 키를 입력해 주세요.');r.geminiKey=key}else{if(!/^sk-[A-Za-z0-9_-]{8,}$/.test(key)||key.length>4096)throw fail('유효한 OpenAI API 키를 입력해 주세요.');r.apiKey=key}await save(r);return{ok:true}});
- case '/api-disable':return locked(async()=>{const r=await read();if(body.provider==='vertex'){delete r.vertexKey;delete r.vertexProject;}else if(body.provider==='gemini')r.geminiKey='';else r.apiKey='';await save(r);return{ok:true}});
+ return async(path,body={},signal,onPhase,{memoryBuild=false}={})=>{switch(path){case '/status':return status();case '/login':return begin(body.account||'',body.prepareOnly===true);case '/login-finish':return complete(body.url);case '/select':return locked(async()=>{const r=await read(true);if(!r.accounts.some(a=>a.id===body.account))throw fail('계정이 없습니다.');r.active=body.account;await save(r);return{ok:true}});case '/logout':return logout(body.account);
+ case '/api-enable':return locked(async()=>{const r=await read(true),key=String(body.key||'').trim();if(body.provider==='vertex'){const project=String(body.project??r.vertexProject??'').trim();if(!vertexProjectOK(project))throw fail('Vertex AI 프로젝트 ID 또는 번호를 확인해 주세요.');if(key){if(key.length<16||key.length>4096||!/^(?:AQ\.[A-Za-z0-9_-]+|[A-Za-z0-9_-]+)$/.test(key))throw fail('유효한 Vertex AI API 키를 입력해 주세요.');r.vertexKey=key;}else if(!credential(r.vertexKey))throw fail('Vertex AI API 키를 입력해 주세요.');r.vertexProject=project;}else if(body.provider==='gemini'){if(key.length<16||key.length>4096||!/^(?:AQ\.[A-Za-z0-9_-]+|[A-Za-z0-9_-]+)$/.test(key))throw fail('유효한 Gemini API 키를 입력해 주세요.');r.geminiKey=key}else{if(!/^sk-[A-Za-z0-9_-]{8,}$/.test(key)||key.length>4096)throw fail('유효한 OpenAI API 키를 입력해 주세요.');r.apiKey=key}await save(r);return{ok:true}});
+ case '/api-disable':return locked(async()=>{const r=await read(true);if(body.provider==='vertex'){delete r.vertexKey;delete r.vertexProject;}else if(body.provider==='gemini')r.geminiKey='';else r.apiKey='';await save(r);return{ok:true}});
  case '/models':{if(body.provider==='vertex'){await vertexCredential({signal,onPhase});return {models:vertexModels.map(id=>({id,name:id}))};}if(body.provider==='gemini')return googleModels();const d=await authorized(body.provider,API+'/models');let rows;if(body.provider==='subscription'){if(!Array.isArray(d.models))throw fail('구독 모델 목록 응답 형식 오류');rows=d.models.filter(x=>x.visibility==='list'&&typeof x.slug==='string'&&x.slug).map(x=>({id:x.slug,name:x.display_name||x.slug,contextTokens:Number(x.context_window)||0}))}else{if(!Array.isArray(d.data))throw fail('API 모델 목록 응답 형식 오류');rows=d.data.filter(x=>textModel('api',x.id)).map(x=>({id:x.id,name:x.id}))}return{models:rows}};
  case '/generate':{if(typeof body.model!=='string'||!body.model||typeof body.instructions!=='string'||typeof body.input!=='string')throw fail('AI 요청 형식 오류');const images=body.images||[];if(!Array.isArray(images)||images.length>4||images.some(x=>typeof x.id!=='string'||(typeof x.uri!=='string'||x.uri.length>300000||!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(x.uri))))throw fail('사진 첨부 형식 오류');if(enc.encode(body.input).length>4000000)throw fail('요청 크기 제한을 초과했습니다.');if(body.provider==='gemini'||body.provider==='vertex'){if(!textModel(body.provider,body.model)||!/^[A-Za-z0-9._-]+$/.test(body.model))throw fail('Gemini 텍스트 모델을 선택하세요.');const thinkingConfig=geminiThinking(body.model,body.effort),json={systemInstruction:{parts:[{text:body.instructions}]},contents:[{role:'user',parts:[{text:body.input},...images.flatMap(x=>{const match=x.uri.match(/^data:(image\/(?:jpeg|png|webp));base64,(.*)$/);return [{text:'첨부 사진 ID: '+x.id},{inlineData:{mimeType:match[1],data:match[2]}}]})]}],generationConfig:{candidateCount:1,...(thinkingConfig?{thinkingConfig}:{})}};if(body.provider==='vertex'){const {key,project}=await vertexCredential({signal,onPhase});const url=VERTEX+'/v1/'+(project?'projects/'+project+'/locations/global/':'')+'publishers/google/models/'+body.model+':generateContent';return geminiResult(await net(url,{method:'POST',vertexKey:key,json,long:true,memoryBuild,signal,onPhase}));}return geminiResult(await net(GEMINI+'/models/'+body.model+':generateContent',{method:'POST',googleKey:await googleKey({signal,onPhase}),json,long:true,memoryBuild,signal,onPhase}))}const json={model:body.model,instructions:body.instructions,input:[{role:'user',content:images.length?[{type:'input_text',text:body.input},...images.flatMap(x=>[{type:'input_text',text:'첨부 사진 ID: '+x.id},{type:'input_image',image_url:x.uri,detail:'low'}])]:body.input}],store:false,stream:true};if(efforts(body.provider,body.model).includes(body.effort))json.reasoning={effort:body.effort};return await authorized(body.provider,API+'/responses',{method:'POST',json,stream:true,memoryBuild,signal,onPhase})}default:throw fail('지원하지 않는 AI 작업');}};
 }
@@ -6316,7 +6465,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    return staleRead();
   }
   readBusy=true;visitReadOnly=visitOnly;readJobWorldId=target.id;readJobFull=full||!sourceView(target).platformCache?.length;readError='';readProgress='크랙 원문 불러오는 중…';updateReadUI();const readAt=performance.now();
-  const job=(async()=>{try{if(sourceObservation.current(target)?.retry)await commitObservedSource(target,true);const journal=await storage.get('injection-journal:'+target.id);const recovery=journal&&journal.worldId===target.id&&!target.injections.some(x=>x.id===journal.id);const observed=sourceView(target),observedBase=sourceObservation.basis(target);const readTarget=recovery?{...observed,injections:[...target.injections,journal]}:observed;const sourceHash=target.sourceHash,sourceRevision=target.sourceRevision||0,observedToken=generation?.token(target.id),parsed=await platform.sync(readTarget,{full:full||!readTarget.platformCache?.length,skipUnchanged:poll&&!recovery,includeLatest:!!generation&&autoWatchEligible(target),onProgress:({messages,pages})=>{readProgress=`원문 불러오는 중 · ${messages}개 메시지`;updateReadUI()}});if(obsoleteVisit())return false;if(!sameRoute())throw Error('조회 중 RP가 변경되었습니다.');if(!sameWorld())return staleRead();const observe=()=>{if(parsed.latest&&generation?.watchEpoch===watchEpoch)generation?.observe(target.id,parsed.latest,observedToken);};
+  const job=(async()=>{try{if(sourceObservation.current(target)?.retry)await commitObservedSource(target,true);const journal=await storage.get('injection-journal:'+target.id);const recovery=journal&&!storage.pendingReduced?.('injection-journal:'+target.id,journal)&&journal.worldId===target.id&&!target.injections.some(x=>x.id===journal.id);const observed=sourceView(target),observedBase=sourceObservation.basis(target);const readTarget=recovery?{...observed,injections:[...target.injections,journal]}:observed;const sourceHash=target.sourceHash,sourceRevision=target.sourceRevision||0,observedToken=generation?.token(target.id),parsed=await platform.sync(readTarget,{full:full||!readTarget.platformCache?.length,skipUnchanged:poll&&!recovery,includeLatest:!!generation&&autoWatchEligible(target),onProgress:({messages,pages})=>{readProgress=`원문 불러오는 중 · ${messages}개 메시지`;updateReadUI()}});if(obsoleteVisit())return false;if(!sameRoute())throw Error('조회 중 RP가 변경되었습니다.');if(!sameWorld())return staleRead();const observe=()=>{if(parsed.latest&&generation?.watchEpoch===watchEpoch)generation?.observe(target.id,parsed.latest,observedToken);};
  if(parsed.unchanged){if(persist)await commitObservedSource(target);observe();return;}
  if(!recovery&&V.unchangedSource(observed,parsed)){if(persist)await commitObservedSource(target);if(!sourceObservation.current(target)){target.platformCache=parsed.cache;target.syncStats=parsed.stats;}observe();return;}
  if(!persist&&!recovery&&!service.memoryActive(target.id)&&await sourceObservation.take(target,parsed,observedBase)){
@@ -6425,17 +6574,29 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const dirty=viewDirty.get(key)||{};dirty[field]=++viewEditVersion;viewDirty.set(key,dirty);
   if(field==='draft'){const prior=viewCache.get(key);viewDraftBases.set(key,{base:prior?[prior.draft,prior.draftSendId]:null});}
  }
- function viewRecord(geometry=false){const r=screen==='chat'&&room();if(!r)return null;const key=windowKey(),cached=viewCache.get(key),s=geometry?$('.thread'):null,record={...(cached||{anchorId:null,anchorOffset:0}),draft:r.draft,scroll:geometry?(s?.scrollTop??r.scroll):(scrollPositions.get(w.id+':chat:'+rid)??cached?.scroll??r.scroll),loaded:windowCount(key),sendMode:r.sendMode};if(geometry&&s){const top=s.getBoundingClientRect().top,row=[...s.querySelectorAll('[data-message-row]')].find(el=>el.getBoundingClientRect().bottom>top);record.anchorId=row?.dataset.messageRow||null;record.anchorOffset=row?row.getBoundingClientRect().top-top:0}
+ function viewPositionChanged(thread,key){
+  if(!thread||thread.dataset?.roomKey!==key)return;
+  const top=thread.scrollTop,prior=thread._rpmViewTop;thread._rpmViewTop=top;
+  if(prior!==undefined&&prior!==top){scrollPositions.set(w.id+':chat:'+rid,top);markView('geometry',key);}
+ }
+ function reducedView(prior,v){return !!prior&&(!v||['draft','sendMode','draftSendId'].some(k=>prior[k]!==undefined&&v[k]===undefined));}
+ async function readView(key,required=false){
+  const prior=viewCache.get(key);let v=await storage.get('view:'+key);
+  if(reducedView(prior,v)){v=await storage.get('view:'+key);if(reducedView(prior,v)){if(required)throw Error('기존 대화방 작성 상태를 불러오지 못했어요. 저장된 글은 유지됩니다. 다시 시도해 주세요.');return prior;}}
+  return v;
+ }
+ function viewRecord(geometry=false){const r=screen==='chat'&&room();if(!r)return null;const key=windowKey(),thread=$('.thread');viewPositionChanged(thread,key);const cached=viewCache.get(key),s=geometry?thread:null,record={...(cached||{anchorId:null,anchorOffset:0}),draft:r.draft,scroll:geometry?(s?.scrollTop??r.scroll):(scrollPositions.get(w.id+':chat:'+rid)??cached?.scroll??r.scroll),loaded:windowCount(key),sendMode:r.sendMode};if(geometry&&s){const top=s.getBoundingClientRect().top,row=[...s.querySelectorAll('[data-message-row]')].find(el=>el.getBoundingClientRect().bottom>top);record.anchorId=row?.dataset.messageRow||null;record.anchorOffset=row?row.getBoundingClientRect().top-top:0}
   return{key,record,dirty:{...viewDirty.get(key)},draftBase:viewDraftBases.get(key)?.base};
  }
  function persistView(entry){if(!entry)return Promise.resolve();const {key,record,dirty={},draftAction,draftBase}=entry,pending=viewWrites.get(key);
+  if(!draftAction&&!Object.keys(dirty).length)return pending||Promise.resolve();
   const patch=Object.fromEntries(['scroll','loaded','anchorId','anchorOffset'].filter(k=>record[k]!==undefined).map(k=>[k,record[k]]));
   if(dirty.sendMode)patch.sendMode=record.sendMode;
   if(dirty.draft&&!draftAction){patch.draft=record.draft;patch.draftSendId=undefined;}
   const signature=JSON.stringify([patch,dirty,draftAction,draftBase]);
   if(pending&&viewQueued.get(key)===signature)return pending;
   const next=(pending||Promise.resolve()).catch(()=>{}).then(()=>storage.lock('view:'+key,async()=>{
-   const fresh=await storage.get('view:'+key),currentDraft=fresh?[fresh.draft,fresh.draftSendId]:null;
+   const fresh=await readView(key,true),currentDraft=fresh?[fresh.draft,fresh.draftSendId]:null;
    if(!fresh&&draftAction?.kind==='clear')return;
    // An old debounced local edit is not authority to overwrite a more recent remote draft.
    // A subsequent explicit input can use the new persisted base; no collaborative editing DB.
@@ -6455,7 +6616,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  async function saveView(geometry=false){clearTimeout(draftTimer);return persistView(viewRecord(geometry));}
  function queueView(geometry=false){clearTimeout(draftTimer);const entry=viewRecord(false);draftTimer=setTimeout(()=>{const latest=geometry&&screen==='chat'&&room()&&windowKey()===entry?.key?viewRecord(true):entry;persistView(latest).catch(report)},1200)}
- function flushDraft(){if(screen==='chat'&&room()){room().draft=composeDraft(room());saveView(false).catch(report)}}
+ function flushDraft(){if(!deferredDeparture&&screen==='chat'&&room()){room().draft=composeDraft(room());saveView(false).catch(report)}}
  function showSheet(title,body,footer='',kind='',fullPage=false){selects.close();const key=kind||title,existing=overlay.firstElementChild,same=!overlay.hidden&&sheetKey===key;if(!same)importIntentEpoch++;let top=0,details=[],priorError='';
   if(existing&&!overlay.hidden){if(same){priorError=existing.querySelector('#sheet-error')?.textContent||'';top=existing.querySelector('.sheet-body')?.scrollTop||0;details=[...existing.querySelectorAll('details')].map(d=>d.open)}else sheetStack.push({node:existing,kind:sheetKind,key:sheetKey,top:existing.querySelector('.sheet-body')?.scrollTop||0,focus:root.activeElement});}
   if(overlay.hidden)focusReturn=root.activeElement||document.activeElement;sheetKind=kind;sheetKey=key;overlay.hidden=false;overlay.innerHTML=`<section class="sheet${fullPage?" full-page":""}" role="dialog" aria-modal="true" aria-label="${escape(title)}"><div class="sheet-head">${fullPage?ib('뒤로','close-sheet','back'):''}<h2>${escape(title)}</h2>${fullPage?'':ib('닫기','close-sheet','close')}</div><div class="sheet-body"><div id="sheet-error" class="error" role="alert"></div>${body}</div>${footer?`<div class="sheet-footer">${footer}</div>`:''}</section>`;main.inert=true;
@@ -6517,7 +6678,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function render({bottom=false,prepend=false,keepChat=false}={}){
   syncGenerationScope();
   cancelSentScroll();if(!w)return;host.dataset.medium=activeMedium();host.dataset.fontSize=w.settings.fontSize||'normal';const s=$('.view-scroll'),key=w.id+':'+screen+':'+rid,oldTop=s?.scrollTop??scrollPositions.get(key)??0,oldHeight=s?.scrollHeight||0;
-  const current=screen==='chat'&&room(),limit=current&&windowCount();
+  const current=screen==='chat'&&room(),limit=current&&windowCount();if(current)viewPositionChanged(s,windowKey());
   const draftMarkup=current&&keepChat&&s?.dataset.roomKey===windowKey()?renderChat(current):null;
   if(draftMarkup!==null&&draftMarkup===chatMarkup){
    updateReplyControls();paintMemoryProgress();paintGenerationNotice();return;
@@ -6538,7 +6699,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   selects.refresh(main,letterLength?[letterLength]:[]);
   if(screen!=='chat')main.querySelector('header')?.insertAdjacentHTML('afterend','<div id="memory-global-status" class="memory-global-status" hidden></div>');
   paintMemoryProgress();paintGenerationNotice();
-  const next=$('.view-scroll');if(next){next.scrollTop=bottom?next.scrollHeight:prepend?oldTop+next.scrollHeight-oldHeight:oldTop;next.addEventListener('scroll',()=>{if(!next.isConnected)return;scrollPositions.set(key,next.scrollTop);if(screen==='chat'){const focused=root.activeElement?.id==='compose';queueView(!focused);if(!focused&&next.scrollTop<45&&room()?.messages.length>windowCount())loadEarlier()}},{passive:true})}
+  const next=$('.view-scroll');if(next){next.scrollTop=bottom?next.scrollHeight:prepend?oldTop+next.scrollHeight-oldHeight:oldTop;next.addEventListener('scroll',()=>{if(!next.isConnected)return;scrollPositions.set(key,next.scrollTop);if(screen==='chat'){viewPositionChanged(next,windowKey());const focused=root.activeElement?.id==='compose';if(Object.keys(viewDirty.get(windowKey())||{}).length)queueView(!focused);if(!focused&&next.scrollTop<45&&room()?.messages.length>windowCount())loadEarlier()}},{passive:true})}
   const nextInput=$('#compose');
   composingInput=null;
   nextInput?.addEventListener('compositionstart',()=>{composingInput=nextInput;});
@@ -6552,7 +6713,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    if(!e.repeat&&!$('[data-act=send]')?.disabled)dispatch('send').catch(report);
   });
   if($('#compose')){if(currentFocus&&cursor&&!bottom){$('#compose').focus({preventScroll:true});$('#compose').setSelectionRange(...cursor)}}
-  if(next)restoreThreadAnchor(next,anchor);
+  if(next){restoreThreadAnchor(next,anchor);next._rpmViewTop=next.scrollTop;}
  }
  function loadEarlier(){if(screen!=='chat'||!room()||room().messages.length<=windowCount())return;messageWindows.set(windowKey(),windowCount()+100);render({prepend:true})}
  function connectionSummary(){const provider={subscription:'GPT 구독',api:'OpenAI API',gemini:'Gemini API',vertex:'Vertex AI'}[w.settings.provider]||'AI 연결',levels=C.efforts(w.settings.provider,w.settings.model),value=w.settings.replyEffort||'medium',effort=levels.includes(value)?({minimal:'최소',low:'낮음',medium:'중간',high:'높음',xhigh:'매우 높음'}[value]):'모델 기본값';return `<button class="ai-connection-summary" data-act="connection" type="button" title="AI 연결 설정">${svg('link')}<span>${escape(provider+' · '+(w.settings.model||'모델 선택 전')+(w.settings.model?' · '+effort:''))}</span><span aria-hidden="true">›</span></button>`;}
@@ -7013,7 +7174,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    if(!valid())throw Error('RP 또는 작업 상태가 변경됐어요. 다시 저장해 주세요.');
    if(d.scope==='common'){
     if(forceChanged||Object.keys(changes).length)await storage.lock(V.GUIDE_SETTINGS_KEY,async()=>{
-     const saved=await storage.get(V.GUIDE_SETTINGS_KEY);
+     const saved=await (storage.getSettingsForWrite?.(V.GUIDE_SETTINGS_KEY)||storage.get(V.GUIDE_SETTINGS_KEY));
      if(!valid())throw Error('RP 또는 작업 상태가 변경됐어요. 다시 저장해 주세요.');
      const current=V.commonGuides(saved,d.group);
      await storage.set(V.GUIDE_SETTINGS_KEY,{...saved,[d.group]:{force:forceChanged?d.force:current.force,values:{...current.values,...changes}}});
@@ -7798,7 +7959,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
 
    case'remove-person':peopleSelection.delete(arg);drawPicker($('#actor-search').value);break;
    case'create-room':{const controlled=$('#include-pc').checked?'':$('#controlled-npc')?.value||'',refs=chosenReferences(),source=$('#continuation-source')?.value||'';const r=V.makeRoom(w,{medium:'modern',members:[...peopleSelection].filter(id=>id!==controlled),includePC:$('#include-pc').checked,controlledId:controlled,referenceIds:refs,continuationSourceId:refs.includes(source)?source:'',name:$('#room-name').value.trim(),instruction:$('#room-instruction')?.value||'',pov:$('#observe-pov')?.value||''});r.manualMemory=$('#room-memory').value;if(r.continuationSourceId){const prior=w.rooms.find(x=>x.id===r.continuationSourceId);if(prior)r.rpDate=V.messageDate(w,prior);}if(!await commitRoomChange(next=>next.rooms.unshift(r)))break;tab='modern';rid=r.id;screen='chat';closeSheet(true);render({bottom:true});if(r.mode==='observe')await reply(r);break}
-   case'room':{roomSelection=null;capture();rid=arg;const r=room();if(!r)throw Error('대화방이 없습니다.');const view=await storage.get(`view:${w.id}:${rid}`);if(view){const sentDraft=view.draftSendId&&r.messages.some(m=>m.id===view.draftSendId);const currentView=sentDraft?{...view,draft:'',draftSendId:undefined}:view;viewCache.set(windowKey(),currentView);if(sentDraft)void persistView({key:windowKey(),record:currentView,draftAction:{kind:'clear',id:view.draftSendId,text:view.draft}}).catch(report);Object.assign(r,{draft:viewDirty.get(windowKey())?.draft?r.draft:currentView.draft??r.draft,scroll:view.scroll??r.scroll,sendMode:view.sendMode??r.sendMode});messageWindows.set(windowKey(),Math.max(100,view.loaded||100));if(view.anchorId){const i=r.messages.findIndex(m=>m.id===view.anchorId);if(i>=0)messageWindows.set(windowKey(),Math.max(windowCount(),r.messages.length-i+10))}}tab=V.medium(r.medium);screen='chat';selection=null;replyNotice=false;closeSheet(true);render({bottom:r.scroll===null});const thread=$('.thread');if(r.scroll!==null&&thread){thread.scrollTop=r.scroll;const anchor=view?.anchorId&&[...thread.querySelectorAll('[data-message-row]')].find(e=>e.dataset.messageRow===view.anchorId);if(anchor)thread.scrollTop+=anchor.getBoundingClientRect().top-thread.getBoundingClientRect().top-(view.anchorOffset||0)}break}
+   case'room':{roomSelection=null;capture();rid=arg;const r=room();if(!r)throw Error('대화방이 없습니다.');const view=await readView(windowKey());if(view){const sentDraft=view.draftSendId&&r.messages.some(m=>m.id===view.draftSendId);const currentView=sentDraft?{...view,draft:'',draftSendId:undefined}:view;viewCache.set(windowKey(),currentView);if(sentDraft)void persistView({key:windowKey(),record:currentView,draftAction:{kind:'clear',id:view.draftSendId,text:view.draft}}).catch(report);Object.assign(r,{draft:viewDirty.get(windowKey())?.draft?r.draft:currentView.draft??r.draft,scroll:view.scroll??r.scroll,sendMode:view.sendMode??r.sendMode});messageWindows.set(windowKey(),Math.max(100,view.loaded||100));if(view.anchorId){const i=r.messages.findIndex(m=>m.id===view.anchorId);if(i>=0)messageWindows.set(windowKey(),Math.max(windowCount(),r.messages.length-i+10))}}tab=V.medium(r.medium);screen='chat';selection=null;replyNotice=false;closeSheet(true);render({bottom:r.scroll===null});const thread=$('.thread');if(r.scroll!==null&&thread){thread.scrollTop=r.scroll;const anchor=view?.anchorId&&[...thread.querySelectorAll('[data-message-row]')].find(e=>e.dataset.messageRow===view.anchorId);if(anchor)thread.scrollTop+=anchor.getBoundingClientRect().top-thread.getBoundingClientRect().top-(view.anchorOffset||0)}if(thread)thread._rpmViewTop=thread.scrollTop;break}
    case'roomopts':roomOptions();break;case'room-menu-archive':roomMenu(rid);break;
    case'save-room':{const current=room(),edited={...current,name:$('#edit-room-name').value.trim(),instruction:$('#edit-room-guide').value,manualMemory:$('#edit-room-memory').value,referenceIds:chosenReferences(),rpDate:C.messageStampInput($('#room-date').value)};if(!edited.referenceIds.includes(edited.continuationSourceId))delete edited.continuationSourceId;if(!await commitRoomChange(next=>{next.rooms=next.rooms.map(r=>r.id===edited.id?edited:r);}))break;closeSheet();render();break}
    case'trash':trashSheet();break;
@@ -7809,7 +7970,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'confirm-purge-room':if(!await commitRoomChange(next=>{
     if(next.messagePhotos)next.messagePhotos={...next.messagePhotos};
     V.purgeRoom(next,arg);
-   }))break;await storage.set(`view:${w.id}:${arg}`,null);closeSheet();trashSheet();render();toast('휴지통에서 삭제했습니다.');break;
+   }))break;await storage.set(`view:${w.id}:${arg}`,null);viewCache.delete(w.id+':'+arg);closeSheet();trashSheet();render();toast('휴지통에서 삭제했습니다.');break;
    case'send':{if(w.memory.source.through===null)throw Error('기억을 먼저 준비해 주세요.');const r=room();if(replyFailureBlocksSend(r))throw Error('이전 답장을 재시도하거나 먼저 메시지를 수정하세요.');const text=$('#compose').value,photo=isModern()?photoDraft():null;if(!text.trim()&&!photo)break;if(r.mode!=='participate'||!V.controlledActor(w,r))throw Error('직접 참여 인물의 발신 권한이 없습니다.');r.draft=text;if(!isModern()){await sendLetter(r,text,V.letterLength($('#letter-compose-length')?.value||r.letterLength));break;}if(isModern()&&r.sendMode==='multi'){await queueSend(r,text,photo);}else await reply(r,false,text,photo||null);break}
    case'next':await reply(room());break;
    case'reroll-version':{const r=room(),old=V.clone(r);if(E.chooseReroll(r,Number(arg))){try{await storage.save(w)}catch(e){Object.assign(r,old);throw e}render({bottom:true});}break;}
@@ -7851,7 +8012,9 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    case'confirm-injection':{
     const target=w,plan=injectPlan,r=room();
     if(!plan||plan.worldId!==target.id||plan.roomId!==r?.id)throw Error('주입 계획이 없습니다.');
-    await storage.set('injection-journal:'+target.id,plan);
+    const journalKey='injection-journal:'+target.id;
+    if(storage.pendingProof?.has(journalKey)){const prior=await storage.getCritical(journalKey);if(prior?.block&&prior.worldId===target.id&&prior.targetId===plan.targetId&&!target.injections.some(x=>x.id===prior.id)&&plan.original.includes(prior.block))throw Error('이전 주입 기록이 아직 반영되지 않았어요. 원문을 다시 불러온 뒤 주입해 주세요.');}
+    await storage.set(journalKey,plan);
     const record=await storage.lock('inject:'+target.id,()=>injection.commit(plan,true));
     if(record.replaceId){const prev=target.injections.find(x=>x.id===record.replaceId);if(prev)prev.state='replaced'}
     target.injections.push(record);E.confirmReroll(r);await storage.save(target);await storage.set('injection-journal:'+target.id,null);
