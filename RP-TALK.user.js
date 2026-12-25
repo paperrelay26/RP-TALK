@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.4
+// @version      0.3.0.5
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.4";
+const RPMBuildVersion="0.3.0.5";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -235,7 +235,7 @@ function createEarlyLauncher(){
   (doc.body||doc.documentElement)?.append(panel);
   notice=panel;
  }
- function failureText(){return '메신저를 열지 못했습니다. ('+(state.error||'초기화')+')';}
+ function failureText(){const reason=state.error||'초기화';return '메신저를 열지 못했습니다. ('+reason+')'+(/(?:RP 저장 기록 읽기|대화방 불러오기)$/.test(reason)?' 페이지를 새로고침해 주세요. 같은 문제가 계속되면 다른 RP로 이동한 뒤 새로고침해 주세요.':'');}
 
  async function open(){
   if(opening||state.app?.isOpen())return;
@@ -2777,7 +2777,9 @@ class Storage{
   let {world,journal,held}=await this.readWorldLocked(w.id);
   const recovering=this.unconfirmedUnbuilt.has(w);
   const adopt=next=>{Object.assign(w,next);for(const k of ['pendingReroll','pendingSource','syncStats'])if(!Object.hasOwn(next,k))delete w[k];};
-  if(compact&&world&&(world.rev!==w.rev||world.sourceHash!==w.sourceHash)){if(recovering)adopt(world);else Object.assign(w,world);}
+  // A read that lost a previously observed send journal must not replace a newer screen and then initialize an empty journal.
+  // The existing revision-conflict / startup retry path handles an older result.
+  if(compact&&world&&world.rev>=w.rev&&(world.rev!==w.rev||world.sourceHash!==w.sourceHash)){if(recovering)adopt(world);else Object.assign(w,world);}
   if(!world||world.rev!==w.rev||world.sourceHash!==w.sourceHash){
    throw Object.assign(Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.'),{code:'send_journal_world_changed'});
   }
@@ -2879,13 +2881,16 @@ class Storage{
  async flushSend(w){const j=await this.rawGet(this.journalKey(w.id));if(j?.entries?.length&&j.rev===w.rev)await this.save(w);return w;}
  async lock(name,fn,signal){if(!navigator.locks)throw Error('동시 저장 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return signal?navigator.locks.request('rpm2:'+name,{signal},fn):navigator.locks.request('rpm2:'+name,fn)}
  async tryLock(name,fn){if(!navigator.locks)throw Error('동시 작업 보호(Web Locks)를 사용할 수 없는 브라우저입니다.');return navigator.locks.request('rpm2:'+name,{ifAvailable:true},lock=>lock?fn():null)}
- async worlds(){return await this.get('worlds')||[]}
+ async worlds(){const ids=await this.get('worlds')||[];if(Array.isArray(ids)&&ids.length)this.worldIndexSeen=true;return ids}
  async visibleWorlds(){const out=[];for(const item of await this.worlds()){if(item.name==='파일 시험 RP'&&!item.id.startsWith('crack:')&&emptyTestWorld(await this.get('world:'+item.id)))continue;out.push(item)}return out}
  async renameWorld(w,title){if(typeof title!=='string'||!title.trim()||title===w.name)return false;await this.lock('worlds',async()=>{const ids=await this.worlds();const found=ids.find(x=>x.id===w.id);if(found&&found.name!==title)await this.set('worlds',ids.map(x=>x.id===w.id?{...x,name:title}:x))});w.name=title;return true}
 
  async preferences(seed){return this.lock(PREFERENCES,async()=>{const existing=await this.get(PREFERENCES);if(existing)return preferencesOf(existing);const prefs=preferencesOf(seed?.settings);await this.set(PREFERENCES,prefs);return prefs})}
  async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{const current=await this.get(PREFERENCES)||preferencesOf(settings),picked=preferencesOf(settings);for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];await this.set(PREFERENCES,current);return preferencesOf(current)})}
- async add(w){return this.lock('worlds',async()=>{const ids=await this.worlds();if(ids.some(x=>x.id===w.id))throw Error('같은 RP ID가 있습니다.');await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);return w})}
+ async add(w){return this.lock('worlds',async()=>{const ids=await this.worlds();
+  // An empty first installation is normal. Only protect against losing a nonempty list already seen in this storage session.
+  if(!ids.length&&this.worldIndexSeen)throw Error('기존 RP 목록을 불러오지 못했어요. 새 RP는 저장하지 않았습니다. 다시 시도해 주세요.');
+  if(ids.some(x=>x.id===w.id))throw Error('같은 RP ID가 있습니다.');await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);this.worldIndexSeen=true;return w})}
  async saveVerified(w,rev,sourceHash,stopped=()=>false){return this.save(w,{rev,sourceHash,stopped});}
  async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorldLocked(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(old&&old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
  async updateWorld(id,change,stopped,committed){
@@ -5554,6 +5559,7 @@ function efforts(provider,id){if(!id)return[];const m=String(id).toLowerCase();i
 function geminiThinking(model,effort){if(!efforts('gemini',model).includes(effort))return undefined;if(/^gemini-2\.5-/.test(model)){return{thinkingBudget:{low:1024,medium:4096,high:8192}[effort]}}return{thinkingLevel:effort.toUpperCase()}}
 function geminiResult(d){const c=d?.candidates?.[0];if(c?.finishReason!=='STOP')throw responseFailure('Gemini 응답이 완료되지 않았습니다. 기존 대화는 유지됩니다.','gemini.finish',c?.finishReason||d?.promptFeedback?.blockReason,c?.finishReason||d?.promptFeedback?.blockReason);const text=(c.content?.parts||[]).filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join('');if(!text.trim())throw responseFailure('완료된 Gemini 텍스트 응답을 받지 못했습니다.','gemini.empty_output');const u=d.usageMetadata;let usage=null;const count=n=>Number.isSafeInteger(n)&&n>=0;if(count(u?.promptTokenCount)&&count(u?.candidatesTokenCount)){const thought=count(u.thoughtsTokenCount)?u.thoughtsTokenCount:0;usage={input_tokens:u.promptTokenCount,output_tokens:u.candidatesTokenCount+thought,input_tokens_details:{cached_tokens:count(u.cachedContentTokenCount)?u.cachedContentTokenCount:0},output_tokens_details:{reasoning_tokens:thought}}}return{text,usage}}
 function createDirectAI({get,set,request,lock=(key,fn,signal)=>navigator.locks.request(key,signal?{signal}:{},fn),now=()=>Date.now(),openAuth=()=>{},authWaitMs=60000,authWorkMs=90000}){
+ let authRecordSeen=false; // Only prior evidence, not cached credentials or a new storage key.
  const phase=(cb,name,detail)=>{try{cb?.(name,detail)}catch{}};
  const locked=(fn,options)=>{if(!options)return lock(LOCK,fn);const {signal,onPhase}=options;return new Promise((resolve,reject)=>{
   const waiting=new AbortController();let done=false,acquired=false,timer;
@@ -5563,7 +5569,11 @@ function createDirectAI({get,set,request,lock=(key,fn,signal)=>navigator.locks.r
   if(signal?.aborted){cancel();return;}signal?.addEventListener('abort',cancel,{once:true});phase(onPhase,'auth-wait');timer=setTimeout(expire,authWaitMs);
   // For transports without cancellable queue acquisition, the guarded callback is a no-op if it is granted later.
   Promise.resolve().then(()=>{if(done)return;return lock(LOCK,async()=>{if(done||signal?.aborted)return;acquired=true;clearTimeout(timer);timer=setTimeout(expire,authWorkMs);phase(onPhase,'auth-check');return fn(()=>!done&&!signal?.aborted)},waiting.signal)}).then(v=>finish(resolve,v),e=>finish(reject,signal?.aborted?fail('AI 요청을 취소했습니다.','abort'):e));
- })};const read=async()=>{let r=await get(SECRET,MISSING);if(typeof r==='string'&&r!==MISSING&&r!==''&&r!=='undefined'){try{r=JSON.parse(r)}catch{}}if(r==null||r===MISSING||r===''||r==='undefined')return {version:1,host:'urn:uuid:'+crypto.randomUUID(),active:'',accounts:[],apiKey:'',pending:null};if(!recordOK(r))throw fail('AI 인증 저장소의 형식을 확인해 주세요.');return r;};const save=r=>set(SECRET,r);
+ })};const read=async()=>{let r=await get(SECRET,MISSING);if(typeof r==='string'&&r!==MISSING&&r!==''&&r!=='undefined'){try{r=JSON.parse(r)}catch{}}if(r==null||r===MISSING||r===''||r==='undefined'){
+   // All existing missing-value forms are valid for initial registration; only a previously observed record makes this ambiguous.
+   if(authRecordSeen)throw fail('기존 AI 연결 정보를 불러오지 못했어요. 연결 정보는 변경하지 않았습니다. 다시 시도해 주세요.');
+   return {version:1,host:'urn:uuid:'+crypto.randomUUID(),active:'',accounts:[],apiKey:'',pending:null};
+  }if(!recordOK(r))throw fail('AI 인증 저장소의 형식을 확인해 주세요.');authRecordSeen=true;return r;};const save=async r=>{await set(SECRET,r);authRecordSeen=true;};
  function net(url,{method='GET',bearer='',googleKey='',vertexKey='',form=null,json=null,stream=false,long=false,memoryBuild=false,signal,onPhase}={}){
   const u=new URL(url);if(u.username||u.password||u.hash||u.protocol!=='https:'||!['https://api.openai.com',AUTH,GOOGLE,VERTEX].includes(u.origin))throw fail('허용되지 않은 AI 요청 주소');
   if(bearer&&(!credential(bearer)||u.origin!=='https://api.openai.com'))throw fail('AI 인증 요청 형식 오류');
