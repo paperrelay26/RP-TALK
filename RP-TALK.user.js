@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.6
+// @version      0.3.0.7
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -34,7 +34,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.6";
+const RPMBuildVersion="0.3.0.7";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2889,11 +2889,15 @@ class Storage{
 
  async preferences(seed){return this.lock(PREFERENCES,async()=>{const existing=await this.get(PREFERENCES);if(existing)return preferencesOf(existing);const prefs=preferencesOf(seed?.settings);await this.set(PREFERENCES,prefs);return prefs})}
  async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{const current=await this.get(PREFERENCES)||preferencesOf(settings),picked=preferencesOf(settings);for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];await this.set(PREFERENCES,current);return preferencesOf(current)})}
- async add(w){return this.lock('worlds',async()=>{const raw=await this.worlds(true);let ids=raw||[];
+ async add(w,listAttempt=null){return this.lock('worlds',async()=>{const raw=await this.worlds(true);let ids=raw||[];
   // An empty first installation is normal. Check only before a write with an uncertain empty list.
   const missingIndex=()=>Error('기존 RP 목록을 불러오지 못했어요. 새 RP는 저장하지 않았습니다. 다시 시도해 주세요.');
   if(!ids.length&&this.worldIndexSeen)throw missingIndex();
   if(!ids.length&&this.gm?.listValues){
+   // Route polling may retry targeted reads, but must not repeatedly enumerate all GM keys.
+   // A previous attempt is never evidence that an empty index is safe to overwrite.
+   if(listAttempt?.checked)return null;
+   if(listAttempt)listAttempt.checked=true;
    const keys=await this.gm.listValues();
    if(keys.includes('rpm2:data:world:'+w.id))throw Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 대화와 기억은 유지됩니다. 다시 시도해 주세요.');
    if(keys.includes('rpm2:data:worlds')){
@@ -6143,6 +6147,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   paintMemoryProgress();syncReplyTyping();updateReplyControls();
  }};
  const sourceObservation=new V.SourceObservation();let readJobFull=false;
+ let routeListAttempt=null;
  const explicitSourceWorlds=new Set();
  // Never rewrite a built RP just to discard old source copies on entry or idle.
  // Observed RP departure within the same document. These are visit-local,
@@ -6311,13 +6316,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  observe();if(open&&root.activeElement?.id!=='compose')render({keepChat:true})}catch(e){if(obsoleteVisit()||poll&&sameRoute()&&!sameWorld())return false;if(sameWorld())readError=e.message||String(e);throw e}finally{service.diagnostics?.sourceRead(target.id,performance.now()-readAt);readBusy=false;visitReadOnly=false;readProgress='';readJob=null;readJobWorldId=null;refreshVisibleControls();updateReadUI();if(sheetKind==='connection'&&!busy())loadModels().catch(report)}})();readJob=job;return job;
  }
  async function refreshTitle(force=false){const target=w,current=platform.current?.();if(!target||current?.worldId!==target.id||!platform.roomTitle||titleBusy||document.visibilityState==='hidden')return;const prev=titleAttempts.get(target.id),hint=document.title;if(!force&&prev&&prev.hint===hint&&Date.now()-prev.at<30000)return;titleAttempts.set(target.id,{at:Date.now(),hint});titleBusy=true;try{const title=await platform.roomTitle(target.id);if(title&&w===target&&platform.current?.()?.worldId===target.id&&await storage.renameWorld(target,title)){const label=$('.world-label');if(label)label.textContent=title+' ⌄';if(open&&screen==='settings'&&sheetKind==='')render();}}catch{/* Title lookup failure must not block launcher, source retrieval or AI. */}finally{titleBusy=false}}
- async function followRoute(startup=null){
+ async function followRoute(startup=null,retryList=false){
   const current=platform.current?.();
   if(!current){
+   routeListAttempt=null;
    if(w?.id.startsWith('crack:')&&departedWorld!==w){departedWorld=w;sourceVisit++;}
    return;
   }
+  if(routeListAttempt?.id!==current.worldId||retryList)routeListAttempt={id:current.worldId,checked:false};
   if(routeBusy||roomMutation)return;
+  const listAttempt=routeListAttempt;
   if(current.worldId===w?.id){
    if(departedWorld===w){
     departedWorld=null;explicitSourceWorlds.delete(w.id);
@@ -6331,7 +6339,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    // Reuse the startup read only for the RP that is still active.
    const seed=startup?.seed;
    const existing=seed?.id===current.worldId?seed:await storage.get('world:'+current.worldId);
-   if(!existing)await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId));
+   if(!existing&&!await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId),listAttempt))return;
    await loadWorld(current.worldId,startup?existing:null);
    void refreshTitle(true);if(open)await refreshFromCrack(true,false,false,true)
   }catch(e){report(e)}finally{routeBusy=false}
@@ -7693,7 +7701,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     }else if(V.pendingIds(r).size)await reply(r);
     break;
    }
-   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();shell.hidden=false;$('.launch').hidden=true;viewport();await followRoute();if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack(false,false,false,true);break;
+   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();shell.hidden=false;$('.launch').hidden=true;viewport();await followRoute(null,true);if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack(false,false,false,true);break;
    case'hide':{
     if(!open)break;
     chatMarkup=null;
