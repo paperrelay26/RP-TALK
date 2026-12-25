@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.3
+// @version      0.3.0.4
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.3";
+const RPMBuildVersion="0.3.0.4";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -2651,6 +2651,17 @@ class Storage{
  // Restore commits use one temporary record per RP. The old before-restore key
  // is untouched until the new world has durably committed its token.
  restoreKey(id){return 'restore-journal:'+id;}
+ // Resolve only the existing commit token or the identifiable prior body.
+ // A missing/incomplete result is not evidence that the restore never committed.
+ restoreCommitState(world,pending){
+  if(!world||world.id!==pending.worldId||!Number.isSafeInteger(world.rev)||typeof world.sourceHash!=='string')return null;
+  if(world.restoreCommit===pending.token)return true;
+  const prior=pending.before;
+  // A previously uncommitted, valid world may have been edited after a failed
+  // restore/cleanup. Do not reject it just because its revision advanced.
+  if(world.restoreCommit===prior.restoreCommit)return false;
+  return null;
+ }
  // `committed`: this restore already knows that the new world is stored, so nothing is read back.
  async recoverRestoreLocked(id,record=undefined,committed=false){
   const pending=record===undefined?await this.rawGet(this.restoreKey(id)):record;
@@ -2658,8 +2669,9 @@ class Storage{
   if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
   if(committed)await this.rawSet('before-restore:'+id,pending.before);
   else{
-   const current=await this.rawGet('world:'+id);
-   if(current?.restoreCommit===pending.token){
+   const current=await this.rawGet('world:'+id),state=this.restoreCommitState(current,pending);
+   if(state===null)throw Error('복원 본체의 저장 결과를 확인할 수 없습니다. 기존 자료는 유지됩니다.');
+   if(state){
     const previous=await this.rawGet('before-restore:'+id);
     if(!C.Guard.eq(previous,pending.before))await this.rawSet('before-restore:'+id,pending.before);
    }
@@ -2673,7 +2685,9 @@ class Storage{
   if(!pending)return {before:previous,archivePending:false,cleanupPending:false,canReplace:true};
   if(pending.schema!==1||pending.worldId!==id||!pending.token||pending.before?.id!==id)throw Error('복원 저장 기록을 확인할 수 없습니다. 기존 자료는 유지됩니다.');
   const {world}=await this.readWorldData(id);
-  if(world?.restoreCommit!==pending.token)return {before:previous,archivePending:false,cleanupPending:true,canReplace:true};
+  const state=this.restoreCommitState(world,pending);
+  if(state===null)throw Error('복원 본체의 저장 결과를 확인할 수 없습니다. 기존 자료는 유지됩니다.');
+  if(!state)return {before:previous,archivePending:false,cleanupPending:true,canReplace:true};
   const published=C.Guard.eq(previous,pending.before);
   return {before:pending.before,archivePending:!published,cleanupPending:published,canReplace:published};
  }
@@ -2728,7 +2742,10 @@ class Storage{
    try{await this.writeWorld(target,current,journal,null,held);}
    catch(error){
     // A manager may commit and then lose the acknowledgement. Inspect the token.
-    try{stored=await this.rawGet('world:'+id);}catch(readError){
+    try{
+     stored=await this.rawGet('world:'+id);
+     if(this.restoreCommitState(stored,pending)===null)throw Error('복원 본체의 저장 결과를 확인할 수 없습니다. 기존 자료는 유지됩니다.');
+    }catch(readError){
      const pendingError=Object.assign(Error('복원 본체 저장 결과를 확인하지 못했어요. 읽기가 가능해지면 같은 화면에서 다시 확인합니다.',{cause:readError}),{code:'restore_read_pending',restoreRead:{id,token,prior:{rev:current.rev,sourceHash:current.sourceHash,restoreCommit:current.restoreCommit,world:current},status:{unknown:true,error}}});
      throw pendingError;
     }
@@ -6107,7 +6124,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  // Never rewrite a built RP just to discard old source copies on entry or idle.
  // Observed RP departure within the same document. These are visit-local,
  // not persistent records or new storage eligibility checks.
- let departedWorld=null,sourceVisit=0,visitReadOnly=false,sameRpEntry=null;
+ let departedWorld=null,sourceVisit=0,visitReadOnly=false;
  const autoWatchEligible=target=>!!target&&target.memory.source.through!==null&&!!target.settings.autoConsent&&target.settings.autoWhen==='rp'&&Number(target.settings.autoUpdate)>0;
  function syncGenerationScope(){
   if(!generation?.setWatchWorld)return;
@@ -6225,7 +6242,6 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function updateReadUI(){const note=$('#sheet-error');if(!readBusy)for(const n of [note,...sheetStack.map(x=>x.node.querySelector('#sheet-error'))])if(n?.textContent==='원문을 불러오고 있어요. 열람과 화면 이동은 가능합니다.')n.textContent='';const el=$('#read-status');if(el)el.textContent=readBusy?(readProgress||'크랙 원문 불러오는 중…'):readError||'';const btn=overlay.querySelector('[data-act="sync"]');if(btn){btn.textContent=readBusy?(readProgress||'원문 불러오는 중…'):'크랙 원문 가져오기 · 새로고침';btn.disabled=!platform.canRead||readBusy||busy();}if(sheetKind==='guide-settings')refreshVisibleControls(); }
  async function refreshFromCrack(full=false,poll=false,persist=false,entry=false,standalone=false){
   const visit=sourceVisit,visitOnly=entry||standalone,obsoleteVisit=()=>visitOnly&&sourceVisit!==visit;
-  if(sameRpEntry)await sameRpEntry;
   if(pendingRestoreRead)await resumeRestoreRead();
   if(storage.unconfirmedUnbuilt?.has(w))await resumeUnbuiltCleanup();
   const target=w;if(platform.kind!=='crack'||!target)return;
@@ -6261,7 +6277,10 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(recovered&&!next.injections.some(r=>r.id===journal.id)){if(journal.replaceId){const previous=next.injections.find(x=>x.id===journal.replaceId);if(previous)previous.state='replaced'}next.injections.push({...journal,state:'active'});}
   if(recovered||next.sourceHash!==current.sourceHash||parsed.snapshot.hash!==current.snapshots?.at(-1)?.hash||JSON.stringify(next.pendingReroll)!==JSON.stringify(current.pendingReroll)||JSON.stringify(next.pendingSource)!==JSON.stringify(current.pendingSource)||next.injections.some((r,i)=>r.state!==current.injections[i]?.state))return next;
   current.platformCache=parsed.cache;current.syncStats=parsed.stats;return null;
- },()=>!sameWorld(),saved=>{if(sameWorld()){
+ // A write which already committed during a departure still belongs to this
+ // same, unbuilt RP object. Adopt its existing result instead of relying on
+ // the removed re-entry cleanup to reread it; never adopt into another RP.
+ },()=>!sameWorld(),saved=>{if(sameWorld()||obsoleteVisit()&&w===target&&target.memory.source.through===null){
   if(open&&screen==='chat'&&room()){const draft=composeDraft(room());if(draft!==undefined)room().draft=draft;}
   sourceObservation.clear();service.adoptConversation(target,saved);C.Storage.applyPreferences(target,sharedPrefs);
  }});
@@ -6275,26 +6294,11 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    if(w?.id.startsWith('crack:')&&departedWorld!==w){departedWorld=w;sourceVisit++;}
    return;
   }
-  if(current.worldId===w?.id&&sameRpEntry){await sameRpEntry;return;}
   if(routeBusy||roomMutation)return;
   if(current.worldId===w?.id){
    if(departedWorld===w){
     departedWorld=null;explicitSourceWorlds.delete(w.id);
-    // Only E-3 entry cleanup, not a full RP switch: keep the same object,
-    // live AI jobs, room identity, pending restores and used-source policy.
-    // Work in progress (including a read required by a real operation) is
-    // not a cleanup opportunity. Do not defer deletion into that visit.
-    if(storage.prepareSend&&w.memory.source.through===null&&!busy()&&!pendingRestoreRead&&(!readBusy||visitReadOnly)){
-     const target=w;routeBusy=true;
-     sameRpEntry=(async()=>{
-      try{
-       await storage.prepareSend(target,{compact:true,unbuilt:true,confirmed:false});
-       if(w===target){sourceObservation.clear();V.normalizeCommunication(target);C.Storage.applyPreferences(target,sharedPrefs);if(open)render({keepChat:true});}
-      }catch{/* An uncertain cleanup never prevents normal use. */}
-      finally{sameRpEntry=null;routeBusy=false;}
-     })();
-     await sameRpEntry;
-    }
+    // Re-entry is not an opportunity to rewrite the RP just to delete its source copies.
    }
    if(!busy()&&!readBusy){if(storage.unconfirmedUnbuilt?.has(w))try{await resumeUnbuiltCleanup();}catch{}void refreshTitle();}return;
   }
@@ -6324,7 +6328,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;
   sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);
   if(storage.prepareSend){
-   try{await storage.prepareSend(w,{compact:true,unbuilt:newVisit,confirmed:false});V.normalizeCommunication(w);if(meta?.name)w.name=meta.name;C.Storage.applyPreferences(w,sharedPrefs)}catch(e){
+   try{await storage.prepareSend(w,{compact:true,unbuilt:false,confirmed:false});V.normalizeCommunication(w);if(meta?.name)w.name=meta.name;C.Storage.applyPreferences(w,sharedPrefs)}catch(e){
     if(startupWorld&&e?.code==='send_journal_world_changed'&&platform.current?.()?.worldId===id)return loadWorld(id,null,false,newVisit);
     throw e;
    }
