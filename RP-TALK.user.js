@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.7
+// @version      0.3.0.8
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -34,7 +34,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.7";
+const RPMBuildVersion="0.3.0.8";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -247,7 +247,7 @@ function createEarlyLauncher(){
   if(!state.app){showNotice(failureText());return;}
   opening=true;hideNotice();
   try{await state.app.open();}
-  catch{showNotice('메신저를 열지 못했습니다. 다시 시도해 주세요.');}
+  catch(e){showNotice(e?.message||'메신저를 열지 못했습니다. 다시 시도해 주세요.');}
   finally{opening=false;refresh();}
  }
  button.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();void open();});
@@ -2774,7 +2774,7 @@ class Storage{
   });
  }
 
- async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;return this.rawGet(key)}
+ async get(key){if(key.startsWith('world:'))return (await this.readWorld(key.slice(6))).world;if(key===PREFERENCES){const value=await this.rawGet(key);if(!value||typeof value!=='object'||Array.isArray(value)||!Object.keys(value).length)return null;this.preferenceRecord=value;this.preferenceKeySeen=true;return value;}return this.rawGet(key)}
  async prepareSend(w,{compact=false,unbuilt=compact,confirmed=compact}={}){return this.lock('world:'+w.id,async()=>{
   let {world,journal,held}=await this.readWorldLocked(w.id);
   const recovering=this.unconfirmedUnbuilt.has(w);
@@ -2887,9 +2887,34 @@ class Storage{
  async visibleWorlds(){const out=[];for(const item of await this.worlds()){if(item.name==='파일 시험 RP'&&!item.id.startsWith('crack:')&&emptyTestWorld(await this.get('world:'+item.id)))continue;out.push(item)}return out}
  async renameWorld(w,title){if(typeof title!=='string'||!title.trim()||title===w.name)return false;await this.lock('worlds',async()=>{const ids=await this.worlds();const found=ids.find(x=>x.id===w.id);if(found&&found.name!==title)await this.set('worlds',ids.map(x=>x.id===w.id?{...x,name:title}:x))});w.name=title;return true}
 
- async preferences(seed){return this.lock(PREFERENCES,async()=>{const existing=await this.get(PREFERENCES);if(existing)return preferencesOf(existing);const prefs=preferencesOf(seed?.settings);await this.set(PREFERENCES,prefs);return prefs})}
- async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{const current=await this.get(PREFERENCES)||preferencesOf(settings),picked=preferencesOf(settings);for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];await this.set(PREFERENCES,current);return preferencesOf(current)})}
- async add(w,listAttempt=null){return this.lock('worlds',async()=>{const raw=await this.worlds(true);let ids=raw||[];
+ async preferenceMissingCanWrite(){
+  if(this.preferenceKeySeen)return false;
+  if(!this.gm?.listValues)return true; // Preserve first-use compatibility where enumeration is unavailable.
+  const keys=await this.gm.listValues();
+  if(keys.includes('rpm2:data:'+PREFERENCES)){this.preferenceKeySeen=true;return false;}
+  return true;
+ }
+ async preferences(seed){return this.lock(PREFERENCES,async()=>{
+  let existing;
+  try{existing=await this.get(PREFERENCES);}catch(e){if(!this.preferenceRecord)throw e;return preferencesOf(this.preferenceRecord);}
+  if(existing)return preferencesOf(existing);
+  if(this.preferenceRecord)return preferencesOf(this.preferenceRecord);
+  // A fallback is usable for display, not evidence that stored preferences are absent.
+  const prefs=this.preferenceFallback??=preferencesOf(seed?.settings);
+  if(this.preferenceKeySeen||this.preferencePassiveAttempt)return prefs;
+  this.preferencePassiveAttempt=true;
+  let canWrite=false;try{canWrite=await this.preferenceMissingCanWrite();}catch{}
+  if(canWrite){await this.set(PREFERENCES,prefs);this.preferenceRecord=prefs;this.preferenceKeySeen=true;}
+  return prefs;
+ })}
+ async savePreferences(settings,keys=SHARED){return this.lock(PREFERENCES,async()=>{
+  const existing=await this.get(PREFERENCES);
+  if(!existing&&!await this.preferenceMissingCanWrite())throw Error('기존 공통 설정을 불러오지 못했어요. 기존 설정은 변경하지 않았습니다. 다시 시도해 주세요.');
+  const picked=preferencesOf(settings),current=existing?{...existing}:this.preferenceFallback?{...this.preferenceFallback}:{...picked};
+  for(const k of keys)if(SHARED.includes(k))current[k]=picked[k];
+  await this.set(PREFERENCES,current);this.preferenceRecord=current;this.preferenceKeySeen=true;return preferencesOf(current)
+ })}
+ async add(w,listAttempt=null,canCreate=null){return this.lock('worlds',async()=>{const raw=await this.worlds(true);let ids=raw||[];
   // An empty first installation is normal. Check only before a write with an uncertain empty list.
   const missingIndex=()=>Error('기존 RP 목록을 불러오지 못했어요. 새 RP는 저장하지 않았습니다. 다시 시도해 주세요.');
   if(!ids.length&&this.worldIndexSeen)throw missingIndex();
@@ -2899,7 +2924,8 @@ class Storage{
    if(listAttempt?.checked)return null;
    if(listAttempt)listAttempt.checked=true;
    const keys=await this.gm.listValues();
-   if(keys.includes('rpm2:data:world:'+w.id))throw Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 대화와 기억은 유지됩니다. 다시 시도해 주세요.');
+   if(keys.includes('rpm2:data:'+PREFERENCES))this.preferenceKeySeen=true;
+   if(keys.includes('rpm2:data:world:'+w.id)){if(listAttempt)listAttempt.known=true;throw Error('기존 RP 저장 기록을 불러오지 못했어요. 기존 대화와 기억은 유지됩니다. 다시 시도해 주세요.');}
    if(keys.includes('rpm2:data:worlds')){
     if(!Array.isArray(raw))throw missingIndex();
     // A real empty array is legal. Other RP bodies are not a reason to reject it;
@@ -2907,7 +2933,8 @@ class Storage{
     if(keys.some(k=>k.startsWith('rpm2:data:world:'))){const latest=await this.worlds(true);if(!Array.isArray(latest))throw missingIndex();ids=latest;}
    }
   }
-  if(ids.some(x=>x.id===w.id))throw Error('같은 RP ID가 있습니다.');await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);this.worldIndexSeen=true;return w})}
+  if(canCreate&&!canCreate())return null;
+  if(ids.some(x=>x.id===w.id)){if(listAttempt)listAttempt.known=true;throw Error('같은 RP ID가 있습니다.');}await this.set('world:'+w.id,w);await this.set('worlds',[...ids,{id:w.id,name:w.name}]);this.worldIndexSeen=true;return w})}
  async saveVerified(w,rev,sourceHash,stopped=()=>false){return this.save(w,{rev,sourceHash,stopped});}
  async save(w,expected=null){return this.lock('world:'+w.id,async()=>{const {world:old,journal,held}=await this.readWorldLocked(w.id);if(expected&&(old?.rev!==expected.rev||old?.sourceHash!==expected.sourceHash||w.rev!==expected.rev||w.sourceHash!==expected.sourceHash))throw Error('RP 원문 또는 데이터가 변경되었습니다. 오래된 응답은 저장하지 않았습니다.');if(expected?.stopped())throw Object.assign(Error('AI 요청을 취소했습니다.'),{code:'abort'});if(old&&old.rev!==w.rev)throw Error('다른 탭에서 변경했습니다. 현재 작업을 다시 열어 주세요.');return this.writeWorld(w,old,journal,expected?.stopped,held);})}
  async updateWorld(id,change,stopped,committed){
@@ -6147,7 +6174,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   paintMemoryProgress();syncReplyTyping();updateReplyControls();
  }};
  const sourceObservation=new V.SourceObservation();let readJobFull=false;
- let routeListAttempt=null;
+ let routeListAttempt=null,routeTask=null,deferredDeparture=false;
  const explicitSourceWorlds=new Set();
  // Never rewrite a built RP just to discard old source copies on entry or idle.
  // Observed RP departure within the same document. These are visit-local,
@@ -6248,7 +6275,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  async function runMemory({automatic=false,refresh=false,checkConnection=false,supplement=false,retryFresh=false,repairItems=false,light=false,restartLight=null}={}){if(!w||busy()||(readBusy&&!refresh))return;if(pendingRestoreRead)await resumeRestoreRead();const id=w.id;const sameWorld=()=>w?.id===id&&(platform.kind!=='crack'||platform.current?.()?.worldId===id);if(!sameWorld())return;memoryLaunching=true;paintMemoryProgress();updateReplyControls();try{if(refresh&&platform.kind==='crack'&&platform.current?.())await refreshFromCrack(false,false,true);if(!sameWorld())return;if(automatic&&(!V.autoReady(sourceView())||deferGenerationAuto(id)||service.autoBlocked(id)||V.pendingTurns(sourceView())===0))return;/* Authentication is checked by the new generation request itself; no separate lock wait before the job becomes visible. */if(!sameWorld())return;if(automatic&&autoAttempts.get(id)===autoKey(sourceView()))return;await commitObservedSource();if(!sameWorld())return;autoAttempts.set(id,autoKey(w));const job=repairItems?service.repairMemoryItems(w,{isCurrent:()=>open&&sameWorld(),checkSource:platform.kind==='crack'?checkItemRecoverySource:undefined}):service.build(w,{automatic,supplement,retryFresh,light,restartLight,checkSource:platform.kind==='crack'?checkFreshBuildSource:undefined});refreshVisibleControls();if(open&&screen!=='chat'&&root.activeElement?.id!=='compose')render();const result=await job;if(result.deferred)autoAttempts.delete(id);if(!result.paused&&!result.deferred)if(!automatic&&open&&w.id===id)toast(repairItems&&result.paused?'오류 항목을 보완해 저장했어요. 남은 구간은 재개할 수 있어요.':result.partial?'처리 범위를 저장했어요. 기억과 원문에서 미반영 항목을 확인할 수 있어요.':result.paused?'완료한 구간을 보존했습니다.':service.memoryState(id)?.buildMode==='initial-light'?lightMemorySummary(w.memory):'기억 갱신을 완료했습니다.');}finally{memoryLaunching=false;if(w?.id===id){syncGenerationScope();if(!inFlight)progress='';C.Storage.applyPreferences(w,sharedPrefs);refreshVisibleControls();updateReplyControls();if(open&&root.activeElement?.id!=='compose'&&!inFlight)render({keepChat:true});}}}
  async function autoTick(){
-  if(autoPolling||routeBusy||readBusy||busy()||document.visibilityState==='hidden'||platform.kind!=='crack'||platform.current?.()?.worldId!==w?.id)return;
+  if(!w||autoPolling||routeBusy||readBusy||busy()||document.visibilityState==='hidden'||platform.kind!=='crack'||platform.current?.()?.worldId!==w?.id)return;
   if(pendingRestoreRead){try{await resumeRestoreRead();}catch(error){if(open)report(error);return;}}
   syncGenerationScope();
   const id=w.id,state=generation?.state(id);
@@ -6317,6 +6344,8 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  async function refreshTitle(force=false){const target=w,current=platform.current?.();if(!target||current?.worldId!==target.id||!platform.roomTitle||titleBusy||document.visibilityState==='hidden')return;const prev=titleAttempts.get(target.id),hint=document.title;if(!force&&prev&&prev.hint===hint&&Date.now()-prev.at<30000)return;titleAttempts.set(target.id,{at:Date.now(),hint});titleBusy=true;try{const title=await platform.roomTitle(target.id);if(title&&w===target&&platform.current?.()?.worldId===target.id&&await storage.renameWorld(target,title)){const label=$('.world-label');if(label)label.textContent=title+' ⌄';if(open&&screen==='settings'&&sheetKind==='')render();}}catch{/* Title lookup failure must not block launcher, source retrieval or AI. */}finally{titleBusy=false}}
  async function followRoute(startup=null,retryList=false){
+  // Opening during an existing route read must finish against the current RP, not the previous screen.
+  if(retryList&&routeTask){await routeTask;if(!open)return;return followRoute(null,true);}
   const current=platform.current?.();
   if(!current){
    routeListAttempt=null;
@@ -6326,23 +6355,42 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(routeListAttempt?.id!==current.worldId||retryList)routeListAttempt={id:current.worldId,checked:false};
   if(routeBusy||roomMutation)return;
   const listAttempt=routeListAttempt;
-  if(current.worldId===w?.id){
+  if(!open&&externalLauncher&&listAttempt.deferred)return;
+  if(current.worldId===w?.id&&!deferredDeparture){
    if(departedWorld===w){
     departedWorld=null;explicitSourceWorlds.delete(w.id);
     // Re-entry is not an opportunity to rewrite the RP just to delete its source copies.
    }
    if(!busy()&&!readBusy){if(storage.unconfirmedUnbuilt?.has(w))try{await resumeUnbuiltCleanup();}catch{}void refreshTitle();}return;
   }
-  departedWorld=null;routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
-  try{
-   if(w){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}
+  routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
+  const stillHere=()=>routeListAttempt===listAttempt&&platform.current?.()?.worldId===current.worldId;
+  const task=(async()=>{let loaded=false;try{
+   if(w&&(!deferredDeparture||departedWorld!==w)){if(service.memoryActive(w.id))await service.stopMemory(w.id);if(service.busy.get(w.id)==='reply')service.pauseReply(w.id);capture()}
    // Reuse the startup read only for the RP that is still active.
    const seed=startup?.seed;
    const existing=seed?.id===current.worldId?seed:await storage.get('world:'+current.worldId);
-   if(!existing&&!await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId),listAttempt))return;
-   await loadWorld(current.worldId,startup?existing:null);
-   void refreshTitle(true);if(open)await refreshFromCrack(true,false,false,true)
-  }catch(e){report(e)}finally{routeBusy=false}
+   if(!stillHere())return;
+   if(!existing&&externalLauncher&&!open){
+    if(w){deferredDeparture=true;if(departedWorld!==w){departedWorld=w;sourceVisit++;syncGenerationScope();}}
+    // No new registration while only browsing. Known existing RPs retain targeted recovery.
+    if(!listAttempt.known){
+     const index=startup?worlds:await storage.worlds(true);
+     if(!stillHere())return;
+     listAttempt.known=w?.id===current.worldId||startup?.active===current.worldId||!!index?.some(x=>x.id===current.worldId)||worlds.some(x=>x.id===current.worldId);
+     if(!open&&!listAttempt.known&&(index?.length||!storage.worldIndexSeen))listAttempt.deferred=true;
+    }
+    if(!open)return;
+   }
+   if(!existing&&!await storage.add(V.makeWorld('크랙 RP · '+current.chatId.slice(-6),current.worldId),listAttempt,externalLauncher?()=>open&&stillHere():null))return;
+   if(!stillHere())return;
+   const newVisit=deferredDeparture||w?.id!==current.worldId;
+   departedWorld=null;deferredDeparture=false;
+   await loadWorld(current.worldId,startup?existing:null,true,newVisit);loaded=true;
+   void refreshTitle(true);if(open){if(externalLauncher)shell.hidden=false;await refreshFromCrack(true,false,false,true)}
+  }catch(e){if(retryList&&externalLauncher&&!loaded)throw e;report(e)}finally{routeBusy=false}})();
+  routeTask=task;
+  try{await task;}finally{if(routeTask===task)routeTask=null;}
  }
  async function loadWorld(id,startupWorld=null,primeGeneration=true,newVisit=w?.id!==id){
   if(newVisit)explicitSourceWorlds.delete(id);
@@ -6356,7 +6404,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    if(startupWorld)return loadWorld(id,null,primeGeneration,newVisit);
    w.settings.contextTokens=128000;w.settings.contextLimitSource='default';await storage.save(w)
   }
-  const meta=(await storage.worlds()).find(x=>x.id===id);if(meta?.name)w.name=meta.name;
+  const index=await storage.worlds();if(externalLauncher&&index.length)worlds=index;const meta=index.find(x=>x.id===id);if(meta?.name)w.name=meta.name;
   sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);await service.restoreJob(w);
   if(storage.prepareSend){
    try{await storage.prepareSend(w,{compact:true,unbuilt:false,confirmed:false});V.normalizeCommunication(w);if(meta?.name)w.name=meta.name;C.Storage.applyPreferences(w,sharedPrefs)}catch(e){
@@ -7701,7 +7749,12 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     }else if(V.pendingIds(r).size)await reply(r);
     break;
    }
-   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();shell.hidden=false;$('.launch').hidden=true;viewport();await followRoute(null,true);if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack(false,false,false,true);break;
+   case'open':if(open||(externalLauncher&&!platform.current?.()))return;open=true;void refreshRelease();if(!externalLauncher)shell.hidden=false;$('.launch').hidden=true;viewport();
+    try{await followRoute(null,true);
+     if(!open)return;
+     if(externalLauncher&&(!w||platform.current?.()?.worldId!==w.id))throw Error('현재 RP를 불러오지 못했어요. 다시 시도해 주세요.');
+    }catch(e){if(externalLauncher){open=false;shell.hidden=true;onClose();}throw e;}
+    shell.hidden=false;if(!w)return;if(!busy()&&!readBusy){sharedPrefs=await storage.preferences(w);C.Storage.applyPreferences(w,sharedPrefs);}void refreshTitle(true);render();if(platform.kind==='crack'&&platform.current?.()&&!busy()&&!readBusy)await refreshFromCrack(false,false,false,true);break;
    case'hide':{
     if(!open)break;
     chatMarkup=null;
@@ -8083,7 +8136,8 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    return;
   }
   if(key===C.Storage.PREFERENCES){
-   sharedPrefs=await storage.get(C.Storage.PREFERENCES);
+   const prefs=await storage.get(C.Storage.PREFERENCES);if(!prefs)return;
+   sharedPrefs=prefs;
    if(w&&!busy()&&!readBusy){C.Storage.applyPreferences(w,sharedPrefs);if(open){refreshVisibleControls();if(root.activeElement?.id!=='compose')render({keepChat:true});}}
   }
   if(w&&key===C.memoryJobKey(w.id)&&!service.memoryActive(w.id)&&service.memoryState(w.id)?.stage==='elsewhere'){
@@ -8133,9 +8187,9 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    startupStep('대화방 불러오기');V.normalizeCommunication(seed);
    startupStep('공통 설정 읽기');sharedPrefs=await storage.preferences(seed)
   }
-  startupStep('화면 시작');await followRoute({seed});}else{if(!worlds.length){const first=V.makeWorld('파일 시험 RP');await storage.add(first);worlds=[{id:first.id,name:first.name}]}await loadWorld(worlds.some(x=>x.id===active)?active:worlds[0].id)}if(platform.kind==='crack'){if(!externalLauncher)await followRoute();routeTimer=setInterval(()=>followRoute(),800);autoTimer=setInterval(()=>autoTick(),30000)}memoryTimer=setInterval(()=>{if(open){if(service.memoryState(w?.id)?.active)paintMemoryProgress();paintGenerationNotice();}},1000);
+  startupStep('화면 시작');await followRoute({seed,active});}else{if(!worlds.length){const first=V.makeWorld('파일 시험 RP');await storage.add(first);worlds=[{id:first.id,name:first.name}]}await loadWorld(worlds.some(x=>x.id===active)?active:worlds[0].id)}if(platform.kind==='crack'){if(!externalLauncher)await followRoute();routeTimer=setInterval(()=>followRoute(),800);autoTimer=setInterval(()=>autoTick(),30000)}memoryTimer=setInterval(()=>{if(open){if(service.memoryState(w?.id)?.active)paintMemoryProgress();paintGenerationNotice();}},1000);
  if(local)await dispatch('open');
- return{open:()=>dispatch('open').catch(report),close:()=>dispatch('hide'),isOpen:()=>open,memoryStatus:()=>service.memoryState(w?.id),launcherTheme:()=>V.colorTokens(appearance.accent,host.dataset.theme==='dark'),dispose:()=>{disposed=true;sourceObservation.clear();selects.dispose();unsubscribeGeneration?.();clearTimeout(generationResumeTimer);generation?.dispose();cancelSentScroll();for(const key of revelations.keys())finishReveal(key,false);clearInterval(routeTimer);clearInterval(autoTimer);clearInterval(memoryTimer);clearTimeout(draftTimer);cancelAnimationFrame(viewportFrame);open=false;window.removeEventListener('pagehide',flushDraft);document.removeEventListener('visibilitychange',flushWhenHidden);clearTimeout(toastTimer);clearPress();window.visualViewport?.removeEventListener('resize',viewport);window.visualViewport?.removeEventListener('scroll',viewport);window.removeEventListener('resize',viewport);root.innerHTML=''}};
+ return{open:()=>dispatch('open').catch(e=>{if(externalLauncher&&!open)throw e;report(e)}),close:()=>dispatch('hide'),isOpen:()=>open,memoryStatus:()=>service.memoryState(w?.id),launcherTheme:()=>V.colorTokens(appearance.accent,host.dataset.theme==='dark'),dispose:()=>{disposed=true;sourceObservation.clear();selects.dispose();unsubscribeGeneration?.();clearTimeout(generationResumeTimer);generation?.dispose();cancelSentScroll();for(const key of revelations.keys())finishReveal(key,false);clearInterval(routeTimer);clearInterval(autoTimer);clearInterval(memoryTimer);clearTimeout(draftTimer);cancelAnimationFrame(viewportFrame);open=false;window.removeEventListener('pagehide',flushDraft);document.removeEventListener('visibilitychange',flushWhenHidden);clearTimeout(toastTimer);clearPress();window.visualViewport?.removeEventListener('resize',viewport);window.visualViewport?.removeEventListener('scroll',viewport);window.removeEventListener('resize',viewport);root.innerHTML=''}};
 }
 g.RPM.createPublicReleaseCheck=createPublicReleaseCheck;g.RPM.mount=mount;g.RPM.replyDelay=replyDelay;
 })(RPMContext);
