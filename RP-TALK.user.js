@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0
+// @version      0.3.0.3
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -32,7 +32,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0";
+const RPMBuildVersion="0.3.0.3";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -6104,13 +6104,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }};
  const sourceObservation=new V.SourceObservation();let readJobFull=false;
  const explicitSourceWorlds=new Set();
- // One background cleanup at a time; nothing waits for it.
- let settling=false;
- function settleCopies(){
-  const target=w;if(settling||pendingRestoreRead||!storage.settleConfirmed)return;
-  settling=true;
-  void storage.settleConfirmed(target,()=>w===target).then(done=>{if(done)sourceObservation.rebind(target);}).catch(()=>{}).finally(()=>{settling=false;});
- }
+ // Never rewrite a built RP just to discard old source copies on entry or idle.
  // Observed RP departure within the same document. These are visit-local,
  // not persistent records or new storage eligibility checks.
  let departedWorld=null,sourceVisit=0,visitReadOnly=false,sameRpEntry=null;
@@ -6170,7 +6164,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  }
  async function resumeUnbuiltCleanup(){
   const target=w;if(!target||!storage.unconfirmedUnbuilt?.has(target))return;
-  await storage.prepareSend(target,{compact:true,unbuilt:false});
+  await storage.prepareSend(target,{compact:true,unbuilt:false,confirmed:false});
   if(w===target){sourceObservation.clear();C.Storage.applyPreferences(target,sharedPrefs);refreshVisibleControls();}
  }
  const sourceView=(target=w)=>target?sourceObservation.view(target):target;
@@ -6294,7 +6288,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
      const target=w;routeBusy=true;
      sameRpEntry=(async()=>{
       try{
-       await storage.prepareSend(target,{compact:true,unbuilt:true});
+       await storage.prepareSend(target,{compact:true,unbuilt:true,confirmed:false});
        if(w===target){sourceObservation.clear();V.normalizeCommunication(target);C.Storage.applyPreferences(target,sharedPrefs);if(open)render({keepChat:true});}
       }catch{/* An uncertain cleanup never prevents normal use. */}
       finally{sameRpEntry=null;routeBusy=false;}
@@ -6302,7 +6296,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
      await sameRpEntry;
     }
    }
-   if(!busy()&&!readBusy){if(storage.unconfirmedUnbuilt?.has(w))try{await resumeUnbuiltCleanup();}catch{}settleCopies();void refreshTitle();}return;
+   if(!busy()&&!readBusy){if(storage.unconfirmedUnbuilt?.has(w))try{await resumeUnbuiltCleanup();}catch{}void refreshTitle();}return;
   }
   departedWorld=null;routeBusy=true;replyOperation?.controller.abort();if(sendPreview)sendPreview.departed=true;
   try{
@@ -7805,7 +7799,28 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
     break;
    case'build-light':case'build':{if(sheetKind==='memory-import-done')closeSheet(true);await runMemory({refresh:true,light:act==='build-light'});break}
    case'external':case'external-full':await commitObservedSource();if(act==='external'&&w.memory.source.through===null)throw Error('먼저 전체 재구축으로 기억을 정리해 주세요.');download(act==='external-full'?'RP-Messenger-전체-재구축.zip':'RP-Messenger-이어서-기억-정리.zip',await V.exportPack(w,act==='external-full',await storage.get(V.GUIDE_SETTINGS_KEY)));toast('외부 AI 정리 ZIP을 만들었습니다.');break;
-   case'import-memory':{const id=w.id;pickImport('.txt,.json',async (f,ticket)=>{const raw=await f.text();if(!validImportIntent(ticket))return;if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');const data=R.memoryJson(raw).value;await commitObservedSource();const rev=w.rev,up=await V.prepareMemoryImport(w,data);if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})});if(pendingRestoreRead&&!readBusy)await resumeRestoreRead();break;}
+   case'import-memory':{
+    const id=w.id;
+    pickImport('.txt,.json',async (f,ticket)=>{
+     const raw=await f.text();
+     if(!validImportIntent(ticket))return;
+     if(w.id!==id||busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');
+     const data=R.memoryJson(raw).value;
+     await commitObservedSource();
+     if(!validImportIntent(ticket))return;
+     // An unbuilt RP may have dropped its source while the external AI was working.
+     if(!w.turns.length&&platform.kind==='crack'&&platform.canRead&&
+        (data?.schema===V.SCHEMA||data?.schema===C.SCHEMA)&&Number.isInteger(data?.source?.through)){
+      if(await refreshFromCrack(true,false,true,false,true)===false||!validImportIntent(ticket))return;
+      if(busy()||readBusy)throw Error('RP가 변경되었거나 정리 중입니다.');
+     }
+     const rev=w.rev,up=await V.prepareMemoryImport(w,data);
+     if(!validImportIntent(ticket))return;
+     if(w.id!==id||w.rev!==rev)throw Error('검토 중 RP가 변경되었습니다.');
+     pendingImport={kind:'memory',data:up,worldId:id,rev};memoryView(up,{preview:true})
+    });
+    if(pendingRestoreRead&&!readBusy)await resumeRestoreRead();break;
+   }
    case'confirm-import':{if(afterRead?.failed)throw Error('원문을 확인하지 못했어요. 기존 자료는 유지됩니다.');if(!pendingImport||w.id!==pendingImport.worldId||w.rev!==pendingImport.rev&&!afterRead)throw Error('가져오기 검토 중 RP가 변경되었습니다.');
     if(afterRead&&pendingImport.kind==='memory'){
      const verified=await V.prepareMemoryImport(w,pendingImport.data);
@@ -8068,7 +8083,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   }
  });
  startupStep('RP 목록 읽기');
- worlds=await storage.worlds();const active=await storage.get('active-world');if(externalLauncher){const route=platform.current?.();const old=worlds.find(x=>x.id===active),seedId=route&&worlds.some(x=>x.id===route.worldId)?route.worldId:old?.id;startupStep('RP 저장 기록 읽기');
+ worlds=await storage.worlds();const active=await storage.get('active-world');if(externalLauncher){
+  const route=platform.current?.(),currentId=route&&worlds.some(x=>x.id===route.worldId)?route.worldId:null;
+  const old=worlds.find(x=>x.id===active);let seedId=currentId??old?.id;
+  // An unrelated RP is only needed to migrate preferences that have not been stored yet.
+  if(!currentId&&seedId){
+   startupStep('공통 설정 읽기');
+   const prefs=await storage.get(C.Storage.PREFERENCES);
+   if(prefs){sharedPrefs=C.Storage.preferencesOf(prefs);seedId=null;}
+  }
+  startupStep('RP 저장 기록 읽기');
   const seed=seedId?await storage.get('world:'+seedId):null;
   if(seed&&!C.Storage.emptyTestWorld(seed)){
    startupStep('대화방 불러오기');V.normalizeCommunication(seed);
