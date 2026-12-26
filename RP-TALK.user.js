@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         RP TALK
 // @namespace    urn:rp-messenger:independent
-// @version      0.3.0.9
+// @version      0.3.0.10
 // @description  크랙에서 함께한 이야기를 기억하고, 캐릭터와 대화를 이어가요.
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAACxLAAAsSwGlPZapAAABlklEQVQ4jY1Tz0sCQRTeS/WPdLI6uWu3Lt26FxR0jdjJoENdOnQQRIhC+3noVBBE9ygyO4YY0UGt0A5FNmtultpi6rq+eFMrs6urffBg+Hjz5n3vfSMINrhJdkgkNCQSmpBkqmH8nYPirDIoOKHfm+oTibIjydSQiALtQiS0Lsl0y7WS6G1zmV46XWwpJNOIpYgoK7v2pAmfCmQjz2Lcp7YpRDebmiWu7Sm/CulXHexIZ3SY9Ks2OcqAgAMzybHlHBQ0A5yQKxgwuvjGd7KO7SdN4jCiQTcchDVeRlyQCP0yidvHKks6iZbh7PobTmNlFnhGDoE5nIwSSiiZxFWywpLun2uQyujw8FJjgWfkENG7Cr+NokXC6nGxq4TAUdEmQaZBk8B1dcJNqgrDc7wflDUB7clWQhSY3/5gidjyU1YHowHQaADQfB32zzUYWcha1ujxUhfzAtoTyenAOyztfYKHe6WDrUNNJ6ItRUIv/mtlSaZh9wz0WP4DFkF7mnKcPhO+3HKZB9oTHYYT/vUIizgOrKmZww9KD3kmXXyGxQAAAABJRU5ErkJggg==
 // @icon64       data:image/png;base64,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
@@ -34,7 +34,7 @@
 (()=>{
 'use strict';
 const RPMContext={};
-const RPMBuildVersion="0.3.0.9";
+const RPMBuildVersion="0.3.0.10";
 const RPMPublicGitHubRepository="paperrelay26/RP-TALK";
 
 /* module: launcher.js */
@@ -6105,7 +6105,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  startupStep('화면 설정 읽기');
  let routeTimer=null,routeBusy=false,readBusy=false,lastRoute='',w,worlds=[],screen='list',rid='',appearance=await storage.appearance(),query='',selection=null,sheetKind='',peopleSelection=new Set(),modelList=[],providerStatus=null,connectionChecking=false,connectionError='',loginURL='',loginBusy=false,progress='',draftTimer=null,toastTimer,focusReturn,fileHandler,pendingImport=null,backupCandidate=null,injectPlan=null,open=false,replyNotice=false,scrollPositions=new Map(),messageWindows=new Map(),inFlight=false,readJob=null,readJobWorldId=null,readProgress='',readError='',sheetStack=[],sheetKey='',memoryActor='',memoryCategory='all',memoryQuery='',memoryPage=50,memoryPreview=false,modelsKey='',modelsLoading=false,modelsError='',modelQuery='',autoPolling=false,autoTimer=null,memoryTimer=null;
  startupStep('화면 구성');
- const autoAttempts=new Map(),titleAttempts=new Map();let memoryLaunching=false,titleBusy=false,sharedPrefs=null,memoryCollapsed=false;let tab='modern',viewportFrame=0,roomSelection=null,roomMutation=false;const letterWriting=new Set(),viewCache=new Map(),viewWrites=new Map(),viewCommitted=new Map(),viewQueued=new Map(),viewDirty=new Map(),viewDraftBases=new Map(),viewOwnDraft=new Map();
+ const autoAttempts=new Map(),titleAttempts=new Map();let memoryLaunching=false,titleBusy=false,sharedPrefs=null,memoryCollapsed=false;let tab='modern',viewportFrame=0,roomSelection=null,roomMutation=false;const letterWriting=new Set(),viewCache=new Map(),viewWrites=new Map(),viewQueued=new Map(),viewDirty=new Map(),viewDraftBases=new Map(),viewOwnDraft=new Map();
  const windowKey=()=>w.id+':'+rid,windowCount=(key=windowKey())=>messageWindows.get(key)||100;
  const service=new C.Service(storage,ai),injection=new C.Injection(platform);
  service.deferAutomaticMemory=deferGenerationAuto;
@@ -6574,9 +6574,9 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   const dirty=viewDirty.get(key)||{};dirty[field]=++viewEditVersion;viewDirty.set(key,dirty);
   if(field==='draft'){const prior=viewCache.get(key);viewDraftBases.set(key,{base:prior?[prior.draft,prior.draftSendId]:null});}
  }
- function viewPositionChanged(thread,key){
+ function viewPositionChanged(thread,key,top){
   if(!thread||thread.dataset?.roomKey!==key)return;
-  const top=thread.scrollTop,prior=thread._rpmViewTop;thread._rpmViewTop=top;
+  const prior=thread._rpmViewTop;thread._rpmViewTop=top;
   if(prior!==undefined&&prior!==top){scrollPositions.set(w.id+':chat:'+rid,top);markView('geometry',key);}
  }
  function reducedView(prior,v){return !!prior&&(!v||['draft','sendMode','draftSendId'].some(k=>prior[k]!==undefined&&v[k]===undefined));}
@@ -6585,7 +6585,13 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   if(reducedView(prior,v)){v=await storage.get('view:'+key);if(reducedView(prior,v)){if(required)throw Error('기존 대화방 작성 상태를 불러오지 못했어요. 저장된 글은 유지됩니다. 다시 시도해 주세요.');return prior;}}
   return v;
  }
- function viewRecord(geometry=false){const r=screen==='chat'&&room();if(!r)return null;const key=windowKey(),thread=$('.thread');viewPositionChanged(thread,key);const cached=viewCache.get(key),s=geometry?thread:null,record={...(cached||{anchorId:null,anchorOffset:0}),draft:r.draft,scroll:geometry?(s?.scrollTop??r.scroll):(scrollPositions.get(w.id+':chat:'+rid)??cached?.scroll??r.scroll),loaded:windowCount(key),sendMode:r.sendMode};if(geometry&&s){const top=s.getBoundingClientRect().top,row=[...s.querySelectorAll('[data-message-row]')].find(el=>el.getBoundingClientRect().bottom>top);record.anchorId=row?.dataset.messageRow||null;record.anchorOffset=row?row.getBoundingClientRect().top-top:0}
+ function viewRecord(geometry=false){
+  const r=screen==='chat'&&room();if(!r)return null;
+  const key=windowKey(),cached=viewCache.get(key),thread=geometry?$('.thread'):null;
+  const scroll=geometry?(thread?.scrollTop??r.scroll):(scrollPositions.get(w.id+':chat:'+rid)??cached?.scroll??r.scroll);
+  if(thread)viewPositionChanged(thread,key,scroll);
+  const record={...(cached||{anchorId:null,anchorOffset:0}),draft:r.draft,scroll,loaded:windowCount(key),sendMode:r.sendMode};
+  if(thread){const top=thread.getBoundingClientRect().top,row=[...thread.querySelectorAll('[data-message-row]')].find(el=>el.getBoundingClientRect().bottom>top);record.anchorId=row?.dataset.messageRow||null;record.anchorOffset=row?row.getBoundingClientRect().top-top:0}
   return{key,record,dirty:{...viewDirty.get(key)},draftBase:viewDraftBases.get(key)?.base};
  }
  function persistView(entry){if(!entry)return Promise.resolve();const {key,record,dirty={},draftAction,draftBase}=entry,pending=viewWrites.get(key);
@@ -6609,7 +6615,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
    }
    if((draftAction?.kind==='clear'&&fresh?.draftSendId===draftAction.id||draftAction?.kind==='clear-text'&&fresh?.draftSendId==null)&&fresh?.draft===draftAction.text){merged.draft='';delete merged.draftSendId;draftWritten=true;}
    if(!C.Guard.eq(fresh,merged))await storage.set('view:'+key,merged);
-   viewCache.set(key,merged);viewCommitted.set(key,JSON.stringify(merged));if(draftWritten)viewOwnDraft.set(key,[merged.draft,merged.draftSendId]);
+   viewCache.set(key,merged);if(draftWritten)viewOwnDraft.set(key,[merged.draft,merged.draftSendId]);
    const local=viewDirty.get(key);if(local)for(const f of Object.keys(dirty))if(local[f]===dirty[f])delete local[f];
   }));
   viewWrites.set(key,next);viewQueued.set(key,signature);next.finally(()=>{if(viewWrites.get(key)===next){viewWrites.delete(key);viewQueued.delete(key)}}).catch(()=>{});return next;
@@ -6656,7 +6662,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function roomSelectionBar(){if(!roomSelection)return '';const n=roomSelection.size,shown=listRooms();return roomSelection?`<div class="room-select-actions">${button('전체 선택','select-visible-rooms','','secondary',!shown.length||shown.every(r=>roomSelection.has(r.id)))}${button('선택 삭제 '+n+'개','delete-selected-rooms','','danger',!n)}${button('취소','cancel-room-selection','','secondary')}</div>`:'';}
  function redrawRoomSelection(){const list=$('#room-list');if(list)list.innerHTML=listHtml()||'<p class="pad muted">표시할 방이 없습니다.</p>';const bar=$('#room-selection-bar');if(bar)bar.innerHTML=roomSelectionBar();}
  function resetDataSheet(memoryDefault=false){const count=t=>({active:w.rooms.filter(r=>V.medium(r.medium)===t).length,trash:(w.trash||[]).filter(x=>V.medium(x.room.medium)===t).length});const m=count('modern'),l=count('letter');showSheet('데이터 초기화',`<div class="stack"><p>현재 RP에서 초기화할 항목을 선택하세요.</p><label class="switchrow">AI 기억·이력·체크포인트<input type="checkbox" id="reset-memory-data" ${memoryDefault?'checked':''}></label><label class="switchrow">인물 이름·ID도 초기화<input type="checkbox" id="reset-actors" ${memoryDefault?'':'disabled'}></label>${C.Guard.hasManual(w.memory)?'<label class="switchrow">수동 정정 및 잠금도 초기화<input type="checkbox" id="reset-protection"></label>':''}<p class="muted">기억 초기화 시에만 인물 초기화를 추가할 수 있습니다. 인물 초기화를 선택하면 남겨둔 대화는 기존 인물 참조를 보존합니다.</p><label class="switchrow">메신저 전체 초기화<input type="checkbox" id="reset-modern"></label><p class="muted">대화방 ${m.active}개 · 휴지통 ${m.trash}개</p><label class="switchrow">편지 전체 초기화<input type="checkbox" id="reset-letter"></label><p class="muted">편지방 ${l.active}개 · 휴지통 ${l.trash}개</p><p class="notice">선택한 대화·편지의 모든 방, 휴지통 기록, 해당 첨부 사진과 임시 작성 내용은 영구 삭제되며 복원할 수 없습니다. 선택하지 않은 항목, RP 원문, 이미 본편에 주입된 기록, AI 연결 설정은 유지됩니다. 먼저 필요한 백업을 저장하세요.</p></div>`,button('취소','close-sheet','','secondary')+button('선택 항목 초기화','confirm-reset-memory','','danger',!memoryDefault),'reset-memory');}
- async function clearDeletedRoomViews(worldId,ids){for(const id of ids){const key=worldId+':'+id;finishReveal(key,false);photoDrafts.delete(key);letterWriting.delete(key);viewCache.delete(key);viewDirty.delete(key);viewDraftBases.delete(key);viewOwnDraft.delete(key);messageWindows.delete(key);scrollPositions.delete(worldId+':chat:'+id);try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}}}
+ async function clearDeletedRoomViews(worldId,ids){for(const id of ids){const key=worldId+':'+id;finishReveal(key,false);photoDrafts.delete(key);letterWriting.delete(key);viewCache.delete(key);viewDirty.delete(key);viewDraftBases.delete(key);viewOwnDraft.delete(key);messageWindows.delete(key);scrollPositions.delete(worldId+':chat:'+id);try{await viewWrites.get(key)?.catch(()=>{});viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}}}
 
  let chatMarkup=null,composingInput=null;
  function captureThreadAnchor(thread,r){
@@ -6678,7 +6684,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  function render({bottom=false,prepend=false,keepChat=false}={}){
   syncGenerationScope();
   cancelSentScroll();if(!w)return;host.dataset.medium=activeMedium();host.dataset.fontSize=w.settings.fontSize||'normal';const s=$('.view-scroll'),key=w.id+':'+screen+':'+rid,oldTop=s?.scrollTop??scrollPositions.get(key)??0,oldHeight=s?.scrollHeight||0;
-  const current=screen==='chat'&&room(),limit=current&&windowCount();if(current)viewPositionChanged(s,windowKey());
+  const current=screen==='chat'&&room(),limit=current&&windowCount();if(current)viewPositionChanged(s,windowKey(),oldTop);
   const draftMarkup=current&&keepChat&&s?.dataset.roomKey===windowKey()?renderChat(current):null;
   if(draftMarkup!==null&&draftMarkup===chatMarkup){
    updateReplyControls();paintMemoryProgress();paintGenerationNotice();return;
@@ -6699,7 +6705,16 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
   selects.refresh(main,letterLength?[letterLength]:[]);
   if(screen!=='chat')main.querySelector('header')?.insertAdjacentHTML('afterend','<div id="memory-global-status" class="memory-global-status" hidden></div>');
   paintMemoryProgress();paintGenerationNotice();
-  const next=$('.view-scroll');if(next){next.scrollTop=bottom?next.scrollHeight:prepend?oldTop+next.scrollHeight-oldHeight:oldTop;next.addEventListener('scroll',()=>{if(!next.isConnected)return;scrollPositions.set(key,next.scrollTop);if(screen==='chat'){viewPositionChanged(next,windowKey());const focused=root.activeElement?.id==='compose';if(Object.keys(viewDirty.get(windowKey())||{}).length)queueView(!focused);if(!focused&&next.scrollTop<45&&room()?.messages.length>windowCount())loadEarlier()}},{passive:true})}
+  const next=$('.view-scroll');if(next){next.scrollTop=bottom?next.scrollHeight:prepend?oldTop+next.scrollHeight-oldHeight:oldTop;next.addEventListener('scroll',()=>{
+   if(!next.isConnected)return;
+   const top=next.scrollTop;scrollPositions.set(key,top);
+   if(screen==='chat'){
+    const roomKey=windowKey();viewPositionChanged(next,roomKey,top);
+    const focused=root.activeElement?.id==='compose';
+    if(Object.keys(viewDirty.get(roomKey)||{}).length)queueView(!focused);
+    if(!focused&&top<45&&room()?.messages.length>windowCount(roomKey))loadEarlier();
+   }
+  },{passive:true})}
   const nextInput=$('#compose');
   composingInput=null;
   nextInput?.addEventListener('compositionstart',()=>{composingInput=nextInput;});
@@ -8103,7 +8118,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
      sourceObservation.clear();pendingImport=null;if(present)backupCandidate=null;
      if(importedMemory){autoAttempts.delete(w.id);delayedRestoreJobNotice=null;}
      if(request.kind!=='memory'){
-      if(request.parts?.includes('conversations')){for(const r of V.allRooms(w)){const key=w.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewCommitted.delete(key);viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}
+      if(request.parts?.includes('conversations')){for(const r of V.allRooms(w)){const key=w.id+':'+r.id;try{await viewWrites.get(key)?.catch(()=>{});viewQueued.delete(key);await storage.set('view:'+key,null)}catch(e){report(e)}viewCache.delete(key);messageWindows.delete(key);}}
       if(!present&&screen==='chat'&&room()){tab=V.medium(room().medium);selection=null;}
       else if(present||screen==='chat'){screen='list';rid='';}
       roomSelection=null;
@@ -8286,7 +8301,7 @@ async function mount({root,storage,ai,platform,local=false,onClose=()=>{},styleT
  storage.listeners.push(async ({key,rev})=>{
   if(typeof key==='string'&&key.startsWith('view:')){
    const k=key.slice(5);
-   viewCommitted.delete(k);viewOwnDraft.delete(k);
+   viewOwnDraft.delete(k);
    const isCurrent=()=>open&&screen==='chat'&&windowKey()===k&&room();
    if(!isCurrent()){viewCache.delete(k);return;}
    const fresh=await storage.get(key);if(fresh)viewCache.set(k,fresh);else viewCache.delete(k);
